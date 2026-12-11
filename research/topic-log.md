@@ -14,3 +14,18 @@ Record of topics chosen (with the exact searcher wording used) and runner-ups, s
   5. NSF 42 vs 53 vs 58 explained / how to check if a filter is NSF certified
   6. water filter replacement cost per year
 - Open data tasks before writing tables: open IAPMO (pld.iapmo.org) and WQA listings in a browser for AquaTru, Waterdrop G3, Aquasana, Epic, ZeroWater and PUR and set certifications[].verified/listing_url; read SpringWell prices in a browser (they load by script).
+
+## 2026-12-11 (run 2, extra run): tool 2 + one guide
+- Tool 2 built: /water-filter-cost-calculator/ (purchase + install + filters over N years, cost per gallon, RO drain water and its cost, comparison by type). Next tool: /water-filter-certification-checker/.
+- Autocomplete (Google + Bing, 2026-12-11):
+  - "how much water does reverse osmosis" -> Google: waste, use, how much waste water does reverse osmosis produce, cost; Bing: waste, use, how much water is wasted in reverse osmosis, reverse osmosis waste water ratio
+  - "reverse osmosis waste" -> both: waste water, waste water ratio; Google: waste water uses, waste water for plants; Bing: waste water reuse
+  - "best water filter for pfas" -> both: removal, microplastics and pfas; Google: and lead, and fluoride, under sink; Bing: pitcher, whole house
+  - "water softener vs" -> both: water conditioner, whole house filter, reverse osmosis, filter, descaler
+- CHOSEN: "How much water does reverse osmosis waste?" (on both engines verbatim; long-tail; matches pain gap #2 and the new cost calculator). Published /guides/how-much-water-does-reverse-osmosis-waste/. H2s/FAQ use "waste water ratio", "use for plants", "tankless", "countertop", "WaterSense".
+- Runner-ups (pick next):
+  1. "best water filter for pfas and microplastics" / "best water filter for pfas under sink" (both engines, buying intent). First open IAPMO and WQA listings so certification rows can link the certifier's listing.
+  2. "water softener vs water conditioner" (both engines; pain gap #7)
+  3. "water softener vs whole house filter" (both engines)
+  4. "best reverse osmosis system for renters"
+- Note: Google/Bing suggest URLs and Semrush (no API units) were blocked at first this run; a retry of WebFetch worked.

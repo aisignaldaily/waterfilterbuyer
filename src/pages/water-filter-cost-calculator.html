@@ -1,0 +1,107 @@
+---
+title: Water Filter Cost Calculator: 5-Year Cost, Cost per Gallon and RO Waste Water | Water Filter Buyer
+description: Add up what a water filter really costs over five years: purchase, installation and replacement filters, plus cost per gallon and how much water a reverse osmosis system sends down the drain.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Cost calculator</p>
+<h1>How much does a water filter really cost?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Pick a model from our database or type your own numbers. The calculator adds the purchase price, installation and replacement filters over the years you choose, works out the cost per gallon of filtered water, and for reverse osmosis estimates how much water goes down the drain and what it adds to your water bill.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<form class="calc" id="cc" onsubmit="return false">
+<div class="calc-grid">
+<div style="grid-column:1/-1"><label for="cc-model">Model</label><select id="cc-model"></select>
+<div class="hint" id="cc-modelnote"></div></div>
+<div><label for="cc-price">Purchase price ($)</label><input type="number" id="cc-price" min="0" step="1"></div>
+<div><label for="cc-install">Installation ($)</label><input type="number" id="cc-install" min="0" step="25" value="0"><div class="hint">0 if you install it yourself. A plumber costs more for under-sink RO, whole-house systems and softeners.</div></div>
+<div><label for="cc-filters">Replacement filters per year ($)</label><input type="number" id="cc-filters" min="0" step="1"><div class="hint" id="cc-filternote"></div></div>
+<div><label for="cc-years">Years</label><input type="number" id="cc-years" min="1" max="15" step="1" value="5"></div>
+<div><label for="cc-gpd">Filtered water used per day (gallons)</label><input type="number" id="cc-gpd" min="0" step="0.5" value="2"><div class="hint" id="cc-gpdnote">Drinking and cooking for a household is often 1 to 3 gallons a day.</div></div>
+<div><label for="cc-drain">Drain water per gallon filtered</label><input type="number" id="cc-drain" min="0" step="0.05" value="0"><div class="hint" id="cc-drainnote">Reverse osmosis only. 0.5 means a 2:1 pure:drain ratio; 3 means 1:3.</div></div>
+<div><label for="cc-rate">Water and sewer rate ($ per 1,000 gallons)</label><input type="number" id="cc-rate" min="0" step="0.5" value="6"><div class="hint">An example figure. Your water bill shows your own rate (add water and sewer charges per 1,000 gallons; some bills use CCF, where 1 CCF = 748 gallons).</div></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="cc-total">–</b><span id="cc-totallabel">total cost over 5 years</span></div>
+<div><b id="cc-pergal">–</b><span>per gallon of filtered water</span></div>
+<div><b id="cc-drained">–</b><span>gallons sent to the drain per year</span></div>
+<div><b id="cc-wastecost">–</b><span>water bill cost of that drain water per year</span></div>
+</div>
+<p class="calc-note" id="cc-note"></p>
+</form>
+<h2>Compare every model of this type</h2>
+<p>Same usage, water rate and years for every model of the type you picked, cheapest total first. Filter costs come from each maker's own replacement prices and schedules (or the retailer named), worked out on the product's line in our database. Installation is not included in this table.</p>
+<div class="table-wrap"><table id="cc-table"><thead><tr><th>Model</th><th>Price checked</th><th>Filters per year</th><th>Drain per gallon</th><th id="cc-th">5-year total</th><th>Per gallon</th></tr></thead><tbody></tbody></table></div>
+<p class="calc-note" id="cc-checked"></p>
+<h2>How the calculator works</h2>
+<ul>
+<li><strong>Total cost</strong> = purchase price + installation + (replacement filters per year × years) + (drain water cost per year × years). Electricity for tankless RO pumps, countertop units and softeners, and salt for softeners, are not included; they depend on use and the makers we checked rarely publish them.</li>
+<li><strong>Filter cost per year</strong> comes from each maker's replacement prices and its stated replacement intervals, for example a pre-filter every 6 months and an RO membrane every 2 years. Filters rated by gallons wear out sooner if you use more water than the maker assumes; pitcher costs in our database assume 20 gallons a month.</li>
+<li><strong>Cost per gallon</strong> = total cost ÷ (gallons per day × 365 × years).</li>
+<li><strong>Drain water</strong> = gallons per day × drain water per gallon × 365. We store every ratio as pure:drain. Where a maker gives only an NSF efficiency or recovery percentage, we convert it and say so. <a href="https://www.consumerreports.org/home-garden/water-filters/buying-guide/">Consumer Reports</a> gives 3 to 5 gallons of waste per gallon as typical for RO. Real drain water is usually higher than the rated figure at low water pressure, in cold water or with high dissolved solids.</li>
+<li><strong>Countertop RO</strong> sends its reject water to a tank you empty, so it doesn't add to your water bill unless you pour it away; you can set the water rate to 0 for those.</li>
+</ul>
+<p>Before you spend anything, check what's in your water: your utility's annual <a href="https://www.epa.gov/ccr">Consumer Confidence Report</a> or, for a private well, a state-certified lab test. The <a href="/water-filter-finder/">water filter finder</a> matches filter types to what the report shows.</p>
+<h2>Related tools</h2>
+<ul>
+<li><a href="/water-filter-finder/">Which water filter do I need? Water filter finder</a></li>
+<li>Water filter certification checker: coming soon</li>
+<li><a href="/guides/">All guides</a></li>
+</ul>
+</div>
+<script>
+(function(){
+var DB={{products_json}};
+var $=function(i){return document.getElementById(i)};
+var CAT={"reverse-osmosis":"Under-sink reverse osmosis","countertop-ro":"Countertop reverse osmosis","under-sink":"Under-sink carbon filters","countertop":"Countertop carbon filters","pitcher":"Pitchers","whole-house":"Whole-house filters","softener":"Salt-based softeners","salt-free-conditioner":"Salt-free conditioners"};
+var GPD={"whole-house":200,"softener":200,"salt-free-conditioner":200};
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function money(x,d){if(x==null||isNaN(x))return "–";return "$"+x.toLocaleString(undefined,{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
+function cents(x){if(x==null||isNaN(x))return "–";return x<1?(x*100).toFixed(1)+"¢":"$"+x.toFixed(2)}
+var sel=$("cc-model"),byId={};
+Object.keys(CAT).forEach(function(c){var g=document.createElement("optgroup");g.label=CAT[c];
+ DB.products.filter(function(p){return p.category===c}).forEach(function(p){byId[p.id]=p;var o=document.createElement("option");o.value=p.id;o.textContent=p.brand+" "+p.model;g.appendChild(o)});
+ if(g.children.length)sel.appendChild(g)});
+var co=document.createElement("option");co.value="custom";co.textContent="Custom (type your own numbers)";sel.appendChild(co);
+function num(id){var v=parseFloat($(id).value);return isNaN(v)?0:v}
+function load(){
+ var p=byId[sel.value];var notes=[];
+ if(!p){$("cc-modelnote").textContent="Type the price, filter cost and drain ratio from the product you are considering.";$("cc-filternote").textContent="";$("cc-drainnote").textContent="Reverse osmosis only. 0.5 means a 2:1 pure:drain ratio; 3 means 1:3.";calc();return}
+ $("cc-price").value=p.price!=null?p.price:"";
+ $("cc-filters").value=p.filter_cost_per_year!=null?p.filter_cost_per_year:"";
+ $("cc-drain").value=p.drain_per_gallon!=null?p.drain_per_gallon:0;
+ if(GPD[p.category]){$("cc-gpd").value=GPD[p.category];$("cc-gpdnote").textContent="Whole-house: an example of 200 gallons a day for a household; your water bill shows your real use."}
+ else if(p.category==="pitcher"){$("cc-gpd").value=0.67;$("cc-gpdnote").textContent="Pitcher filter costs in our database assume about 20 gallons a month (0.67 a day). Use more and you buy filters more often, so raise the yearly filter cost to match."}
+ else if(parseFloat($("cc-gpd").value)>20||parseFloat($("cc-gpd").value)<1){$("cc-gpd").value=2;$("cc-gpdnote").textContent="Drinking and cooking for a household is often 1 to 3 gallons a day."}
+ if(p.category==="countertop-ro")$("cc-rate").value=0;else if(num("cc-rate")===0)$("cc-rate").value=6;
+ $("cc-modelnote").innerHTML=(p.price==null?"Price not shown on the maker's page when we checked; type it in. ":"Price checked "+esc(p.checked)+(p.price_note?" ("+esc(p.price_note)+")":"")+". ")+'<a href="'+esc(p.url)+'" rel="nofollow noopener" target="_blank">Maker page</a>';
+ $("cc-filternote").textContent=p.filter_cost_note||"";
+ $("cc-drainnote").textContent=p.pure_to_drain?("Maker ratio (pure:drain): "+p.pure_to_drain+(p.efficiency_note?". "+p.efficiency_note:"")):(p.category==="reverse-osmosis"||p.category==="countertop-ro")?("The maker does not state a ratio"+(p.efficiency_note?": "+p.efficiency_note:"")+". Consumer Reports gives 3 to 5 gallons of waste per gallon as typical for RO; enter your own figure."):"Not a reverse osmosis system, so no drain water.";
+ calc()}
+function totals(price,install,filters,drain,gpd,rate,years){
+ var drained=gpd*drain*365,wcost=drained*rate/1000;
+ var total=price+install+filters*years+wcost*years;var gal=gpd*365*years;
+ return {total:total,pergal:gal>0?total/gal:null,drained:drained,wcost:wcost}}
+function calc(){
+ var years=Math.max(1,Math.round(num("cc-years"))),gpd=num("cc-gpd"),rate=num("cc-rate");
+ var p=byId[sel.value];
+ var missing=$("cc-price").value===""||$("cc-filters").value==="";
+ var t=totals(num("cc-price"),num("cc-install"),num("cc-filters"),num("cc-drain"),gpd,rate,years);
+ $("cc-totallabel").textContent="total cost over "+years+" year"+(years>1?"s":"");
+ $("cc-total").textContent=missing?"–":money(t.total);$("cc-pergal").textContent=missing?"–":cents(t.pergal);
+ $("cc-drained").textContent=Math.round(t.drained).toLocaleString();$("cc-wastecost").textContent=money(t.wcost,2);
+ $("cc-note").textContent=missing?"Enter the purchase price and the yearly filter cost to see the total (the maker did not publish one of them for this model).":"Estimate only, from the maker's prices and schedules on the date checked. Prices and filter schedules change; confirm on the seller's page.";
+ $("cc-th").textContent=years+"-year total";
+ var cat=p?p.category:null,tb=$("cc-table").querySelector("tbody");tb.innerHTML="";
+ if(!cat){tb.innerHTML='<tr><td colspan="6">Pick a model to compare it with others of the same type.</td></tr>';return}
+ var rows=DB.products.filter(function(q){return q.category===cat}).map(function(q){
+  var ok=q.price!=null&&q.filter_cost_per_year!=null;var r=ok?totals(q.price,0,q.filter_cost_per_year,q.drain_per_gallon||0,gpd,rate,years):null;return {q:q,r:r}});
+ rows.sort(function(a,b){return (a.r?a.r.total:1e12)-(b.r?b.r.total:1e12)});
+ rows.forEach(function(x){var q=x.q,r=x.r;
+  tb.insertAdjacentHTML("beforeend","<tr"+(q.id===sel.value?' style="background:var(--sand)"':"")+"><td><a href=\""+esc(q.url)+"\" rel=\"nofollow noopener\" target=\"_blank\">"+esc(q.brand+" "+q.model)+"</a></td><td>"+(q.price!=null?money(q.price,q.price%1?2:0):"not shown")+"</td><td>"+(q.filter_cost_per_year!=null?money(q.filter_cost_per_year,2):"not published")+"</td><td>"+(q.drain_per_gallon!=null?q.drain_per_gallon:(cat==="reverse-osmosis"||cat==="countertop-ro")?"not stated (0 used)":"–")+"</td><td>"+(r?money(r.total):"can't compute")+"</td><td>"+(r?cents(r.pergal):"–")+"</td></tr>")});
+ $("cc-checked").textContent="Prices and filter costs checked "+DB.checked+". Where a maker states no drain ratio, the table counts no drain water for it, which flatters that model; the calculator above lets you enter a figure.";
+}
+sel.addEventListener("change",load);
+["cc-price","cc-install","cc-filters","cc-years","cc-gpd","cc-drain","cc-rate"].forEach(function(i){$(i).addEventListener("input",calc)});
+sel.value="waterdrop-g3p600";load();
+})();
+</script>
