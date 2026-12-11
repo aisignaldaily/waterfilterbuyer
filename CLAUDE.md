@@ -1,0 +1,40 @@
+# Water Filter Buyer (waterfilterbuyer.com)
+
+Affiliate review site: reverse osmosis systems, under-sink, countertop and pitcher filters, whole-house filters, water softeners and conditioners, and water testing. Owner: Raheel. All site email (hello@waterfilterbuyer.com), notifications and questions go to raheelsohail@gmail.com. Timezone America/Chicago. Sister sites: stillwaterandsteam.com, teeroomjournal.com, lawnandpoolrobots.com, homepowerandair.com, laserengraverbuyer.com, waterfilterbuyer.com (do not cross-link heavily).
+
+## How the site works
+- Static site. Edit sources, run `python3 build.py`, commit BOTH sources and `public/`, push to `main`.
+- Cloudflare Pages serves `public/` (no build command). Pushing to `main` deploys in ~1 minute.
+- `src/pages/*.html`: page bodies with front matter (title, description). `{{guides:<hub>}}`, `{{guides:all}}`, `{{latest:N}}` insert guide cards.
+- `src/guides/<slug>.md`: articles. Front matter: title, description, hub (reverse-osmosis|under-sink|whole-house|softeners|water-testing), type (Buying guide|Comparison|How-to|Deals|Review), date, updated (YYYY-MM-DD), minutes, optional `draft: true`.
+- `data/products.json`: the product database (brand, model, price, specs, official URL, source URLs, date checked). Guide tables and the tools use these numbers. Update a product's entry when you re-check it.
+- `static/`: style.css, favicon, robots.txt, `_redirects` (affiliate short links `/go/<name>`). `ga_id.txt` holds the Google Analytics ID.
+- `social/<slug>.md`: social kit per guide (not published). `research/`: not published.
+- Commit as "Water Filter Buyer" <aisignaldaily.news@gmail.com>; push with `git -c push.negotiate=true push origin HEAD:main`.
+
+## Content rules (non-negotiable)
+- Author byline is Raheel (real person). Never invent personas, testimonials, reviews, or claim hands-on testing that did not happen. Say "researched from specs, prices and owner feedback" unless Raheel tried it.
+- Every price, spec and warranty is checked against its source on the day of writing; link sources.
+- Affiliate links only through `/go/<name>` redirects once a program approves us; otherwise link to the brand or retailer page without tracking.
+- Disclosure near the top of every page (template handles it). Discount codes only if provided by the brand or network. Never offer cashback or rebates from our commission.
+- Never bid on brand names in paid ads.
+- Guides are published on a schedule and not read by a person first; the How we review page says so. Keep it true.
+
+## Site-specific rules (health-adjacent: strict)
+- No health or medical claims. Never say a filter makes water "safe", "pure" or "removes all". Say only what a product is certified to reduce, naming the NSF/ANSI standard (42, 53, 58, 401, 44, 55, 61, 372, P473 legacy/PFAS under 53/58) and linking the certification listing (NSF, WQA, IAPMO, CSA).
+- Claims backed only by the maker's own or third-party lab reports are labelled "the maker says" or "tested by [lab] per the maker", never presented as certification.
+- Tell readers to start from their utility's annual Consumer Confidence Report (CCR) or a certified lab test, especially for private wells.
+- Installation notes: plumbing, drain and air-gap needs for RO, drain and power for softeners, local plumbing codes, and filter-change schedules.
+- Pain-gap columns where relevant: waste-water ratio (drain:pure), filter cost per year, flow rate (GPD or GPM), tank or tankless.
+
+## Affiliate programs (apply at 8-10 guides)
+Aquasana (10%+, 30-day), US Water Systems (10%, 45-day), Waterdrop (6.4-10%), WaterAnywhere (6-8% + recurring filters), SpringWell (4%, 14-day), AquaTru, iSpring, Express Water, APEC (check terms on each program page). Amazon only as backup.
+
+## SEO / AEO checklist for every guide
+Searcher-wording title and H2s (from Google/Bing autocomplete); answer-first sentence under the title and every H2; one ORIGINAL cross-brand table (8-12 products, each row sourced, drawn from data/products.json); "Good for / Skip it if"; true cost-to-own math with assumptions shown; FAQ in searcher wording (bold questions or H3s under an "FAQ" H2); 3-5 internal links including the matching tool; visible updated date; sources. Never pad or duplicate; drop a weak topic.
+
+## Pain gaps
+Before choosing a topic, read research/pain-gaps.md (when present). Prefer its topics and add its table columns where they apply.
+
+## Launch plan
+Launch target: 30 guides, a product database and the tools. Until 30 guides are live, the daily task writes two guides per run. Then one a day; refresh the oldest guide (30+ days) on Tuesdays and Saturdays. Email raheelsohail@gmail.com only if something fails.
