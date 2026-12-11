@@ -75,7 +75,13 @@ def guide_cards(items):
     return "\n".join(out)
 
 
+def products_json():
+    f = ROOT / "data" / "products.json"
+    return f.read_text().replace("</", "<\\/") if f.exists() else '{"products":[]}'
+
+
 def fill_placeholders(body, guides):
+    body = body.replace("{{products_json}}", products_json())
     def rep(m):
         kind, arg = m.group(1), m.group(2)
         if kind == "guides":
