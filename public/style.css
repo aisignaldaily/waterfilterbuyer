@@ -131,3 +131,25 @@ h1,h2,h3{line-height:1.15}
 .tool-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:24px 0}
 .tool-cards a{display:block;background:var(--card);border-radius:18px;padding:20px;text-decoration:none;color:var(--ink)}
 .tool-cards a strong{display:block;font-size:18px;margin-bottom:6px}
+/* Tools */
+.calc{background:var(--card);border-radius:20px;padding:24px;margin:24px 0}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.calc label,.calc legend{display:block;font-size:14px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.calc input[type=number],.calc select{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:16px;background:#fff}
+.calc fieldset{border:0;margin:20px 0 0;padding:0}
+.calc .checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.calc .checks label{font-weight:400;font-size:15px;display:flex;gap:8px;align-items:flex-start;background:#fff;border:1px solid var(--line-2);border-radius:10px;padding:10px 12px;margin:0;cursor:pointer}
+.calc .checks input{margin-top:5px}
+.calc .hint{font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.4}
+.calc-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:20px}
+.calc-out div{background:#fff;border-radius:14px;padding:14px 16px}
+.calc-out b{display:block;font-size:26px;color:var(--ink);line-height:1.2}
+.calc-out span{font-size:13px;color:var(--muted)}
+.calc-note{font-size:14px;color:var(--muted);margin-top:14px}
+.rec{background:#fff;border-left:4px solid var(--eucalyptus);border-radius:12px;padding:14px 18px;margin:12px 0}
+.rec.warn{border-left-color:#B5562B}
+.rec h3{margin:0 0 6px !important;font-size:18px !important}
+.rec p{margin:0}
+.badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--sand);color:var(--ink-2);margin:2px 4px 2px 0;white-space:nowrap}
+.badge.ok{background:#DCEFE7;color:#1C5B47}.badge.maker{background:#F3EBDD;color:#6B4A16}
+.calc .checks input{width:auto;flex:0 0 auto}

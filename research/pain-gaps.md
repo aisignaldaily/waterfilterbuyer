@@ -1,0 +1,255 @@
+# Pain gaps: Water Filter Buyer
+
+Researched 2026-12-11 from public owner discussions and reviews. Not published (build.py does not copy research/).
+
+**Method and limits.** Reddit could not be reached from this run (no reddit.com results came back and direct fetches were blocked), so nothing below is from Reddit. A later run should re-check r/WaterTreatment, r/Plumbing and r/HomeImprovement in a browser and adjust. Evidence comes from:
+- retailer reviews (Home Depot, Lowe's)
+- Trustpilot and Reviews.io
+- owner forums (Metafilter, Houzz, FineHomebuilding, FiltersFast forum, Woot, iRV2, Hacker News, PhysicsForums, Reef2Reef)
+- pro reviews (Consumer Reports, Bob Vila, House Digest, WaterFilterGuru)
+- NSF and EPA
+
+Brand and seller blogs are used only to show that a question is common, not as neutral evidence. Counts are what we saw ourselves, not population estimates. Everything is summarized in our own words.
+
+---
+
+## 1. Leaks and flooding (push-fit fittings, housings, tanks, faucets)
+Owners report slow or sudden leaks under the sink from quick-connect fittings, O-rings, housings and air-gap faucets. Leak detectors and auto shut-off valves are usually sold separately. Slow seepage that nobody notices does the most damage and may not be covered by home insurance.
+- Evidence: 4 owner sources; 5+ brands or retailers publish leak-fix guides.
+  - Lowe's APEC RO-PERM reviews: 2 of about 14 report leaks, one with floor damage. https://www.lowes.com/reviews/APEC-Water-High-Efficiency-Permeate-Pumped-Reverse-Osmosis-Drinking-Water-System-ULTIMATE-RO-PERM/1002824114?offset=20
+  - Trustpilot, Waterdrop X12 Pro: leak within weeks. https://uk.trustpilot.com/review/waterdropfilter.com/product/waterdrop-x12-pro-undersink-ro-system-with-3-years-extended-warranty-6a06826d3ee01cd5a7cb260a
+  - FiltersFast forum: an inlet-only shut-off still lets the tank drain, and a badly cut tube can damage the O-ring. https://forums.filtersfast.com/forums/forum/water-filter-systems/reverse-osmosis/3934-leak-detection-and-shut-off
+  - Reef2Reef thread on leaking push fittings. https://www.reef2reef.com/threads/ro-unit-push-fittings-leaking.632940/post-6289060
+  - Insurer on slow leaks vs sudden damage. https://westernfinancialgroup.ca/How-Reverse-Osmosis-Systems-Relate-to-Insurance-Coverage
+  - Leak protection sold as add-ons: iSpring ALS1 https://www.ispringfilter.com/ispring-als1-leak-detector-and-shut-off-valve-for-reverse-osmosis-and-under-sink-water-filtration-systems---14-quick-connect and FreshWaterSystems LDSV https://freshwatersystems.com/products/ldsv-leak-protector-and-shut-off-valve
+- Why underserved: reviews test right after install and do not say whether leak protection is included.
+- What we do:
+  - Guide: "How to stop a reverse osmosis system from leaking (and which ones include leak protection)".
+  - Tool filter: leak protection included.
+  - Database fields: `leak_protection`, `fitting_type`, `tank_volume_gal`.
+
+## 2. RO waste water: ratios with no stated direction
+Buyers see "2:1" or "3:1" and cannot tell whether it is pure:drain or drain:pure. The figure comes from the maker's test conditions, and low pressure, cold water or high TDS make it worse at home. Consumer Reports gives 3 to 5 gallons of waste per gallon as typical for RO. Some makers publish only an NSF "efficiency" or "recovery" percentage. Countertop units send reject water to a tank you empty by hand.
+- Evidence: 6 sources, 5 brands.
+  - Consumer Reports buying guide. https://www.consumerreports.org/home-garden/water-filters/buying-guide/
+  - Frizzlife on why the ratio misleads. https://www.frizzlife.com/blogs/guide/ro-wastewater-ratio-why-it-misleads
+  - iSpring RO500 "2:1 pure-to-drain" at Home Depot. https://www.homedepot.com/p/reviews/ISPRING-Tankless-Reverse-Osmosis-Water-Filtration-System-500-GPD-Brushed-Nickel-Faucet-2-1-Pure-to-Drain-Ratio-RO500/312673873/4
+  - Bob Vila on the Waterdrop X16 (3:1). https://www.bobvila.com/reviews/waterdrop-x16-review/
+  - iRV2 owners on the AquaTru reject tank. https://www.irv2.com/posts/23942739/
+  - Crystal Quest "real drain ratio". https://crystalquest.com/blogs/reverse-osmosis/reverse-osmosis-waste-water
+- Why underserved: tables copy the maker's ratio without its direction, the test pressure, or the gallons a household actually drains each month.
+- What we do:
+  - Guide: "How much water does reverse osmosis waste?"
+  - Cost calculator: gallons drained per month and their cost on the water bill.
+  - Database fields: `pure_to_drain` (always written pure:drain), `drain_per_gallon`, `efficiency_note`.
+
+## 3. Filter replacement cost creep and proprietary cartridges
+Years of brand-only cartridges can cost far more than the system itself, and extras such as remineralizers add to it. Consumer Reports gives replacement prices per cartridge, not per year.
+- Evidence: 5 sources, 4+ product types.
+  - CR buying guide. https://www.consumerreports.org/home-garden/water-filters/buying-guide/
+  - CR on cheaper fridge filters. https://www.consumerreports.org/refrigerators/how-to-find-cheaper-replacement-water-filter-for-your-refrigerator-a1006507992
+  - Woot thread: about 5 posts on filter cost, one about $170/yr for a $125 unit. https://forums.woot.com/t/brondell-3-stage-water-filtration-system/97415?page=2
+  - iRV2 on AquaTru filter packs plus remineralizer. https://www.irv2.com/posts/23942739/
+  - Slickdeals generic fridge filters. https://slickdeals.net/f/16232662-amazon-basics-replacement-refrigerator-water-filter-ge-mwf-advanced-5-40-more
+- Why underserved: hands-on reviews skip replacement prices entirely.
+- What we do:
+  - Guide: "Water filter replacement cost per year" / "cheapest to own, 5-year cost".
+  - Cost calculator.
+  - Database fields: `filter_cost_per_year` with the math in `filter_cost_note`, `proprietary_filters`.
+
+## 4. "Certified" vs "tested to NSF standards"
+Listings say "tested to NSF/ANSI 53" or show a lab report the maker paid for, which reads like certification. Real certification is a public listing for the exact model from an accredited body, with factory audits. Buyers rarely check the listing. This run also found:
+- some makers host certificate PDFs on their own CDN
+- some list standards that do not appear on any certifier directory
+- one NSF listing (iSpring RCC7AK) covers far fewer claims for the base model than for its color variants
+- Evidence: 6 sources.
+  - NSF on certified vs tested. https://www.nsf.org/blog/consumer/nsf-certified-vs-tested-to-nsf-standards
+  - TapWaterData. https://www.tapwaterdata.com/blog/filters/independently-tested-vs-certified-water-filters
+  - Consumer Reports on hyped claims, naming NSF, WQA and IAPMO. https://www.consumerreports.org/home-garden/water-filters/buying-guide/
+  - Clearly Filtered. https://clearlyfiltered.com/pages/testing-vs-certification
+  - Epic. https://www.epicwaterfilters.com/pages/nsf-certified-vs-tested-to-nsf-what-the-difference-actually-means
+  - SoftPro. https://www.softprowatersystems.com/pages/certified-vs-tested-to-nsf-standards-marketing-trick-to-spot
+- Why underserved: tables say "NSF certified" with no standard, no certifier and no listing link, and mix lab claims in with certified ones.
+- What we do:
+  - Guide: "Is your water filter actually NSF certified? How to check the listing".
+  - Certification checker tool.
+  - Database fields: `certifications[]` (standard, body, covers, listing_url, verified), with `maker_tested_claims` kept separate.
+
+## 5. PFAS: certified vs claimed
+The kinds of claim buyers see:
+- certified PFOA/PFOS reduction under NSF/ANSI 53 or 58
+- the newer Total PFAS claim
+- the legacy P473 protocol
+- maker lab results
+
+EPA says certifications do not yet show reduction to its 2024 PFAS limits, and NSF says updates are in progress.
+- Evidence (4 primary sources):
+  - EPA. https://epa.gov/water-research/identifying-drinking-water-filters-certified-reduce-pfas
+  - NSF timeline. https://www.nsf.org/knowledge-library/forever-chemicals-advancement-filtration-standards
+  - NSF on PFOA/PFOS claims. https://www.nsf.org/news/pfoa-pfos-reduction-claims-requirements-added-to-nsf-standards
+  - Consumer Reports. https://www.consumerreports.org/water-contamination/how-to-get-pfas-out-of-your-drinking-water-a7303943293
+- Why underserved: PFAS is shown as a yes/no column.
+- What we do:
+  - Guide: "Best water filter for PFAS (certified vs maker-tested)".
+  - Tool filter: PFAS claim type.
+  - Copy rule: never "removes PFAS"; say what it is certified to reduce.
+
+## 6. Fluoride confusion
+People ask whether a pitcher or fridge filter removes fluoride; usually it does not. RO, activated alumina, bone char and distillation can reduce it, and NSF/ANSI 58 has a fluoride claim that only some RO listings carry.
+- Evidence (4 sources plus seller pages):
+  - PhysicsForums. https://www.physicsforums.com/threads/do-water-filters-remove-fluoride.593812/
+  - TapWaterData: 178 of 547 NSF 58 listings carry the fluoride claim in its snapshot. https://www.tapwaterdata.com/fluoride/do-filters-remove-fluoride
+  - Woot thread. https://forums.woot.com/t/brondell-3-stage-water-filtration-system/97415?page=2
+  - Epic. https://www.epicwaterfilters.com/blogs/quick-drips/do-brita-filters-remove-fluoride
+- What we do:
+  - Guide: "Do water filters remove fluoride?"
+  - Tool filter: certified fluoride reduction.
+  - Copy rule: no health position on fluoride; report certification facts only and point readers to their CCR.
+
+## 7. Salt-free "softeners" that do not soften
+TAC/NAC conditioners and electronic descalers leave the hardness minerals in the water. Owners report spots and scale continuing, and some switch to salt.
+- Evidence: 5 sources, about 4 brands.
+  - Home Depot reviews of the Aquasana salt-free unit: about 8 to 10 of 30 report spots or scale. https://www.homedepot.com/p/reviews/Aquasana-600-000-Gal-Whole-House-Salt-Free-Water-Conditioner-with-Pre-Filter-and-Install-Kit-THD-AST-WH/205477443/2
+  - US Water Systems comments. https://uswatersystems.com/blogs/blog/switched-from-easy-water-to-a-salt-system?page=2
+  - WaterFilterGuru FutureSoft review. https://waterfilterguru.com/springwell-futuresoft-salt-free-water-softener-review/
+  - Metafilter. https://ask.metafilter.com/318205/Water-softening-vs-filtration
+  - US Water Systems explainer. https://uswatersystems.com/blogs/blog/you-still-cant-soften-water-without-salt
+- Why underserved: "best water softener" lists rank conditioners next to ion-exchange softeners.
+- What we do:
+  - Guides: "Do salt-free water softeners work?" and "water softener vs water filter".
+  - Database fields: category softener vs salt-free-conditioner, `uses_salt`.
+
+## 8. Softener sizing, salt use and settings
+Owners with a water test still cannot pick a grain capacity or valve type, or work out how iron changes the sizing.
+- Evidence:
+  - FineHomebuilding. https://finehomebuilding.com/forum/what-size-water-softener-to-get
+  - Houzz. https://www.houzz.com/discussions/2881273/help-with-smelly-well-water
+  - US Water Systems comments (above)
+  - Lowe's sizing chart. https://www.lowes.com/n/buying-guide/water-softener-sizing-chart
+  - Angi. https://www.angi.com/articles/what-size-water-softener-do-i-need.htm
+- What we do:
+  - Guide: "What size water softener do I need?"
+  - Possible later tool: softener sizing.
+  - Database fields: `capacity`, salt and water per regeneration (from the maker).
+
+## 9. Well water: iron, sulfur, bacteria, sediment and the order to treat them
+Owners buy equipment piece by piece and end up with clogged filters or smells that come back. The recurring advice:
+- test first
+- deal with bacteria at the source, with the health department
+- sediment filtration before carbon and softeners
+- oxidation for iron and sulfur
+- Evidence: 5 owner threads.
+  - https://ask.metafilter.com/358914/Can-I-please-get-advice-on-how-to-solve-my-well-water-issues
+  - https://ask.metafilter.com/318205/Water-softening-vs-filtration
+  - https://www.houzz.com/discussions/2881273/help-with-smelly-well-water
+  - https://finehomebuilding.com/forum/treating-h2o-with-iron-and-sulfur
+  - https://www.tractorbynet.com/forums/goto/post?id=3455426 (seen in search results only)
+- What we do:
+  - Guides: "How to test well water" and "best whole house water filter for well water".
+  - Finder tool: well path.
+  - Copy rule: always a certified lab test; for bacteria, the health department, not a filter alone.
+
+## 10. RO taste: flat, plastic, rubbery
+Owners find RO water bland and pay for remineralizers. A plastic or sulfur taste after a filter change is often traced to the tank or post-filter.
+- Evidence:
+  - House Digest X12 Pro review. https://www.housedigest.com/1982178/waterdrop-x12-pro-reverse-osmosis-filter-review
+  - iRV2. https://www.irv2.com/posts/23942739/
+  - FiltersFast forum. https://forums.filtersfast.com/forums/forum/water-filter-systems/reverse-osmosis/4017-ro-smell-and-taste-problem
+  - Hacker News. https://news.ycombinator.com/item?id=16040985
+  - Viomi. https://water.viomi.com/blogs/hydration-lab/plastic-taste-in-ro-water-causes-fixes
+- What we do:
+  - Guides on RO taste fixes and on whether a remineralization filter is worth it (taste and cost only, no health claims).
+  - Database field: `remineralization`.
+
+## 11. TDS meters misused as a safety test
+TDS tracks dissolved minerals. It says nothing about lead, PFAS or bacteria, and carbon filters barely change it, so owners wrongly decide those filters "don't work".
+- Evidence (7+ sources):
+  - Reviews.io, Waterdrop: about 6 of about 12 critical reviews are about TDS. https://www.reviews.io/company-reviews/store/www.waterdropfilter.com-wq1w452/4p
+  - House Digest
+  - Epic. https://www.epicwaterfilters.com/pages/what-does-tds-in-water-mean-why-a-tds-meter-will-not-tell-you-if-it-is-safe
+  - LARQ. https://basq.livelarq.com/wellness/dont-use-tds-meters-to-measure-water-quality/
+  - Berkey. https://support.berkeywater.com/about-tds-meters/
+  - Aquasana. https://www.aquasana.com/info/tds-meter-what-is-it-and-do-you-need-it-pd.html
+  - Culligan. https://shop.culligan.com/pages/about-tds
+- What we do:
+  - Guides: "Does a TDS meter tell you if water is safe?" and "how to test your water before buying".
+  - Copy rule: TDS only as a check on RO membrane health.
+
+## 12. Installation: drilling, drain, air gap, power, code, renters
+Under-sink RO often needs:
+- a countertop or sink hole
+- a drain saddle
+- an air gap
+- for tankless units, an outlet under the sink
+
+Saddle valves do not meet code everywhere. Renters need setups with no drilling. Softeners and backwashing filters need a drain and power.
+- Evidence:
+  - Plumbing & Mechanical. https://www.pmmag.com/articles/89964-2006-clean-water-report-p-residential-water-treatment-products-and-installation-issues
+  - House Digest
+  - Consumer Reports
+  - iRV2
+  - ESP Water. https://www.espwaterproducts.com/airgap-vs-non-airgap-faucet
+  - FreshWaterSystems. https://freshwatersystems.com/blogs/blog/air-gap-leak
+  - Aquasana renter guide. https://www.aquasana.com/info/water-filter-for-apartment-pd.html
+- What we do:
+  - Guides: "Best water filter for renters" and "best reverse osmosis system for renters".
+  - Finder renter filter.
+  - Database fields: `needs_drilling`, `needs_drain`, `needs_power`.
+
+## 13. Flow and pressure
+Whole-house filters and conditioners can lower water pressure (one owner's tankless water heater would not fire). Tank RO fills a glass slowly, and tankless RO adds a pump.
+- Evidence:
+  - US Water Systems comments
+  - Aquasana flow explainer. https://www.aquasana.com/info/decrease-in-flow-rate-after-installing-a-water-filter-pd.html
+  - Consumer Reports
+  - Reviews.io Waterdrop
+  - Bob Vila X16
+- What we do:
+  - Guides: "tankless vs tank reverse osmosis" and "will a whole house filter lower water pressure".
+  - Database fields: `flow_gpd` / `flow_gpm`, `tank`.
+
+## Weaker signals
+- **Countertop RO upkeep:** reject tank and early filter clogging in hard water. https://ca.trustpilot.com/review/aquatru.com?page=2
+- **Warranty and customer service:** refused claims and dealer visit fees.
+- **Filter-life indicators:** one report only.
+
+## Table columns to add
+- Certification: standard, body and listing link, plus whether we saw the listing ourselves
+- Maker-tested claims, labelled "the maker says"
+- PFAS claim type
+- Fluoride claim
+- Pure:drain ratio, always written pure:drain, with gallons drained per gallon
+- Filter cost per year with the schedule assumed
+- 5-year cost to own
+- Flow (GPD for RO, GPM for whole-house)
+- Tank or tankless
+- Needs drilling, drain or power
+- Air gap
+- Leak protection
+- Reduces hardness (y/n)
+- Grain capacity
+- Well suitability (iron ppm, H2S)
+- Remineralization
+- Warranty
+
+## Topics this suggests (ranked; each still needs the autocomplete check)
+1. Is your water filter actually NSF certified? How to check the listing
+2. Best water filter for PFAS (certified vs maker-tested)
+3. Do salt-free water softeners work? / water softener vs water filter
+4. How much water does reverse osmosis waste?
+5. Best whole house water filter for well water (test first, then this order)
+6. Water filter replacement cost per year (5-year cost compared)
+7. What size water softener do I need?
+8. Do water filters remove fluoride?
+9. Best reverse osmosis system for renters / best water filter for renters
+10. How to stop an RO system leaking
+11. Tankless vs tank reverse osmosis
+12. Does a TDS meter tell you if water is safe?
+13. Why does my RO water taste weird?
+14. Will a whole house water filter lower water pressure?
+15. Do I need an air gap for reverse osmosis?
+
+## Data notes from building the product database (2026-12-11)
+- Few certifications could be confirmed on a live certifier directory from this run: NSF listings for iSpring RCC7AK, Waterdrop Chubby pitcher and Brita Elite (OB06). WQA and IAPMO directories did not return results to automated searches. Next run: open pld.iapmo.org and wqa.org listings in a browser for AquaTru (IAPMO files W-10188/10193/10194/10195), Waterdrop G3 (IAPMO WC-13976), Aquasana (WQA), Epic, ZeroWater and PUR (IAPMO).
+- SpringWell prices load by script and were not readable, so they are null in the database. Fill them from a browser.
+- None of the whole-house filters or softeners in the database showed a contaminant-reduction certification. Their certifications cover materials or structure only. This is itself a guide angle.

@@ -1,0 +1,138 @@
+---
+title: Which Water Filter Do I Need? Free Water Filter Finder | Water Filter Buyer
+description: Answer six questions about your water source, what your water report or lab test shows, your home and your budget, and get the filter type that fits plus the models certified for what you picked.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Water filter finder</p>
+<h1>Which water filter do I need?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Tell us where your water comes from and what your water report or lab test shows. The finder suggests the filter type that matches, then lists models from our database and whether each one is certified for what you picked, with the standard named. It is a starting point, not a water test.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<p class="note">Start from your utility's annual water quality report (the Consumer Confidence Report, or CCR) or, for a private well, a test from a state-certified lab. EPA explains how to find your CCR at <a href="https://www.epa.gov/ccr">epa.gov/ccr</a>, and your state or local health department can point you to certified labs.</p>
+<form class="calc" id="ff" onsubmit="return false">
+<div class="calc-grid">
+<div><label for="ff-src">1. Where does your water come from?</label>
+<select id="ff-src"><option value="city">City or public utility</option><option value="well">Private well</option></select></div>
+<div><label for="ff-home">2. Own or rent?</label>
+<select id="ff-home"><option value="own">I own (plumbing changes are OK)</option><option value="rent">I rent (no drilling or plumbing changes)</option></select></div>
+<div><label for="ff-scope">3. What do you want filtered?</label>
+<select id="ff-scope"><option value="drink">Drinking and cooking water</option><option value="house">The whole house (showers, laundry, appliances)</option><option value="both">Both</option></select></div>
+<div><label for="ff-size">4. Home size</label>
+<select id="ff-size"><option value="small">1 to 2 bathrooms</option><option value="mid" selected>2 to 3 bathrooms</option><option value="large">4 or more bathrooms</option></select>
+<div class="hint">Only matters for whole-house systems (flow rate).</div></div>
+<div><label for="ff-type">5. Drinking-water filter style</label>
+<select id="ff-type"><option value="any">No preference</option><option value="pitcher">Pitcher</option><option value="countertop">Countertop (no install)</option><option value="under-sink">Under the sink</option></select></div>
+<div><label for="ff-budget">6. Budget for the system (USD)</label>
+<input type="number" id="ff-budget" min="0" step="25" value="600">
+<div class="hint">Filters cost extra every year; we show that too.</div></div>
+</div>
+<fieldset><legend>7. What does your water report or lab test show, or what bothers you? (pick any)</legend>
+<div class="checks" id="ff-concerns">
+<label><input type="checkbox" value="chlorine" checked> Chlorine taste or smell</label>
+<label><input type="checkbox" value="chloramine"> Chloramine (your utility uses it)</label>
+<label><input type="checkbox" value="lead"> Lead (old pipes, or lead found in a test)</label>
+<label><input type="checkbox" value="pfas"> PFAS (PFOA, PFOS or others reported)</label>
+<label><input type="checkbox" value="nitrate"> Nitrate</label>
+<label><input type="checkbox" value="arsenic"> Arsenic</label>
+<label><input type="checkbox" value="fluoride"> Fluoride (you want less)</label>
+<label><input type="checkbox" value="tds"> High total dissolved solids (TDS)</label>
+<label><input type="checkbox" value="vocs"> VOCs or pesticides</label>
+<label><input type="checkbox" value="microplastics"> Microplastics</label>
+<label><input type="checkbox" value="hardness"> Hard water (scale, spots)</label>
+<label><input type="checkbox" value="iron"> Iron, rust stains or rotten-egg smell</label>
+<label><input type="checkbox" value="sediment"> Sediment or cloudy water</label>
+<label><input type="checkbox" value="bacteria"> Bacteria or coliform found in a test</label>
+</div></fieldset>
+</form>
+<div id="ff-out" aria-live="polite"></div>
+<h2>Models that match</h2>
+<p id="ff-tablenote">From our product database. "Certified" means the reduction appears on a certification for that model under the standard named. <span class="badge ok">listing checked</span> means we opened the certifier's own listing. <span class="badge maker">maker states</span> means the maker states the certification (in its data sheet, a certificate copy or on its product page) and we have not yet been able to open the certifier's listing. Claims backed only by a maker's lab tests are not counted.</p>
+<div class="table-wrap"><table id="ff-table"><thead><tr><th>Model</th><th>Type</th><th>Certified for your picks</th><th>Not certified for</th><th>Price checked</th><th>Filters per year</th></tr></thead><tbody></tbody></table></div>
+<p class="calc-note" id="ff-checked"></p>
+<h2>How the finder decides</h2>
+<ul>
+<li><strong>Nitrate, arsenic, fluoride or high TDS</strong> point to <a href="/reverse-osmosis/">reverse osmosis</a>, the system type certified under NSF/ANSI 58 for those claims. Carbon filters are generally not certified for them.</li>
+<li><strong>Lead, PFAS, VOCs and cysts</strong> can be covered by carbon filters certified under NSF/ANSI 53, and by RO systems certified under 58. PFAS claims usually cover PFOA and PFOS; check the listing for which PFAS are named.</li>
+<li><strong>Chlorine taste and odor</strong> is NSF/ANSI 42. Chloramine needs a filter with a specific chloramine claim.</li>
+<li><strong>Microplastics</strong> is a claim under NSF/ANSI 401.</li>
+<li><strong>Hard water</strong> calls for an ion-exchange water softener (NSF/ANSI 44 is the standard for softeners). Salt-free conditioners do not remove hardness minerals; makers say they reduce scale buildup.</li>
+<li><strong>Iron and rotten-egg smell</strong> on a well usually need an oxidizing iron filter sized from a lab test, ahead of any softener or carbon filter.</li>
+<li><strong>Bacteria or coliform</strong> is a matter for your local health department first (usually well disinfection and retesting). Ultraviolet systems certified under NSF/ANSI 55 are the filter-side option; none are in our database yet.</li>
+<li><strong>Renters</strong> see pitchers, countertop units and under-sink filters that feed the existing faucet without drilling. Whole-house systems, softeners and drilled faucets are left out.</li>
+</ul>
+<p>Certification facts come from NSF's <a href="https://info.nsf.org/Certified/DWTU/">drinking water treatment unit listings</a>, IAPMO's <a href="https://pld.iapmo.org/">product listing directory</a>, WQA's <a href="https://wqa.org/find-certified-products/">certified product listings</a> and each maker's own performance data sheet, linked from each product's sources. EPA's guide to <a href="https://www.epa.gov/water-research/identifying-drinking-water-filters-certified-reduce-pfas">filters certified to reduce PFAS</a> explains the PFAS claims. A filter certified to reduce a contaminant has not been shown to reduce it to any particular level in your home; read the listing for the tested amounts.</p>
+<p><strong>Installation:</strong> under-sink reverse osmosis needs a drain connection (with an air gap where code requires one) and usually a faucet hole; tankless models need an outlet under the sink. Whole-house systems and softeners go on the main line and softeners need a drain and power. Follow local plumbing codes; many people use a licensed plumber.</p>
+<h2>Related tools</h2>
+<ul>
+<li>Water filter cost calculator (five-year cost and RO waste water): coming next</li>
+<li>Water filter certification checker: coming soon</li>
+<li><a href="/guides/">All guides</a></li>
+</ul>
+</div>
+<script>
+(function(){
+var DB={{products_json}};
+var $=function(i){return document.getElementById(i)};
+var NAMES={chlorine:"chlorine",chloramine:"chloramine",lead:"lead",pfas:"PFAS (PFOA/PFOS)",nitrate:"nitrate",arsenic:"arsenic",fluoride:"fluoride",tds:"TDS",vocs:"VOCs",microplastics:"microplastics",cysts:"cysts",hardness:"hardness",iron:"iron",sediment:"sediment"};
+var CAT={"reverse-osmosis":"Under-sink reverse osmosis","countertop-ro":"Countertop reverse osmosis","under-sink":"Under-sink carbon filter","countertop":"Countertop carbon filter","pitcher":"Pitcher","whole-house":"Whole-house filter","softener":"Salt-based softener","salt-free-conditioner":"Salt-free conditioner"};
+var DRINK_CERT=["chlorine","chloramine","lead","pfas","nitrate","arsenic","fluoride","tds","vocs","microplastics"];
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function money(x){return x==null?"not shown":"$"+(Math.round(x*100)/100).toLocaleString(undefined,{minimumFractionDigits:0,maximumFractionDigits:2})}
+function certFor(p,k){ // returns null | "verified" | "maker"
+ if(p.certified_reduces.indexOf(k)<0)return null;
+ var re={chlorine:/chlorine/i,chloramine:/chloramine/i,lead:/lead\b/i,pfas:/pfo|pfas/i,nitrate:/nitrate/i,arsenic:/arsenic/i,fluoride:/fluoride/i,tds:/tds/i,vocs:/voc/i,microplastics:/microplastic/i,cysts:/cyst/i}[k];
+ var v=p.certifications.some(function(c){return c.verified&&re&&re.test(c.covers)});
+ return v?"verified":"maker"}
+function rec(title,body,warn){return '<div class="rec'+(warn?' warn':'')+'"><h3>'+title+'</h3><p>'+body+'</p></div>'}
+function run(){
+ var src=$("ff-src").value,home=$("ff-home").value,scope=$("ff-scope").value,size=$("ff-size").value,style=$("ff-type").value;
+ var budget=parseFloat($("ff-budget").value);if(isNaN(budget))budget=Infinity;
+ var picks=Array.prototype.filter.call($("ff-concerns").querySelectorAll("input"),function(i){return i.checked}).map(function(i){return i.value});
+ var drinkPicks=picks.filter(function(k){return DRINK_CERT.indexOf(k)>=0});
+ var needRO=picks.some(function(k){return["nitrate","arsenic","fluoride","tds"].indexOf(k)>=0});
+ var out=[],cats=[];
+ if(picks.indexOf("bacteria")>=0)out.push(rec("Bacteria or coliform: call your health department first","A positive bacteria test is not something to solve with a filter alone. Your local or state health department can advise on disinfecting the well and retesting. Ultraviolet systems certified under NSF/ANSI 55 are the filter-side option; we have not added any to our database yet.",true));
+ var wantDrink=scope!=="house",wantHouse=scope!=="drink";
+ if(home==="rent"&&wantHouse){out.push(rec("Renting: whole-house systems are usually off the table","Whole-house filters and softeners go on the main water line, which needs the owner's permission and usually a plumber. Ask your landlord, or focus on drinking water and a shower filter.",true));wantHouse=false;wantDrink=true}
+ if(wantDrink){
+  if(needRO){
+   if(home==="rent"||style==="countertop"||style==="pitcher"){cats.push("countertop-ro");out.push(rec("Drinking water: countertop reverse osmosis","You picked "+picks.filter(function(k){return["nitrate","arsenic","fluoride","tds"].indexOf(k)>=0}).map(function(k){return NAMES[k]}).join(", ")+". Reverse osmosis is the system type certified under NSF/ANSI 58 for those claims. A countertop unit needs no drilling or drain; it plugs in and you fill and empty its tanks by hand."+(style==="pitcher"?" Standard pitchers are not certified for these.":"")))}
+   else{cats.push("reverse-osmosis","countertop-ro");out.push(rec("Drinking water: reverse osmosis","You picked "+picks.filter(function(k){return["nitrate","arsenic","fluoride","tds"].indexOf(k)>=0}).map(function(k){return NAMES[k]}).join(", ")+". Reverse osmosis is the system type certified under NSF/ANSI 58 for those claims. Under-sink RO needs a drain connection and usually a faucet hole; it sends some water down the drain for every gallon it makes (see the pure:drain figures in the table)."))}
+  }else if(drinkPicks.length){
+   var c=style==="pitcher"?["pitcher"]:style==="countertop"?["countertop","countertop-ro"]:style==="under-sink"?["under-sink","reverse-osmosis"]:["pitcher","countertop","under-sink","reverse-osmosis","countertop-ro"];
+   cats=cats.concat(c);
+   out.push(rec("Drinking water: a certified carbon filter may be enough","For "+drinkPicks.map(function(k){return NAMES[k]}).join(", ")+", look for NSF/ANSI 42 (chlorine taste), 53 (lead, PFAS, VOCs) or 401 (microplastics) claims for those contaminants on the listing. Reverse osmosis also covers them and adds TDS, nitrate and fluoride, at a higher price and with waste water. Check the 'Certified for your picks' column below."))
+  }else if(wantDrink&&!picks.length){cats=cats.concat(["pitcher","countertop","under-sink"]);out.push(rec("Nothing picked yet","Tick what your water report or lab test shows, or what you notice, to narrow the list."))}
+ }
+ if(wantHouse||(scope!=="drink"&&home!=="rent")){
+  if(picks.indexOf("hardness")>=0&&home!=="rent"){cats.push("softener","salt-free-conditioner");out.push(rec("Hard water: a salt-based water softener","Only an ion-exchange softener removes the calcium and magnesium that cause hardness. Salt-free conditioners leave the minerals in the water; their makers say they reduce scale buildup, and owners still report spots. A softener needs a drain and power, and salt."))}
+  if(picks.indexOf("iron")>=0&&home!=="rent"){cats.push("whole-house");out.push(rec(src==="well"?"Iron or rotten-egg smell on a well: an oxidizing iron filter, sized from a lab test":"Iron or sulfur smell: test before you buy",src==="well"?"Iron, manganese and hydrogen sulfide are usually treated by oxidation (air injection, chlorine or greensand) before sediment, carbon or a softener. Order matters, and each system has maximum iron and sulfur levels set by its maker, so get a certified lab test first.":"On city water, rust or a rotten-egg smell is worth reporting to your utility. Hot-water-only smells often come from the water heater."))}
+  if(wantHouse&&(picks.indexOf("chlorine")>=0||picks.indexOf("chloramine")>=0||picks.indexOf("sediment")>=0||picks.indexOf("vocs")>=0)){cats.push("whole-house");out.push(rec("Whole house: a carbon whole-house filter","Whole-house carbon filters mainly target chlorine taste and odor and sediment for showers and appliances. None of the whole-house systems in our database showed a contaminant-reduction certification; their makers cite lab tests. Size by flow: "+(size==="large"?"for 4+ bathrooms look for 12 to 15 GPM or more.":size==="mid"?"for 2 to 3 bathrooms, about 7 to 12 GPM.":"for 1 to 2 bathrooms, 7 GPM or more is plenty.")+" Pair it with a drinking-water filter if you also picked lead, PFAS or nitrate."))}
+  if(src==="well"&&wantHouse&&picks.indexOf("sediment")>=0)out.push(rec("Well with sediment","Put a sediment filter first, ahead of carbon, softeners or reverse osmosis, so they don't clog early."))
+ }
+ if(!out.length)out.push(rec("Pick what your water report or test shows","Choose at least one item above."));
+ $("ff-out").innerHTML="<h2>What fits</h2>"+out.join("");
+ // table
+ var seen={},list=DB.products.filter(function(p){
+  if(cats.indexOf(p.category)<0||seen[p.id])return false;seen[p.id]=1;
+  if(home==="rent"){if(p.install==="point-of-entry")return false;if(/hole/i.test(p.needs_drilling||""))return false;if(p.needs_drain&&p.install==="under-sink")return false}
+  if(p.price!=null&&p.price>budget)return false;
+  if(p.category==="whole-house"&&picks.indexOf("iron")>=0&&src==="well"&&!p.well_note&&!(picks.indexOf("chlorine")>=0||picks.indexOf("sediment")>=0))return false;
+  return true});
+ var relevant=picks.filter(function(k){return NAMES[k]&&["hardness","iron","sediment"].indexOf(k)<0});
+ list.forEach(function(p){p._score=relevant.filter(function(k){return certFor(p,k)}).length+(picks.indexOf("iron")>=0&&p.well_note?5:0)+(picks.indexOf("hardness")>=0&&p.category==="softener"?4:0)});
+ list.sort(function(a,b){return b._score-a._score||((a.price==null?1e9:a.price)-(b.price==null?1e9:b.price))});
+ var tb=$("ff-table").querySelector("tbody");tb.innerHTML="";
+ if(!list.length){tb.innerHTML='<tr><td colspan="6">No model in our database fits all of these choices. Try a higher budget or another filter style.</td></tr>'}
+ list.forEach(function(p){
+  var yes=[],no=[];
+  relevant.forEach(function(k){var c=certFor(p,k);if(c)yes.push('<span class="badge '+(c==="verified"?"ok":"maker")+'">'+esc(NAMES[k])+'</span>');else no.push(NAMES[k])});
+  var std=p.certifications.map(function(c){return c.standard}).filter(function(s){return /NSF\/ANSI (42|53|58|401|44|55)/.test(s)}).join(", ");
+  var extra=p.category==="softener"||p.category==="salt-free-conditioner"?(p.category==="softener"?"Removes hardness (ion exchange)":"Does not remove hardness; maker claims scale reduction"):p.well_note?esc(p.well_note):"";
+  var meta=[];if(p.pure_to_drain)meta.push("pure:drain "+esc(p.pure_to_drain));if(p.flow_gpd)meta.push(p.flow_gpd+" GPD");if(p.flow_gpm)meta.push(p.flow_gpm+" GPM");if(p.tank&&p.tank!=="n/a")meta.push(p.tank);if(p.needs_power)meta.push("needs power");if(p.needs_drain)meta.push("needs drain");
+  tb.insertAdjacentHTML("beforeend","<tr><td><a href=\""+esc(p.url)+"\" rel=\"nofollow noopener\" target=\"_blank\">"+esc(p.brand+" "+p.model)+"</a><div class=\"hint\" style=\"font-size:12.5px;color:var(--muted)\">"+meta.join(" · ")+"</div></td><td>"+esc(CAT[p.category])+"</td><td>"+(yes.join(" ")||(relevant.length?"none of your picks":"–"))+(std?'<div class="hint" style="font-size:12.5px;color:var(--muted)">'+esc(std)+"</div>":"")+(extra?'<div class="hint" style="font-size:12.5px;color:var(--muted)">'+extra+"</div>":"")+"</td><td>"+(no.length?esc(no.join(", ")):"–")+"</td><td>"+money(p.price)+(p.price_note?'<div class="hint" style="font-size:12.5px;color:var(--muted)">'+esc(p.price_note)+"</div>":"")+"</td><td>"+(p.filter_cost_per_year!=null?money(p.filter_cost_per_year):"not published")+"</td></tr>")});
+ $("ff-checked").textContent="Prices, specs and certifications checked "+DB.checked+". Prices change often; confirm on the seller's page. A model missing a reduction may still reduce it; it just is not certified for it (some makers cite their own lab tests, shown on the product's page).";
+}
+$("ff").addEventListener("change",run);$("ff").addEventListener("input",run);run();
+})();
+</script>
