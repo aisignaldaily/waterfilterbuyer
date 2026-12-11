@@ -37,7 +37,7 @@ Searcher-wording title and H2s (from Google/Bing autocomplete); answer-first sen
 Before choosing a topic, read research/pain-gaps.md (when present). Prefer its topics and add its table columns where they apply.
 
 ## Launch plan
-Launch target: 30 guides, a product database and the tools. Until 30 guides are live, the daily task writes two guides per run. Then one a day; refresh the oldest guide (30+ days) on Tuesdays and Saturdays. Email raheelsohail@gmail.com only if something fails.
+Launch target: 30 guides, a product database and the tools. The daily task writes two guides per run until 10 guides are live, then one per run until 30 and after; refresh the oldest guide (30+ days) on Tuesdays and Saturdays. Email raheelsohail@gmail.com only if something fails.
 
 ## Topic value check (Raheel's standing rule, added 2026-12-11)
 Before writing ANY guide, pick the topic with the most search value, not just the next one on a list:
