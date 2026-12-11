@@ -71,9 +71,47 @@ How to read the table:
 - Countertop units send reject water to a tank you empty by hand, so none of it reaches your drain unless you pour it away.
 - Filter costs come from each maker's replacement prices and schedules. The math for every row is in our [cost calculator](/water-filter-cost-calculator/).
 
+**Price check (December 11, 2026):** the cheapest system in the table was the Express Water ROALK5D at $209.99 on [expresswater.com](https://www.expresswater.com/products/ro-system-with-alkaline-roalk5d), and the cheapest with a stated low ratio was the Waterdrop G3P600 at $429 on [waterdropfilter.com](https://www.waterdropfilter.com/products/waterdrop-reverse-osmosis-water-filtration-system). Both are the makers' own prices; retailer prices may differ.
+
 ## How much does reverse osmosis waste water cost on your water bill?
 
 For most households it is a few dollars to about $25 a year. Filters cost far more. Here is the math, assuming 2 gallons of RO water a day and a combined water and sewer rate of $6 per 1,000 gallons. That rate is an example; your bill shows your own.
+
+<figure style="margin:24px 0">
+<svg role="img" aria-labelledby="ro-chart-t ro-chart-d" viewBox="0 0 720 358" width="100%" style="max-width:720px;background:#fff;border-radius:12px" xmlns="http://www.w3.org/2000/svg">
+<title id="ro-chart-t">Gallons of drain water per year at 2 gallons of RO water a day</title>
+<desc id="ro-chart-d">Bar chart. Waterdrop G3P800 (3:1, maker): 241 gallons a year; Waterdrop M6CG (3:1, maker): 241 gallons a year; AquaTru Classic (75% efficiency): 241 gallons a year; Waterdrop G3P600 (2:1, maker): 365 gallons a year; AquaTru Carafe (63% efficiency): 429 gallons a year; Aquasana SmartFlow (42.8% recovery): 978 gallons a year; EPA WaterSense limit (2.3): 1,679 gallons a year; Express Water ROALK5D (worst case, 3): 2,190 gallons a year; Typical older RO, per EPA (5): 3,650 gallons a year.</desc>
+<text x="16" y="24" font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#14202B">Drain water per year at 2 gallons of RO water a day</text>
+<text x="290" y="59" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Waterdrop G3P800 (3:1, maker)</text>
+<rect x="300" y="45" width="21" height="20" rx="4" fill="#1F6FA8"/>
+<text x="329" y="59" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">241 gal</text>
+<text x="290" y="93" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Waterdrop M6CG (3:1, maker)</text>
+<rect x="300" y="79" width="21" height="20" rx="4" fill="#1F6FA8"/>
+<text x="329" y="93" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">241 gal</text>
+<text x="290" y="127" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">AquaTru Classic (75% efficiency)</text>
+<rect x="300" y="113" width="21" height="20" rx="4" fill="#1F6FA8"/>
+<text x="329" y="127" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">241 gal</text>
+<text x="290" y="161" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Waterdrop G3P600 (2:1, maker)</text>
+<rect x="300" y="147" width="32" height="20" rx="4" fill="#1F6FA8"/>
+<text x="340" y="161" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">365 gal</text>
+<text x="290" y="195" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">AquaTru Carafe (63% efficiency)</text>
+<rect x="300" y="181" width="38" height="20" rx="4" fill="#1F6FA8"/>
+<text x="346" y="195" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">429 gal</text>
+<text x="290" y="229" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Aquasana SmartFlow (42.8% recovery)</text>
+<rect x="300" y="215" width="86" height="20" rx="4" fill="#1F6FA8"/>
+<text x="394" y="229" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">978 gal</text>
+<text x="290" y="263" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">EPA WaterSense limit (2.3)</text>
+<rect x="300" y="249" width="147" height="20" rx="4" fill="#B5562B"/>
+<text x="455" y="263" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">1,679 gal</text>
+<text x="290" y="297" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Express Water ROALK5D (worst case, 3)</text>
+<rect x="300" y="283" width="192" height="20" rx="4" fill="#8A96A0"/>
+<text x="500" y="297" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">2,190 gal</text>
+<text x="290" y="331" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Typical older RO, per EPA (5)</text>
+<rect x="300" y="317" width="320" height="20" rx="4" fill="#8A96A0"/>
+<text x="628" y="331" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">3,650 gal</text>
+</svg>
+<figcaption style="font-size:13px;color:var(--muted-2);margin-top:8px">Our chart: drain gallons = 2 × 365 × gallons drained per gallon made, using the ratios in the comparison table above (makers' pages and data sheets, checked December 11, 2026) and EPA's WaterSense figures. Real drain water is usually higher than rated.</figcaption>
+</figure>
 
 | Gallons drained per gallon made | Drain water per year | Cost per year at $6 per 1,000 gal | Over 5 years |
 |---|---|---|---|
@@ -110,7 +148,7 @@ Yes, for jobs that don't need drinking water, as long as you collect it rather t
 - You can't add a drain connection and don't want a countertop unit you fill and empty.
 - Your water is very hard and you haven't tested it. Hardness shortens membrane life, and some makers set limits; a [water softener](/softeners/) may be the first step.
 
-Start with your utility's annual [Consumer Confidence Report](https://www.epa.gov/ccr) or, for a private well, a test from a state-certified lab. Then use the [water filter finder](/water-filter-finder/) to see which filter types and certified models match what it shows.
+Start with your utility's annual [Consumer Confidence Report](https://www.epa.gov/ccr) or, for a private well, a test from a state-certified lab. Then use the [water filter finder](/water-filter-finder/) to see which filter types and certified models match what it shows. To see which RO systems are certified for a specific contaminant, use the [certification checker](/water-filter-certification-checker/).
 
 ## Installation notes
 

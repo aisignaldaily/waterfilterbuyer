@@ -29,3 +29,8 @@ Record of topics chosen (with the exact searcher wording used) and runner-ups, s
   3. "water softener vs whole house filter" (both engines)
   4. "best reverse osmosis system for renters"
 - Note: Google/Bing suggest URLs and Semrush (no API units) were blocked at first this run; a retry of WebFetch worked.
+
+## 2026-12-11 (run 3, live session at Raheel's request): tool 3
+- Tool 3 built: /water-filter-certification-checker/ (standard per contaminant, certified models with status "listing checked" or "maker states", and a separate "claimed, but not certified" list from the new products.json field claims_only). All three tools now exist; tools.html no longer says "coming", so daily runs go straight to guides.
+- RO waste guide updated to the new money checklist: original SVG chart (drain gallons per year), a "Price check" line, and a link to the checker.
+- Still open: IAPMO (pld.iapmo.org) and WQA directories are script-driven and did not load through WebFetch; NSF has no AquaTru listing (it is IAPMO-certified per the maker). Verify in a browser when one is available.

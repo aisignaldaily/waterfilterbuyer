@@ -112,7 +112,7 @@ gtag('js',new Date());gtag('config','G-V6F1H6G78C');
 <h2>Related tools</h2>
 <ul>
 <li><a href="/water-filter-cost-calculator/">Water filter cost calculator: five-year cost, cost per gallon and RO waste water</a></li>
-<li>Water filter certification checker: coming soon</li>
+<li><a href="/water-filter-certification-checker/">Is my water filter certified? Certification checker</a></li>
 <li><a href="/guides/">All guides</a></li>
 </ul>
 </div>
@@ -120,7 +120,7 @@ gtag('js',new Date());gtag('config','G-V6F1H6G78C');
 (function(){
 var DB={
  "checked": "2026-12-11",
- "notes": "Figures from each maker's own page (or the named retailer when the maker page showed no price) on the date checked. null = not stated or not readable. certifications[].verified = true only when we opened the certifier's own listing; otherwise basis says where the claim came from (maker data sheet, certificate copy hosted by the maker, or maker states). certified_reduces lists only contaminants on a certification listing or a maker document naming the certifier and standard. Prices change often; show them as of the date checked.",
+ "notes": "Figures from each maker's own page (or the named retailer when the maker page showed no price) on the date checked. null = not stated or not readable. certifications[].verified = true only when we opened the certifier's own listing; otherwise basis says where the claim came from (maker data sheet, certificate copy hosted by the maker, or maker states). certified_reduces lists only contaminants on a certification listing or a maker document naming the certifier and standard. Prices change often; show them as of the date checked. claims_only lists contaminants the maker claims (own or third-party lab tests, or marketing) without a certification we found.",
  "products": [
   {
    "id": "waterdrop-g3p600",
@@ -188,7 +188,8 @@ var DB={
     "https://cdn.shopify.com/s/files/1/0078/6156/7570/files/WC-13976_58_20230318.pdf",
     "https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=G3P600"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": []
   },
   {
    "id": "waterdrop-g3p800",
@@ -254,7 +255,11 @@ var DB={
     "https://www.waterdropfilter.com/products/tankless-reverse-osmosis-system-wd-g3p800-w-fc-1",
     "https://cdn.shopify.com/s/files/1/0078/6156/7570/files/WC-13976_58_20230318.pdf"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "lead",
+    "bacteria"
+   ]
   },
   {
    "id": "ispring-rcc7ak",
@@ -305,7 +310,11 @@ var DB={
     "https://www.ispringfilter.com/ispring-greatwell-mc7-reverse-osmosis-ro-membrane-replacement-75-gpd-1175-x-175",
     "https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=RCC7AK"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "lead",
+    "fluoride"
+   ]
   },
   {
    "id": "express-water-roalk5d",
@@ -343,7 +352,12 @@ var DB={
     "https://www.expresswater.com/products/ro-system-with-alkaline-roalk5d",
     "https://www.expresswater.com/collections/ro-system-filter-sets"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "lead",
+    "chlorine",
+    "fluoride"
+   ]
   },
   {
    "id": "apec-roes-50",
@@ -394,7 +408,13 @@ var DB={
     "https://www.apecwater.com/products/pre-filter-set-for-essence-ro-systems-10-stage-1-2-3",
     "https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=ROES-50"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "arsenic",
+    "lead",
+    "pfas",
+    "fluoride"
+   ]
   },
   {
    "id": "aquasana-smartflow-ro",
@@ -479,7 +499,8 @@ var DB={
     "https://www.aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw9bb56656/PDF/AQ-SFRO2_Install.pdf",
     "https://www.aquasana.com/water-filter-replacements/reverse-osmosis-water-filter-replacements/smart-flow-reverse-osmosis-filter-replacements-100368688.html"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": []
   },
   {
    "id": "us-water-aquapurion-5-stage-ro",
@@ -517,7 +538,14 @@ var DB={
     "https://uswatersystems.com/products/us-water-aquapurion-5-stage-reverse-osmosis-system-with-enhanced-chloramine-removal",
     "https://uswatersystems.com/pages/reverse-osmosis-comparison"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "arsenic",
+    "fluoride",
+    "lead",
+    "cysts",
+    "tds"
+   ]
   },
   {
    "id": "aquatru-classic",
@@ -605,7 +633,13 @@ var DB={
     "https://aquatru.com/products/reverse-osmosis-filter",
     "https://cdn.shopify.com/s/files/1/0549/6556/7706/files/AquaTru_Performance_Data.pdf"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "chloramine",
+    "arsenic",
+    "nitrate",
+    "microplastics"
+   ]
   },
   {
    "id": "aquatru-carafe",
@@ -689,7 +723,8 @@ var DB={
     "https://aquatru.com/products/carafe-reverse-osmosis-filter",
     "https://shop.aquatruwater.com/wp-content/uploads/2024/12/AQT_PerfDataSheet_Carafe_10.24_R3_WEB-1.pdf"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": []
   },
   {
    "id": "waterdrop-m6cg",
@@ -743,7 +778,15 @@ var DB={
    "sources": [
     "https://www.waterdropfilter.com/products/countertop-reverse-osmosis-system"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "tds",
+    "pfas",
+    "nitrate",
+    "fluoride",
+    "arsenic",
+    "lead"
+   ]
   },
   {
    "id": "aquasana-claryum-3-stage",
@@ -815,7 +858,8 @@ var DB={
     "https://www.aquasana.com/water-filter-replacements/under-sink-water-filter-replacements/claryum-3-stage-filter-replacements-100236384.html",
     "https://www.aquasana.com/info/aquasana-certified-products-pd.html"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": []
   },
   {
    "id": "aquasana-clean-water-machine",
@@ -887,7 +931,8 @@ var DB={
     "https://www.aquasana.com/replacement-water-filters",
     "https://www.aquasana.com/info/aquasana-certified-products-pd.html"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": []
   },
   {
    "id": "waterdrop-10ua",
@@ -945,7 +990,8 @@ var DB={
     "https://www.waterdropfilter.com/pages/nsf",
     "https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=10UA"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": []
   },
   {
    "id": "epic-smart-shield",
@@ -1015,7 +1061,11 @@ var DB={
     "https://www.epicwaterfilters.com/products/replacement-filter-for-epic-smart-shield-under-sink-water-filter-system",
     "https://cdn.shopify.com/s/files/1/1681/3573/files/Epic_Smart_Shield_-_NSF_ANSI_53.pdf"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "pfas",
+    "microplastics"
+   ]
   },
   {
    "id": "ispring-us31",
@@ -1061,7 +1111,11 @@ var DB={
    "sources": [
     "https://www.ispringfilter.com/ispring-us31-3-stage-undersink-high-capacity-tankless-drinking-water-filtration-system-includes-sediment-carbon-block-filters"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "chlorine",
+    "pfas"
+   ]
   },
   {
    "id": "brita-tahoe-elite",
@@ -1130,7 +1184,8 @@ var DB={
     "https://info.nsf.org/Certified/DWTU/Listings.asp?CompanyName=Brita",
     "https://www.target.com/p/brita-2ct-elite-replacement-water-filter-for-pitchers-and-dispensers/-/A-51847372"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": []
   },
   {
    "id": "waterdrop-chubby",
@@ -1179,7 +1234,10 @@ var DB={
     "https://www.waterdropfilter.com/a/s/products/water-filter-pitcher-chubby-blue",
     "https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=WD-PT-04B"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "hardness"
+   ]
   },
   {
    "id": "zerowater-10-cup",
@@ -1239,7 +1297,10 @@ var DB={
     "https://www.walmart.com/ip/22388191",
     "https://www.walmart.com/ip/13724329"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "tds"
+   ]
   },
   {
    "id": "clearly-filtered-pitcher",
@@ -1296,7 +1357,13 @@ var DB={
     "https://clearlyfiltered.com/products/clean-water-pitcher",
     "https://clearlyfiltered.com/products/clean-water-pitcher-replacement-filter"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "fluoride",
+    "lead",
+    "pfas",
+    "microplastics"
+   ]
   },
   {
    "id": "pur-plus-11-cup",
@@ -1364,7 +1431,10 @@ var DB={
     "https://www.pur.com/wp-content/uploads/PUR_PDS_Pitcher_Filters_PPF951K.pdf",
     "https://www.walmart.com/ip/779699842"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "pfas"
+   ]
   },
   {
    "id": "springwell-cf1",
@@ -1401,7 +1471,12 @@ var DB={
    "sources": [
     "https://springwellwater.com/product/water-filters/whole-house-water-filters"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "chlorine",
+    "chloramine",
+    "pfas"
+   ]
   },
   {
    "id": "springwell-ws1",
@@ -1438,7 +1513,10 @@ var DB={
    "sources": [
     "https://www.springwellwater.com/product/well-water/whole-house-iron-filter/"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "iron"
+   ]
   },
   {
    "id": "aquasana-rhino-wh-1000",
@@ -1486,7 +1564,13 @@ var DB={
     "https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/PDF/WH-1000_Performance_Data.pdf",
     "https://www.aquasana.com/water-filter-replacements/whole-house-filter-replacements/rhino-1-million-gallons-tank-replacement-100237131.html"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "chlorine",
+    "lead",
+    "pfas",
+    "microplastics"
+   ]
   },
   {
    "id": "ispring-wgb32b",
@@ -1525,7 +1609,12 @@ var DB={
     "https://zoro.com/ispring-3stage-whole-house-water-filter-replacement-pack-3pk-f3wgb32b/i/G507019243",
     "https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=WGB32B"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "chlorine",
+    "chloramine",
+    "vocs"
+   ]
   },
   {
    "id": "express-water-wh300scks",
@@ -1563,7 +1652,13 @@ var DB={
     "https://www.expresswater.com/products/heavy-metal-whole-house",
     "https://www.homedepot.com/p/308246597"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "chlorine",
+    "chloramine",
+    "lead",
+    "iron"
+   ]
   },
   {
    "id": "waterdrop-wd-whf3t-pg",
@@ -1609,7 +1704,10 @@ var DB={
    "sources": [
     "https://www.waterdropfilter.com/es/products/whole-house-water-filter-for-tap-water-wd-whf3t-pg"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "chlorine"
+   ]
   },
   {
    "id": "culligan-wh-hd200-c",
@@ -1647,7 +1745,8 @@ var DB={
     "https://www.truevalue.com/product/404472/culligan-1-in-whole-house-heavy-duty-water-filter-system-for-wh-hd200-c-404472/",
     "https://www.tractorsupply.com/tsc/product/culligan-culligan-p25-bbsa-heavy-duty-water-filter-cartridge-1264608"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": []
   },
   {
    "id": "springwell-ss1",
@@ -1684,7 +1783,8 @@ var DB={
    "sources": [
     "https://www.springwellwater.com/product/water-softeners/salt-water-softeners/"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": []
   },
   {
    "id": "us-water-matrixx-mxx-100",
@@ -1730,7 +1830,8 @@ var DB={
    "sources": [
     "https://www.uswatersystems.com/products/matrixx-smart-metered-water-softener"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": []
   },
   {
    "id": "springwell-futuresoft-fs1",
@@ -1767,7 +1868,10 @@ var DB={
    "sources": [
     "https://www.springwellwater.com/product/water-softeners/salt-free-water-softeners/"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "hardness"
+   ]
   },
   {
    "id": "aquasana-salt-free-conditioner",
@@ -1804,7 +1908,10 @@ var DB={
    "sources": [
     "https://aquasana.com/salt-free-water-softeners/whole-house-simplysoft"
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-11",
+   "claims_only": [
+    "hardness"
+   ]
   }
  ]
 };

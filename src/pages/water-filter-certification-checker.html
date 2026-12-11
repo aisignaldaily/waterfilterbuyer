@@ -1,0 +1,98 @@
+---
+title: Is My Water Filter Certified? NSF/ANSI Certification Checker | Water Filter Buyer
+description: Pick what you want reduced (chlorine, lead, PFAS, fluoride, nitrate, hardness and more) and see which NSF/ANSI standard covers it, which filters in our database are certified for it, and which only cite the maker's own lab tests.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Certification checker</p>
+<h1>Is my water filter certified for what I want reduced?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Pick a contaminant. The checker shows which NSF/ANSI standard covers it, which filters in our database are certified to reduce it (and by whom), and which filters make the claim based only on the maker's own lab tests. "Tested to NSF standards" is not the same as certified.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<form class="calc" id="ck" onsubmit="return false">
+<label for="ck-c">What do you want reduced?</label>
+<select id="ck-c">
+<option value="chlorine">Chlorine (taste and odor)</option>
+<option value="chloramine">Chloramine</option>
+<option value="lead" selected>Lead</option>
+<option value="pfas">PFAS (PFOA, PFOS and others)</option>
+<option value="nitrate">Nitrate</option>
+<option value="arsenic">Arsenic</option>
+<option value="fluoride">Fluoride</option>
+<option value="tds">Total dissolved solids (TDS)</option>
+<option value="vocs">VOCs (volatile organic chemicals)</option>
+<option value="cysts">Cysts (such as Cryptosporidium and Giardia)</option>
+<option value="microplastics">Microplastics</option>
+<option value="hardness">Hardness (calcium and magnesium)</option>
+<option value="bacteria">Bacteria and viruses</option>
+</select>
+<div id="ck-std" aria-live="polite" style="margin-top:16px"></div>
+</form>
+<h2 id="ck-h">Certified filters in our database</h2>
+<p><span class="badge ok">listing checked</span> We opened the certifier's own listing and the claim is on it. <span class="badge maker">maker states</span> The maker names the certifier and standard (in a data sheet, certificate copy or product page), but we have not yet been able to open the certifier's listing. Check it yourself with the directory links below the table.</p>
+<div class="table-wrap"><table id="ck-table"><thead><tr><th>Filter</th><th>Type</th><th>Standard and certifier</th><th>Status</th><th>Price checked</th></tr></thead><tbody></tbody></table></div>
+<h2>Claimed, but not certified</h2>
+<p>These filters claim to reduce it (the maker says, from its own or third-party lab tests or marketing), but we found no certification for that claim. They may still reduce it; there is just no independent certification behind the claim.</p>
+<div id="ck-claims"></div>
+<p class="calc-note" id="ck-checked"></p>
+<h2>How to check a certification yourself</h2>
+<ol>
+<li>Find the exact model number on the box or the maker's page. Certifications are model-specific, and color or factory variants can carry different claims (NSF lists the white iSpring RCC7AK for TDS only, while the black and brushed-nickel versions carry more claims).</li>
+<li>Search the certifier's directory: <a href="https://info.nsf.org/Certified/DWTU/">NSF drinking water treatment listings</a>, <a href="https://pld.iapmo.org/">IAPMO product listing directory</a>, <a href="https://wqa.org/?p=742">WQA certified products</a>, and the UL Solutions and CSA directories.</li>
+<li>Check that the listing names the contaminant you care about, not just the standard. NSF/ANSI 53 and 58 contain many optional claims, and a filter can be certified under them for one claim and not others.</li>
+<li>Read the maker's performance data sheet for the tested amounts. EPA says a filter for lead should be certified to NSF/ANSI 53 for lead reduction, and EPA's guide lists NSF, IAPMO R&T, WQA, UL Solutions and CSA as certifiers (<a href="https://epa.gov/system/files/documents/2024-06/how-to-id-filters-certified-to-reduce-lead-in-drinking-water-epa_june-2024.pdf">EPA, June 2024</a>).</li>
+</ol>
+<p>A certification says a model reduced a contaminant under test conditions. It doesn't tell you what's in your own water. Start from your utility's annual <a href="https://www.epa.gov/ccr">Consumer Confidence Report</a> or, for a private well, a state-certified lab test.</p>
+<p>Standards descriptions come from NSF's <a href="https://www.nsf.org/consumer-resources/articles/standards-water-treatment-systems">guide to water treatment standards</a>, the <a href="https://www.nsf.org/gb/en/knowledge-library/nsf-ansi-58-reverse-osmosis-drinking-water-treatment-systems">NSF/ANSI 58 overview</a>, NSF's <a href="https://www.nsf.org/knowledge-library/forever-chemicals-advancement-filtration-standards">PFAS standards timeline</a> and EPA's guide to <a href="https://www.epa.gov/water-research/identifying-drinking-water-filters-certified-reduce-pfas">filters certified to reduce PFAS</a>.</p>
+<h2>Related tools</h2>
+<ul>
+<li><a href="/water-filter-finder/">Which water filter do I need? Water filter finder</a></li>
+<li><a href="/water-filter-cost-calculator/">Water filter cost calculator: five-year cost and RO waste water</a></li>
+<li><a href="/guides/how-much-water-does-reverse-osmosis-waste/">How much water does reverse osmosis waste?</a></li>
+</ul>
+</div>
+<script>
+(function(){
+var DB={{products_json}};
+var $=function(i){return document.getElementById(i)};
+var CAT={"reverse-osmosis":"Under-sink RO","countertop-ro":"Countertop RO","under-sink":"Under-sink carbon","countertop":"Countertop carbon","pitcher":"Pitcher","whole-house":"Whole house","softener":"Softener","salt-free-conditioner":"Salt-free conditioner"};
+var RE={chlorine:/chlorine/i,chloramine:/chloramine/i,lead:/\blead\b(?!-free)/i,pfas:/pfo|pfas/i,nitrate:/nitrate/i,arsenic:/arsenic/i,fluoride:/fluoride/i,tds:/\btds\b|dissolved solids/i,vocs:/voc|benzene/i,cysts:/cyst/i,microplastics:/microplastic/i,hardness:/hardness|scale|soften/i,bacteria:/bacteri|virus|microb|\buv\b/i};
+var STD={
+chlorine:["NSF/ANSI 42","NSF/ANSI 42 covers aesthetic claims such as chlorine and taste and odor. Shower filters use NSF/ANSI 177 (free chlorine only). Chlorine is often the only claim a cheap filter is certified for."],
+chloramine:["NSF/ANSI 42","Chloramine reduction is a separate NSF/ANSI 42 claim from chlorine. Many carbon filters certified for chlorine are not certified for chloramine, so check for the word chloramine on the listing."],
+lead:["NSF/ANSI 53 (carbon) or 58 (RO)","Lead reduction is a health-effect claim under NSF/ANSI 53, and an optional claim under NSF/ANSI 58 for reverse osmosis. EPA says to look for NSF/ANSI 53 certification for lead reduction, plus NSF/ANSI 42 Class I particulate reduction."],
+pfas:["NSF/ANSI 53 or 58 (formerly P473)","PFOA and PFOS reduction moved into NSF/ANSI 53 and 58 in 2017 (it was protocol P473 before), and a Total PFAS claim was added in 2022. EPA notes that certifications do not yet show reduction to its 2024 PFAS drinking water limits. Check which PFAS a listing names."],
+nitrate:["NSF/ANSI 58","Nitrate/nitrite reduction is an optional claim under NSF/ANSI 58, so look for reverse osmosis systems whose listing includes it. Carbon filters are generally not certified for nitrate."],
+arsenic:["NSF/ANSI 58","Arsenic reduction (pentavalent arsenic) is an optional NSF/ANSI 58 claim. Trivalent arsenic is harder to remove, and some data sheets note poor reduction of it. A lab test tells you which form you have."],
+fluoride:["NSF/ANSI 58","Fluoride reduction is an optional NSF/ANSI 58 claim, carried by only some reverse osmosis listings. Standard pitchers and carbon filters are generally not certified for fluoride; Brita, for example, makes no fluoride claim. We report certification facts only; your CCR shows your utility's fluoride level."],
+tds:["NSF/ANSI 58 (required claim)","TDS reduction is the one claim every NSF/ANSI 58 reverse osmosis system must meet. TDS measures dissolved minerals and salts. It is not a safety score; a low TDS reading says nothing about lead, PFAS or bacteria."],
+vocs:["NSF/ANSI 53","VOC reduction is a health-effect claim under NSF/ANSI 53, often tested with a surrogate (chloroform) that stands in for a list of VOCs. Some listings name individual VOCs instead."],
+cysts:["NSF/ANSI 53 or 58","Cyst reduction (Cryptosporidium, Giardia) is a claim under NSF/ANSI 53 and an optional claim under 58. It is not the same as bacteria or virus reduction."],
+microplastics:["NSF/ANSI 401","Microplastics reduction is a claim under NSF/ANSI 401, which also covers emerging compounds such as some pharmaceuticals and BPA."],
+hardness:["NSF/ANSI 44","NSF/ANSI 44 covers water softeners that reduce hardness by swapping calcium and magnesium for sodium or potassium. Salt-free conditioners do not remove hardness minerals; makers say they reduce scale buildup, which NSF/ANSI 44 does not certify. None of the softeners in our database showed a system-level NSF/ANSI 44 certification when we checked."],
+bacteria:["NSF/ANSI 55 Class A (UV) or NSF P231","NSF/ANSI 55 Class A covers ultraviolet systems that inactivate bacteria, viruses and cysts; P231 covers microbiological purifiers. Ordinary carbon and RO filters are not certified for bacteria. If a test finds bacteria in a well, contact your health department first. No UV systems are in our database yet."]};
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function money(x){return x==null?"not shown":"$"+(x%1?x.toFixed(2):x)}
+function run(){
+ var k=$("ck-c").value,re=RE[k],s=STD[k];
+ $("ck-std").innerHTML='<div class="rec"><h3>Standard: '+esc(s[0])+'</h3><p>'+esc(s[1])+'</p></div>';
+ var name=$("ck-c").options[$("ck-c").selectedIndex].text;
+ $("ck-h").textContent="Filters certified for "+name.replace(/ \(.*\)/,"").toLowerCase()+" in our database";
+ var tb=$("ck-table").querySelector("tbody");tb.innerHTML="";var certIds={};
+ DB.products.forEach(function(p){
+  if(p.certified_reduces.indexOf(k)<0)return;
+  var cs=p.certifications.filter(function(c){return re.test(c.covers)&&!/only|materials/i.test(c.covers.replace(/lead-free materials/i,""))});
+  if(!cs.length)cs=p.certifications.slice(0,1);
+  certIds[p.id]=1;
+  var verified=cs.some(function(c){return c.verified});
+  var stdtxt=cs.map(function(c){var t=esc(c.standard)+(c.body?" · "+esc(c.body):"");return c.listing_url?'<a href="'+esc(c.listing_url)+'" rel="nofollow noopener" target="_blank">'+t+'</a>':t}).join("<br>");
+  var basis=cs.map(function(c){return c.basis}).filter(function(v,i,a){return a.indexOf(v)===i}).join(", ");
+  var src=p.sources.filter(function(u){return /pdf|nsf\.org|iapmo/i.test(u)})[0];
+  tb.insertAdjacentHTML("beforeend","<tr><td><a href=\""+esc(p.url)+"\" rel=\"nofollow noopener\" target=\"_blank\">"+esc(p.brand+" "+p.model)+"</a></td><td>"+esc(CAT[p.category])+"</td><td>"+stdtxt+'<div style="font-size:12.5px;color:var(--muted)">'+esc(cs.map(function(c){return c.covers}).join("; "))+"</div></td><td>"+(verified?'<span class="badge ok">listing checked</span>':'<span class="badge maker">maker states</span><div style="font-size:12.5px;color:var(--muted)">'+esc(basis)+(src?' · <a href="'+esc(src)+'" rel="nofollow noopener" target="_blank">document</a>':"")+"</div>")+"</td><td>"+money(p.price)+"</td></tr>")});
+ if(!tb.children.length)tb.innerHTML='<tr><td colspan="5">No filter in our database holds a certification for this yet. '+(k==="hardness"?"See the note above on softeners.":k==="bacteria"?"We have not added UV systems yet.":"")+"</td></tr>";
+ var claims=DB.products.filter(function(p){return !certIds[p.id]&&(p.claims_only||[]).indexOf(k)>=0});
+ $("ck-claims").innerHTML=claims.length?"<ul>"+claims.map(function(p){return '<li><a href="'+esc(p.url)+'" rel="nofollow noopener" target="_blank">'+esc(p.brand+" "+p.model)+"</a>: "+esc(p.maker_tested_claims)+"</li>"}).join("")+"</ul>":"<p>None in our database.</p>";
+ $("ck-checked").textContent="Certifications, prices and claims checked "+DB.checked+". Listings change; confirm on the certifier's directory before you buy.";
+}
+$("ck-c").addEventListener("change",run);run();
+})();
+</script>
