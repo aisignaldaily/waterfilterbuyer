@@ -7,6 +7,12 @@ Independent buying guides by Raheel, researched from maker specifications, price
 ## Reverse osmosis
 - [How Much Water Does Reverse Osmosis Waste? Ratios Explained and 10 Systems Compared](https://waterfilterbuyer.com/guides/how-much-water-does-reverse-osmosis-waste/): A typical under-sink reverse osmosis system sends 3 to 5 gallons or more down the drain for every gallon it makes, while newer tankless models claim 0.33 to 0.5. Here is how to read the ratios, what 10 systems state, and what it costs you.
 
+## Under-sink and countertop
+- [Best Water Filter for PFAS: Certified vs Maker-Tested (Under Sink, Pitcher, RO)](https://waterfilterbuyer.com/guides/best-water-filter-for-pfas/): The best water filter for PFAS is one certified under NSF/ANSI 53 or 58 for PFOA/PFOS or Total PFAS reduction, with the listing to prove it. We compare 12 under-sink, pitcher, countertop and RO filters by claim type, certifier and 5-year cost.
+
+## Water softeners
+- [Water Softener vs Water Conditioner: What's the Difference and Which Do You Need?](https://waterfilterbuyer.com/guides/water-softener-vs-water-conditioner/): A water softener removes the calcium and magnesium that make water hard; a salt-free water conditioner leaves them in and only aims to reduce scale. We compare 7 softeners, conditioners and descalers by what they do, certification, running cost and 5-year cost.
+
 ## Tools and site pages
 - [About us | Water Filter Buyer](https://waterfilterbuyer.com/about/): Who runs Water Filter Buyer, why we started it, and how we keep our recommendations independent.
 - [About Raheel, who runs Water Filter Buyer](https://waterfilterbuyer.com/author-raheel/): Raheel runs Water Filter Buyer, an independent site about reverse osmosis systems, under-sink and whole-house water filters, softeners and water testing. How the guides are researched, what has and hasn't been tried in person, and how to get in touch.

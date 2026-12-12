@@ -1404,7 +1404,7 @@ var DB={
     {
      "standard": "NSF/ANSI 53",
      "body": "IAPMO",
-     "covers": "lead, mercury, benzene and other VOCs",
+     "covers": "lead, mercury, benzene and other VOCs; Total PFAS (PPF951K filter, 99.75%)",
      "listing_url": null,
      "verified": false,
      "basis": "maker data sheet"
@@ -1421,9 +1421,10 @@ var DB={
    "certified_reduces": [
     "chlorine",
     "lead",
-    "microplastics"
+    "microplastics",
+    "pfas"
    ],
-   "maker_tested_claims": "The data sheet lists 'Total PFAS 99.75%'; we left PFAS out until the IAPMO listing confirms the standard. PUR says the filter does not filter microbes.",
+   "maker_tested_claims": "The IAPMO data sheet lists Total PFAS under NSF/ANSI 53 for the PPF951K (PUR PLUS) filter only; the basic PPF900Z filter is not certified for it. IAPMO listing not opened by us. PUR says the filter does not filter microbes.",
    "warranty": null,
    "url": "https://www.pur.com/shop/pitchers/11-cup-pitcher-ppt111/",
    "sources": [
@@ -1432,9 +1433,7 @@ var DB={
     "https://www.walmart.com/ip/779699842"
    ],
    "checked": "2026-12-11",
-   "claims_only": [
-    "pfas"
-   ]
+   "claims_only": []
   },
   {
    "id": "springwell-cf1",
@@ -1757,7 +1756,7 @@ var DB={
    "tank": "n/a",
    "price": null,
    "regular_price": null,
-   "price_note": "Price loads by script on the maker page and was not readable on 2026-12-11",
+   "price_note": "No system price shown on the maker page on 2026-12-11",
    "flow_gpd": null,
    "flow_gpm": 11,
    "pure_to_drain": null,
@@ -1778,7 +1777,7 @@ var DB={
    "certifications": [],
    "certified_reduces": [],
    "maker_tested_claims": "Ion-exchange softener (removes hardness minerals). No NSF/ANSI 44 or WQA S-300 certification shown.",
-   "warranty": "Lifetime against defects; 5-year limited on the electronic head",
+   "warranty": "Lifetime against defects on covered parts; 5-year limited on the electronic head; 6-month money-back guarantee",
    "url": "https://www.springwellwater.com/product/water-softeners/salt-water-softeners/",
    "sources": [
     "https://www.springwellwater.com/product/water-softeners/salt-water-softeners/"
@@ -1842,7 +1841,7 @@ var DB={
    "tank": "n/a",
    "price": null,
    "regular_price": null,
-   "price_note": "Price loads by script on the maker page and was not readable on 2026-12-11",
+   "price_note": "No system price shown on the maker page on 2026-12-11",
    "flow_gpd": null,
    "flow_gpm": 12,
    "pure_to_drain": null,
@@ -1907,6 +1906,205 @@ var DB={
    "url": "https://aquasana.com/salt-free-water-softeners/whole-house-simplysoft",
    "sources": [
     "https://aquasana.com/salt-free-water-softeners/whole-house-simplysoft"
+   ],
+   "checked": "2026-12-11",
+   "claims_only": [
+    "hardness"
+   ]
+  },
+  {
+   "id": "larq-under-sink",
+   "brand": "LARQ",
+   "model": "Advanced Under Sink Filter (element 1020569)",
+   "category": "under-sink",
+   "install": "under-sink",
+   "tank": "n/a",
+   "price": 199.0,
+   "regular_price": null,
+   "price_note": null,
+   "flow_gpd": null,
+   "flow_gpm": 1.05,
+   "pure_to_drain": null,
+   "drain_per_gallon": null,
+   "efficiency_note": null,
+   "stages": null,
+   "remineralization": null,
+   "capacity": null,
+   "bathrooms": null,
+   "filter_life": "6 months / 1,452 gallons",
+   "needs_drain": false,
+   "needs_power": false,
+   "needs_drilling": "none (feeds your existing faucet; 3/8 in cold-line fittings)",
+   "uses_salt": false,
+   "well_note": null,
+   "filter_cost_per_year": 198.0,
+   "filter_cost_note": "Replacement $99 every 6 mo = $198/yr ($178/yr on the maker's subscription at $89)",
+   "certifications": [
+    {
+     "standard": "NSF/ANSI 53",
+     "body": "NSF",
+     "covers": "Total PFAS reduction (1,452 gal service cycle)",
+     "listing_url": "https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=LARQ",
+     "verified": true,
+     "basis": "certifier listing"
+    },
+    {
+     "standard": "NSF/ANSI 42",
+     "body": "NSF",
+     "covers": "chlorine, taste and odor, nominal particulate class I",
+     "listing_url": "https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=LARQ",
+     "verified": true,
+     "basis": "certifier listing"
+    }
+   ],
+   "certified_reduces": [
+    "pfas",
+    "chlorine"
+   ],
+   "maker_tested_claims": "The maker says it is 'independently tested' to NSF/ANSI 53 and 401 for lead, pharmaceuticals and VOCs; those claims are not on the NSF listing.",
+   "warranty": "1 year limited",
+   "url": "https://www.livelarq.com/home/larq-under-sink-water-filter",
+   "sources": [
+    "https://www.livelarq.com/home/larq-under-sink-water-filter",
+    "https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=LARQ"
+   ],
+   "checked": "2026-12-11",
+   "claims_only": [
+    "lead",
+    "vocs"
+   ]
+  },
+  {
+   "id": "aquasana-simplysoft-40k",
+   "brand": "Aquasana",
+   "model": "SimplySoft 40,000-grain salt-based softener",
+   "category": "softener",
+   "install": "point-of-entry",
+   "tank": "n/a",
+   "price": 849.0,
+   "regular_price": 1698.0,
+   "price_note": null,
+   "flow_gpd": null,
+   "flow_gpm": 11.02,
+   "pure_to_drain": null,
+   "drain_per_gallon": null,
+   "efficiency_note": null,
+   "stages": null,
+   "remineralization": null,
+   "capacity": "40,000 grains",
+   "bathrooms": "up to 4 (maker: up to 5 people)",
+   "filter_life": null,
+   "needs_drain": true,
+   "needs_power": true,
+   "needs_drilling": "none",
+   "uses_salt": true,
+   "well_note": null,
+   "filter_cost_per_year": null,
+   "filter_cost_note": "Maker: 50% less salt and 28% less water than timer-based softeners (metered regeneration). Yearly salt depends on hardness and use.",
+   "certifications": [
+    {
+     "standard": "NSF/ANSI 44",
+     "body": "IAPMO",
+     "covers": "hardness reduction; also CSA B483.1 (maker states)",
+     "listing_url": null,
+     "verified": false,
+     "basis": "maker states"
+    }
+   ],
+   "certified_reduces": [
+    "hardness"
+   ],
+   "maker_tested_claims": "Salt and water savings are the maker's comparison with timer-based softeners.",
+   "warranty": "5/10-year limited; 90-day satisfaction guarantee",
+   "url": "https://www.aquasana.com/water-softeners/simplysoft-40000-grain-water-softener-100381840.html",
+   "sources": [
+    "https://www.aquasana.com/water-softeners/simplysoft-40000-grain-water-softener-100381840.html"
+   ],
+   "checked": "2026-12-11",
+   "claims_only": []
+  },
+  {
+   "id": "waterdrop-whr01",
+   "brand": "Waterdrop",
+   "model": "WHR01 salt-based softener (32,000 / 48,000 / 64,000 grain)",
+   "category": "softener",
+   "install": "point-of-entry",
+   "tank": "n/a",
+   "price": 2499.0,
+   "regular_price": null,
+   "price_note": "Maker page shows one price for all three sizes",
+   "flow_gpd": null,
+   "flow_gpm": null,
+   "pure_to_drain": null,
+   "drain_per_gallon": null,
+   "efficiency_note": null,
+   "stages": null,
+   "remineralization": null,
+   "capacity": "32,000 / 48,000 / 64,000 grains",
+   "bathrooms": null,
+   "filter_life": null,
+   "needs_drain": true,
+   "needs_power": true,
+   "needs_drilling": "none",
+   "uses_salt": true,
+   "well_note": null,
+   "filter_cost_per_year": null,
+   "filter_cost_note": "Salt and water per regeneration not stated by the maker.",
+   "certifications": [
+    {
+     "standard": "NSF materials (no standard named)",
+     "body": null,
+     "covers": "'NSF-approved materials' per the maker; no NSF/ANSI 44 system certification named",
+     "listing_url": null,
+     "verified": false,
+     "basis": "maker states"
+    }
+   ],
+   "certified_reduces": [],
+   "maker_tested_claims": "Ion-exchange softener with up-flow regeneration; the maker gives no salt or water figures.",
+   "warranty": "10 years resin tank, 5 years control valve, 1.5 years injector, 1 year other parts",
+   "url": "https://waterdropfilter.com/products/waterdrop-water-softener-system-for-home",
+   "sources": [
+    "https://waterdropfilter.com/products/waterdrop-water-softener-system-for-home"
+   ],
+   "checked": "2026-12-11",
+   "claims_only": []
+  },
+  {
+   "id": "ispring-ed2000",
+   "brand": "iSpring",
+   "model": "ED2000 electronic descaler",
+   "category": "salt-free-conditioner",
+   "install": "point-of-entry",
+   "tank": "n/a",
+   "price": 181.99,
+   "regular_price": null,
+   "price_note": "SupplyHouse price; iSpring's page showed none",
+   "flow_gpd": null,
+   "flow_gpm": null,
+   "pure_to_drain": null,
+   "drain_per_gallon": null,
+   "efficiency_note": null,
+   "stages": null,
+   "remineralization": null,
+   "capacity": "Designed for 10-19 gpg; maker suggests a softener above 25 gpg",
+   "bathrooms": null,
+   "filter_life": null,
+   "needs_drain": false,
+   "needs_power": true,
+   "needs_drilling": "none",
+   "uses_salt": false,
+   "well_note": null,
+   "filter_cost_per_year": null,
+   "filter_cost_note": "No media or cartridges; uses a small amount of electricity.",
+   "certifications": [],
+   "certified_reduces": [],
+   "maker_tested_claims": "The maker says it prevents scale and breaks down existing scale without changing water chemistry; no test standard named. It does not remove hardness minerals.",
+   "warranty": "1-year money-back guarantee, lifetime tech support",
+   "url": "https://www.supplyhouse.com/iSpring-ED2000-Whole-House-Salt-Free-Electronic-Hard-Water-Descaler",
+   "sources": [
+    "https://www.supplyhouse.com/iSpring-ED2000-Whole-House-Salt-Free-Electronic-Hard-Water-Descaler",
+    "https://www.lowes.com/pd/iSpring-ED2000-Whole-House-Electronic-Descaler-Grain-Water-Softener/1000842678"
    ],
    "checked": "2026-12-11",
    "claims_only": [

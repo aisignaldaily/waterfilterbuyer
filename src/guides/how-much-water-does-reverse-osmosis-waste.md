@@ -148,7 +148,7 @@ Yes, for jobs that don't need drinking water, as long as you collect it rather t
 - You can't add a drain connection and don't want a countertop unit you fill and empty.
 - Your water is very hard and you haven't tested it. Hardness shortens membrane life, and some makers set limits; a [water softener](/softeners/) may be the first step.
 
-Start with your utility's annual [Consumer Confidence Report](https://www.epa.gov/ccr) or, for a private well, a test from a state-certified lab. Then use the [water filter finder](/water-filter-finder/) to see which filter types and certified models match what it shows. To see which RO systems are certified for a specific contaminant, use the [certification checker](/water-filter-certification-checker/).
+Start with your utility's annual [Consumer Confidence Report](https://www.epa.gov/ccr) or, for a private well, a test from a state-certified lab. Then use the [water filter finder](/water-filter-finder/) to see which filter types and certified models match what it shows. To see which RO systems are certified for a specific contaminant, use the [certification checker](/water-filter-certification-checker/). If PFAS is your concern, compare RO with simpler carbon filters in our guide to the [best water filter for PFAS](/guides/best-water-filter-for-pfas/).
 
 ## Installation notes
 
