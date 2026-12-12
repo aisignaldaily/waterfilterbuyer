@@ -31,7 +31,7 @@ Affiliate review site: reverse osmosis systems, under-sink, countertop and pitch
 Aquasana (10%+, 30-day), US Water Systems (10%, 45-day), Waterdrop (6.4-10%), WaterAnywhere (6-8% + recurring filters), SpringWell (4%, 14-day), AquaTru, iSpring, Express Water, APEC (check terms on each program page). Amazon only as backup.
 
 ## SEO / AEO checklist for every guide
-Searcher-wording title and H2s (from Google/Bing autocomplete); answer-first sentence under the title and every H2; one ORIGINAL cross-brand table (8-12 products, each row sourced, drawn from data/products.json); "Good for / Skip it if"; true cost-to-own math with assumptions shown; FAQ in searcher wording (bold questions or H3s under an "FAQ" H2); 3-5 internal links including the matching tool; visible updated date; sources. Never pad or duplicate; drop a weak topic.
+Searcher-wording title and H2s (from Google/Bing autocomplete); answer-first sentence under the title and every H2; one ORIGINAL cross-brand table (8-12 products, each row sourced, drawn from data/products.json); who should skip it (format varies per the Voice section); true cost-to-own math with assumptions shown; FAQ in searcher wording (bold questions or H3s under an "FAQ" H2); 3-5 internal links including the matching tool; visible updated date; sources. Never pad or duplicate; drop a weak topic.
 
 ## Pain gaps
 Before choosing a topic, read research/pain-gaps.md (when present). Prefer its topics and add its table columns where they apply.
