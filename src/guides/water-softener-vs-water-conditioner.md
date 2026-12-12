@@ -7,11 +7,11 @@ date: 2026-12-11
 updated: 2026-12-11
 minutes: 10
 ---
-A **water softener removes hardness**: it swaps the calcium and magnesium in your water for sodium or potassium using salt and resin. A **water conditioner** (salt-free, usually template-assisted crystallization or "TAC") **leaves the hardness minerals in the water** and only aims to keep them from forming scale. So a hardness test reads the same after a conditioner as before it, and you still get soap scum and some water spots. If you want soft water, buy a softener; if you can't use salt or a drain and mainly want less scale in pipes and your water heater, a conditioner is the compromise. On our example numbers, an efficient softener costs about $127 a year in salt and drain water; the Aquasana salt-free conditioner's filters cost about $147 a year.
+A **water softener removes hardness**: it swaps the calcium and magnesium in your water for sodium or potassium using salt and resin. A water conditioner (salt-free, usually template-assisted crystallization or "TAC") leaves the hardness minerals in the water and only aims to keep them from forming scale. So a hardness test reads the same after a conditioner as before it, and you still get soap scum and some water spots. If you want soft water, buy a softener; if you can't use salt or a drain and mainly want less scale in pipes and your water heater, a conditioner is the compromise. On our example numbers, an efficient softener costs about $127 a year in salt and drain water; the Aquasana salt-free conditioner's filters cost about $147 a year.
 
 *Researched from maker specs, certification claims, prices and owner feedback. We have not tested these systems ourselves. Prices and specs were checked on December 11, 2026.*
 
-**Test first.** Your utility's annual [Consumer Confidence Report](https://www.epa.gov/ccr) (CCR) or a home or lab test gives your hardness, usually in mg/L or grains per gallon (gpg; 1 gpg = 17.1 mg/L). USGS classes water above 120 mg/L (about 7 gpg) as hard and above 180 mg/L (about 10.5 gpg) as very hard ([USGS](https://www.usgs.gov/water-science-school/science/hardness-water)). USGS also notes hardness is "not a health concern, but it can be a nuisance."
+Test first. Your utility's annual [Consumer Confidence Report](https://www.epa.gov/ccr) (CCR) or a home or lab test gives your hardness, usually in mg/L or grains per gallon (gpg; 1 gpg = 17.1 mg/L). USGS classes water above 120 mg/L (about 7 gpg) as hard and above 180 mg/L (about 10.5 gpg) as very hard ([USGS](https://www.usgs.gov/water-science-school/science/hardness-water)). USGS also notes hardness is "not a health concern, but it can be a nuisance."
 
 ## Water softener vs water conditioner: what's the difference?
 
@@ -59,7 +59,7 @@ TAC conditioners also don't remove chlorine, lead, PFAS or iron. Iron and sedime
 
 ## Water softener vs whole house water filter: which do you need?
 
-They solve different problems, and many homes with hard, chlorinated city water use both. A **softener** removes hardness minerals. A **whole-house filter** (usually carbon) is aimed at chlorine taste and smell and sediment, and it leaves hardness in. Neither is a drinking-water treatment for lead or PFAS; for those, use a certified point-of-use filter at the kitchen sink (see the [best water filter for PFAS](/guides/best-water-filter-for-pfas/)).
+They solve different problems, and many homes with hard, chlorinated city water use both. A **softener** removes hardness minerals. A whole-house filter (usually carbon) is aimed at chlorine taste and smell and sediment, and it leaves hardness in. Neither is a drinking-water treatment for lead or PFAS; for those, use a certified point-of-use filter at the kitchen sink (see the [best water filter for PFAS](/guides/best-water-filter-for-pfas/)).
 
 If you install both, the filter usually goes before the softener so chlorine doesn't wear the resin, but follow both makers' instructions. Browse [whole-house filters](/whole-house/) and [softeners](/softeners/).
 
@@ -71,11 +71,11 @@ If you want soft water, a softener; a descaler doesn't change hardness. iSpring 
 
 On our example, about the same per year: roughly $127 for an efficient softener versus $147 for the Aquasana conditioner's filters. The upfront price decides the 5-year total. Here is the math, with every assumption shown:
 
-- **Household:** 240 gallons a day, water at 15 gpg (257 mg/L, "very hard" per USGS). Hardness removed per year = 240 × 15 × 365 = **1,314,000 grains**.
-- **Efficient softener** (NSF/ANSI 44 efficiency threshold: 3,350 grains per pound of salt, 5 gallons per 1,000 grains): 1,314,000 ÷ 3,350 = **392 lb of salt a year**, about 10 bags at $8.99 per 40 lb ([Ace Hardware](https://www.acehardware.com/p/7036692?x429=true)) = **$88**. Drain water: 1,314 × 5 = 6,570 gallons at $6 per 1,000 = **$39**. Total about **$127 a year**.
-- **Less efficient softener** (half that salt efficiency, our illustration): about 784 lb of salt, **$176 a year** in salt alone.
-- **Aquasana salt-free conditioner:** pre- and post-filters at **$146.98 a year** (maker price), no salt, no drain water.
-- **iSpring ED2000:** no salt or filters; a small amount of electricity (wattage not on the pages we read).
+- **Household:** 240 gallons a day, water at 15 gpg (257 mg/L, "very hard" per USGS). Hardness removed per year = 240 × 15 × 365 = 1,314,000 grains.
+- Efficient softener (NSF/ANSI 44 efficiency threshold: 3,350 grains per pound of salt, 5 gallons per 1,000 grains): 1,314,000 ÷ 3,350 = 392 lb of salt a year, about 10 bags at $8.99 per 40 lb ([Ace Hardware](https://www.acehardware.com/p/7036692?x429=true)) = $88. Drain water: 1,314 × 5 = 6,570 gallons at $6 per 1,000 = $39. Total about $127 a year.
+- Less efficient softener (half that salt efficiency, our illustration): about 784 lb of salt, $176 a year in salt alone.
+- Aquasana salt-free conditioner: pre- and post-filters at $146.98 a year (maker price), no salt, no drain water.
+- iSpring ED2000: no salt or filters; a small amount of electricity (wattage not on the pages we read).
 
 Salt prices vary a lot by store and delivery (one online listing we saw was over $30 a bag), so check your own. Your water rate is on your bill.
 
@@ -114,16 +114,16 @@ Choose by what bothers you and what your house allows:
 - Well water with some iron, within the softener maker's stated limits (check the specific model).
 - Homes with a drain and outlet near where water enters the house, and no local restriction on softener discharge.
 
-**Skip a softener if:**
+Skip a softener if:
 - Your town or septic system restricts brine discharge, or you have no drain nearby.
 - Your water is only moderately hard and spots don't bother you.
 - You watch your sodium intake and don't want potassium chloride instead; ask your doctor, and check whether your softener maker allows potassium.
 
-**A salt-free conditioner is good for:**
+A salt-free conditioner is good for:
 - Moderately hard city water, where the goal is less scale in the water heater and fixtures, without salt or a drain.
 - Places that restrict softeners.
 
-**Skip a conditioner if:**
+Skip a conditioner if:
 - You want soft-feeling water and better lather. It won't change hardness.
 - You have iron, manganese or sulfur without pre-treatment; they foul the media.
 
@@ -132,8 +132,8 @@ Not sure what your water needs overall? The [water filter finder](/water-filter-
 ## Installation notes
 
 - **Softeners** go on the main line where water enters the house, usually after a whole-house filter and before the water heater. They need a drain for regeneration (Aquasana specifies at least 1/2 in), an outlet, a bypass valve and space for a brine tank. Outdoor taps are often left unsoftened.
-- **Salt-free conditioners** need no drain or power, but most include a sediment pre-filter to change on schedule.
-- **Electronic descalers** wrap around a pipe and plug into an outlet; no cutting.
+- Salt-free conditioners need no drain or power, but most include a sediment pre-filter to change on schedule.
+- Electronic descalers wrap around a pipe and plug into an outlet; no cutting.
 - Plumbing on the main line follows your local code, and some areas regulate softener discharge. Many people use a licensed plumber.
 
 ## FAQ

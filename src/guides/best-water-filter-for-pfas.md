@@ -11,7 +11,7 @@ The best water filter for PFAS is one **certified under NSF/ANSI 53 or NSF/ANSI 
 
 *Researched from maker specs, certification listings and data sheets, prices and owner feedback. We have not tested these filters ourselves. Prices and certifications were checked on December 11, 2026.*
 
-**Start with your water, not the filter.** Your utility's annual [Consumer Confidence Report](https://www.epa.gov/ccr) (CCR) shows whether PFAS were measured and at what level. On a private well, use a state-certified lab test. Then choose a filter certified for what the report or test shows.
+Start with your water, not the filter. Your utility's annual [Consumer Confidence Report](https://www.epa.gov/ccr) (CCR) shows whether PFAS were measured and at what level. On a private well, use a state-certified lab test. Then choose a filter certified for what the report or test shows.
 
 ## What is the best water filter for PFAS?
 
@@ -20,11 +20,11 @@ The best filter for PFAS is the one that carries a current NSF/ANSI 53 (carbon a
 There are two kinds of PFAS certification claim:
 
 - **PFOA/PFOS reduction.** The filter is tested with water carrying 1,500 parts per trillion (ppt) of PFOA and PFOS combined and must bring it to 70 ppt or less.
-- **Total PFAS reduction** (added in 2022). The test water carries 2,160 ppt of a mix of PFOA, PFOS and other PFAS (PFHxS, PFNA, PFHpA, PFBS and more), and the filter must bring the combined total to 20 ppt or less.
+- Total PFAS reduction (added in 2022). The test water carries 2,160 ppt of a mix of PFOA, PFOS and other PFAS (PFHxS, PFNA, PFHpA, PFBS and more), and the filter must bring the combined total to 20 ppt or less.
 
 The test levels come from the [Washington State Department of Health's PFAS filter fact sheet](https://doh.wa.gov/sites/default/files/2025-07/331-713.pdf) (June 2025) and [NSF](https://www.nsf.org/knowledge-library/forever-chemicals-advancement-filtration-standards). The older NSF protocol P473 has been replaced by these claims in NSF/ANSI 53 and 58.
 
-**What certification does not show yet.** EPA's April 2024 rule set limits of 4.0 ppt each for PFOA and PFOS ([NSF's summary](https://www.nsf.org/knowledge-library/forever-chemicals-advancement-filtration-standards)). EPA says current certifications "do not yet indicate that a filter will remove PFAS down to the levels EPA has now set," and NSF says updates to the standards are in progress. So a certified filter has passed a defined test, but neither the certifier nor we can promise a number at your tap.
+What certification does not show yet. EPA's April 2024 rule set limits of 4.0 ppt each for PFOA and PFOS ([NSF's summary](https://www.nsf.org/knowledge-library/forever-chemicals-advancement-filtration-standards)). EPA says current certifications "do not yet indicate that a filter will remove PFAS down to the levels EPA has now set," and NSF says updates to the standards are in progress. So a certified filter has passed a defined test, but neither the certifier nor we can promise a number at your tap.
 
 ## Best water filters for PFAS compared (12 filters)
 
@@ -48,12 +48,12 @@ Here is how each filter's PFAS claim stands, as of December 11, 2026. "Certifier
 How to read the table:
 
 - **5-year cost** = price + 5 × filters per year, using each maker's replacement price and schedule (ZeroWater, PUR and Brita at Walmart prices; pitchers assume 20 gallons a month). ZeroWater filters run out faster in water with more dissolved solids, so its cost can be higher than shown.
-- **PUR:** only the PUR PLUS filter (PPF951K) carries the Total PFAS claim. PUR's basic filter (PPF900Z) is listed as not certified for it on the same data sheet.
-- **AquaTru Classic** lists PFOA/PFOS under P473, the protocol NSF has since folded into NSF/ANSI 53 and 58. Its newer Carafe lists the claim under NSF/ANSI 53.
-- **LARQ's** product page calls its claim PFOA/PFOS; the NSF listing names it Total PFAS, the stricter of the two claims. We go by the listing.
+- PUR: only the PUR PLUS filter (PPF951K) carries the Total PFAS claim. PUR's basic filter (PPF900Z) is listed as not certified for it on the same data sheet.
+- AquaTru Classic lists PFOA/PFOS under P473, the protocol NSF has since folded into NSF/ANSI 53 and 58. Its newer Carafe lists the claim under NSF/ANSI 53.
+- LARQ's product page calls its claim PFOA/PFOS; the NSF listing names it Total PFAS, the stricter of the two claims. We go by the listing.
 - Every figure is in our [products database](/water-filter-certification-checker/), so the certification checker and this table show the same numbers.
 
-**Price check (December 11, 2026):** the cheapest filter in the table with a PFAS certification claim was the ZeroWater 10-cup pitcher at $29.99 at Walmart, but its filters made it one of the costlier picks over 5 years. The lowest 5-year cost belonged to the PUR PLUS pitcher ($43.52 at [Walmart](https://www.walmart.com/ip/779699842), with PLUS filters). For under-sink filters, the Aquasana Claryum 3-Stage was $164.99 on [aquasana.com](https://www.aquasana.com/under-sink-water-filters/claryum-3-stage-AQ_6300_M.html) and the LARQ was $199 on [livelarq.com](https://www.livelarq.com/home/larq-under-sink-water-filter). These are the makers' or retailers' own prices; no discount codes.
+Price check (December 11, 2026): the cheapest filter in the table with a PFAS certification claim was the ZeroWater 10-cup pitcher at $29.99 at Walmart, but its filters made it one of the costlier picks over 5 years. The lowest 5-year cost belonged to the PUR PLUS pitcher ($43.52 at [Walmart](https://www.walmart.com/ip/779699842), with PLUS filters). For under-sink filters, the Aquasana Claryum 3-Stage was $164.99 on [aquasana.com](https://www.aquasana.com/under-sink-water-filters/claryum-3-stage-AQ_6300_M.html) and the LARQ was $199 on [livelarq.com](https://www.livelarq.com/home/larq-under-sink-water-filter). These are the makers' or retailers' own prices; no discount codes.
 
 <figure style="margin:24px 0">
 <svg role="img" aria-labelledby="pfas-chart-t pfas-chart-d" viewBox="0 0 720 324" width="100%" style="max-width:720px;background:#fff;border-radius:12px" xmlns="http://www.w3.org/2000/svg">
@@ -90,13 +90,13 @@ How to read the table:
 
 ## What is the best under sink water filter for PFAS?
 
-For most kitchens, a certified under-sink carbon filter is the simplest fit: it needs no drain, no power and wastes no water. In our table, the **LARQ Advanced Under Sink** ($199) is the one whose Total PFAS claim we confirmed on NSF's listing; it connects to the cold line and feeds your existing faucet, so no drilling. The **Aquasana Claryum 3-Stage** ($164.99) lists PFOA/PFOS plus lead, VOCs and microplastics (NSF/ANSI 53 and 401, WQA, per Aquasana) but uses its own faucet.
+For most kitchens, a certified under-sink carbon filter is the simplest fit: it needs no drain, no power and wastes no water. In our table, the **LARQ Advanced Under Sink** ($199) is the one whose Total PFAS claim we confirmed on NSF's listing; it connects to the cold line and feeds your existing faucet, so no drilling. The Aquasana Claryum 3-Stage ($164.99) lists PFOA/PFOS plus lead, VOCs and microplastics (NSF/ANSI 53 and 401, WQA, per Aquasana) but uses its own faucet.
 
-Choose under-sink **reverse osmosis** instead if your report also shows something carbon filters generally aren't certified for, such as nitrate, arsenic or fluoride. The Aquasana SmartFlow lists PFOA/PFOS under NSF/ANSI 58. RO costs more, needs a drain connection and sends some water down the drain; see [how much water reverse osmosis wastes](/guides/how-much-water-does-reverse-osmosis-waste/). Browse more options in our [under-sink](/under-sink/) and [reverse osmosis](/reverse-osmosis/) sections.
+Choose under-sink reverse osmosis instead if your report also shows something carbon filters generally aren't certified for, such as nitrate, arsenic or fluoride. The Aquasana SmartFlow lists PFOA/PFOS under NSF/ANSI 58. RO costs more, needs a drain connection and sends some water down the drain; see [how much water reverse osmosis wastes](/guides/how-much-water-does-reverse-osmosis-waste/). Browse more options in our [under-sink](/under-sink/) and [reverse osmosis](/reverse-osmosis/) sections.
 
 ## What is the best water filter pitcher for PFAS?
 
-A pitcher costs the least upfront, but check the filter cartridge, not just the brand. In our table, the **PUR PLUS** filter (PPF951K) lists Total PFAS under NSF/ANSI 53 on PUR's IAPMO data sheet; PUR's basic filter does not. **ZeroWater** says its 5-stage ion exchange filter is IAPMO certified for PFOA/PFOS. **Brita's** Elite filter has no PFOA/PFOS claim on its US data sheet, and Clearly Filtered quotes lab tests rather than a PFAS certification.
+A pitcher costs the least upfront, but check the filter cartridge, not just the brand. In our table, the **PUR PLUS** filter (PPF951K) lists Total PFAS under NSF/ANSI 53 on PUR's IAPMO data sheet; PUR's basic filter does not. ZeroWater says its 5-stage ion exchange filter is IAPMO certified for PFOA/PFOS. Brita's Elite filter has no PFOA/PFOS claim on its US data sheet, and Clearly Filtered quotes lab tests rather than a PFAS certification.
 
 Pitcher filters are small. PUR rates the PLUS filter at 40 gallons, so a family drinking 20 gallons a month changes it every 2 months. A late filter change matters: EPA warns that not replacing a filter on schedule "can increase your risk of exposure to PFAS" ([EPA fact sheet](https://www.epa.gov/system/files/documents/2024-04/water-filter-fact-sheet.pdf)).
 
@@ -108,7 +108,7 @@ Look for both an NSF/ANSI 53 (or 58) PFAS claim and an NSF/ANSI 401 microplastic
 
 **PFAS and lead:** 7 of the 8 PFAS-certified filters in our table also list lead under NSF/ANSI 53 or 58, per the makers' documents. The LARQ is the exception: its NSF listing shows Total PFAS and chlorine only, and its lead figure comes from the maker's own testing. Check the listing for both claims.
 
-**PFAS and fluoride:** carbon filters and pitchers generally don't carry a fluoride claim. Fluoride reduction is an NSF/ANSI 58 claim that some RO systems carry. In our table, the AquaTru Carafe, AquaTru Classic and Aquasana SmartFlow list both PFOA/PFOS and fluoride. We take no position on fluoride in drinking water; the [certification checker](/water-filter-certification-checker/) shows which models list each claim.
+PFAS and fluoride: carbon filters and pitchers generally don't carry a fluoride claim. Fluoride reduction is an NSF/ANSI 58 claim that some RO systems carry. In our table, the AquaTru Carafe, AquaTru Classic and Aquasana SmartFlow list both PFOA/PFOS and fluoride. We take no position on fluoride in drinking water; the [certification checker](/water-filter-certification-checker/) shows which models list each claim.
 
 ## Is a whole house water filter for PFAS worth it?
 
@@ -119,9 +119,9 @@ For PFAS, a whole-house filter is hard to justify on the evidence we found: none
 Find the model number on the box or product page, then look it up in the certifier's directory and read the claim. Takes about five minutes:
 
 1. **Find who certified it.** The page or data sheet should name NSF, IAPMO, WQA, CSA or UL, plus the standard (53 or 58).
-2. **Open the certifier's listing**, for example [NSF's drinking water treatment unit listings](https://info.nsf.org/Certified/DWTU/), and search by brand or model. EPA links to the same directories ([EPA](https://epa.gov/water-research/identifying-drinking-water-filters-certified-reduce-pfas)).
-3. **Check the exact claim and cartridge.** "PFOA Reduction" and "PFOS Reduction" differ from "Total PFAS Reduction", and a claim covers specific replacement cartridges only.
-4. **Note the service cycle.** The claim holds for the rated gallons (1,452 for LARQ, 40 for a PUR PLUS pitcher filter). Change the filter on time.
+2. Open the certifier's listing, for example [NSF's drinking water treatment unit listings](https://info.nsf.org/Certified/DWTU/), and search by brand or model. EPA links to the same directories ([EPA](https://epa.gov/water-research/identifying-drinking-water-filters-certified-reduce-pfas)).
+3. Check the exact claim and cartridge. "PFOA Reduction" and "PFOS Reduction" differ from "Total PFAS Reduction", and a claim covers specific replacement cartridges only.
+4. Note the service cycle. The claim holds for the rated gallons (1,452 for LARQ, 40 for a PUR PLUS pitcher filter). Change the filter on time.
 
 Watch for wording such as "tested to NSF standards", "independently lab tested" or "reduces up to 99%". These may be real test results, but they are not certification. Our [certification checker](/water-filter-certification-checker/) separates the two for every model in our database.
 
@@ -132,7 +132,7 @@ Watch for wording such as "tested to NSF standards", "independently lab tested" 
 - Private well owners near known PFAS sources (airports, military bases, some industrial sites), once a certified lab test confirms what's there.
 - Renters: a certified pitcher, a countertop unit (AquaTru, Aquasana Clean Water Machine) or the LARQ, which needs no drilling, can move with you.
 
-**Skip it if:**
+Skip it if:
 - Your CCR shows no PFAS detected and your only concern is chlorine taste. An NSF/ANSI 42 filter handles taste and costs less.
 - You won't keep up with filter changes. An overdue filter is not doing the certified job.
 - The product's only PFAS evidence is the maker's own lab report and you want a certified claim. Pick a certified model instead.
@@ -142,8 +142,8 @@ Not sure what fits? The [water filter finder](/water-filter-finder/) starts from
 ## Installation notes
 
 - **Pitchers and countertop units** need no installation. Countertop RO units need an outlet.
-- **Under-sink carbon filters** connect to the cold-water line. Some feed your existing faucet (LARQ, Epic); others need a hole for their own faucet (Claryum).
-- **Under-sink RO** also needs a drain connection, an air gap or air-gap faucet where code requires one, and for tankless models an outlet.
+- Under-sink carbon filters connect to the cold-water line. Some feed your existing faucet (LARQ, Epic); others need a hole for their own faucet (Claryum).
+- Under-sink RO also needs a drain connection, an air gap or air-gap faucet where code requires one, and for tankless models an outlet.
 - Follow your local plumbing code; many people use a licensed plumber, especially on stone counters. Check fittings for leaks after installation and after every filter change.
 - Where RO concentrate goes: Washington's health department notes that PFAS rejected by RO go to your sewer or septic system.
 

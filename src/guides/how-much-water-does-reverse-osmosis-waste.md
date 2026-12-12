@@ -18,8 +18,8 @@ It depends on the system and your water: rated figures run from about 0.33 gallo
 Three things set how much you actually lose:
 
 - **The design.** Older tank systems without an efficient shut-off can keep draining while the tank sits full. Tankless systems use a pump and send most of the water to your glass.
-- **Your water pressure, temperature and dissolved solids.** RO makes less water at low pressure, in cold water and from water with more dissolved solids, so more of each gallon goes down the drain. APEC, for example, rates its ROES-50 at [50 gallons per day at 60 psi and 30 at 50 psi](https://www.apecwater.com/products/roes-50).
-- **Flushing.** Many tankless units flush the membrane on a timer, which uses extra water. EPA's specification counts that flushing when it measures efficiency.
+- Your water pressure, temperature and dissolved solids. RO makes less water at low pressure, in cold water and from water with more dissolved solids, so more of each gallon goes down the drain. APEC, for example, rates its ROES-50 at [50 gallons per day at 60 psi and 30 at 50 psi](https://www.apecwater.com/products/roes-50).
+- Flushing. Many tankless units flush the membrane on a timer, which uses extra water. EPA's specification counts that flushing when it measures efficiency.
 
 ## How do you read a reverse osmosis waste water ratio?
 
@@ -34,10 +34,10 @@ Always check which number comes first: a "3:1" ratio can mean three gallons of p
 | 1:3 | 3 | 25% |
 | 1:5 (typical older RO, per EPA) | 5 | about 17% |
 
-Some makers publish an **efficiency rating** or **recovery rating** instead of a ratio. Both come from NSF/ANSI 58 testing:
+Some makers publish an efficiency rating or recovery rating instead of a ratio. Both come from NSF/ANSI 58 testing:
 
-- **Efficiency rating:** the share of incoming water that becomes treated water during normal use while the storage tank fills. Systems with a tank and an automatic shut-off must report it ([WaterWorld on NSF's definitions](https://www.waterworld.com/residential-commercial/article/14309776/nsf-international-ro-certification-ro-efficiency-rating-certification)).
-- **Recovery rating:** the same share with the faucet open and the tank not filling. Recovery is always equal to or higher than efficiency.
+- Efficiency rating: the share of incoming water that becomes treated water during normal use while the storage tank fills. Systems with a tank and an automatic shut-off must report it ([WaterWorld on NSF's definitions](https://www.waterworld.com/residential-commercial/article/14309776/nsf-international-ro-certification-ro-efficiency-rating-certification)).
+- Recovery rating: the same share with the faucet open and the tank not filling. Recovery is always equal to or higher than efficiency.
 
 To turn a percentage into gallons drained per gallon, use EPA's formula: 100 ÷ efficiency − 1. A 25% efficiency rating means 3 gallons drained per gallon; 75% means 0.33.
 
@@ -128,9 +128,9 @@ Compare that with filters. Over 5 years, the Waterdrop G3P600's filters add up t
 The biggest lever is choosing a system with a low rated ratio. After that, give it the conditions it was rated for:
 
 - **Check your water pressure.** Many tank systems are rated at 60 psi (APEC's figures above show output falling at 50 psi). If your pressure is low, ask the maker whether it sells a booster pump for that model.
-- **Make sure the automatic shut-off works.** On a tank system it stops reject water flowing once the tank is full. EPA requires one for WaterSense and requires makers of labeled systems to list its replacement parts and schedule. If you hear water running to the drain long after the tank should be full, check it.
-- **Change pre-filters on schedule.** Clogged sediment and carbon filters lower the pressure reaching the membrane.
-- **Use RO only for drinking and cooking.** RO for a whole house multiplies the waste. If your concern is chlorine taste for the whole home, a [whole-house carbon filter](/whole-house/) drains nothing.
+- Make sure the automatic shut-off works. On a tank system it stops reject water flowing once the tank is full. EPA requires one for WaterSense and requires makers of labeled systems to list its replacement parts and schedule. If you hear water running to the drain long after the tank should be full, check it.
+- Change pre-filters on schedule. Clogged sediment and carbon filters lower the pressure reaching the membrane.
+- Use RO only for drinking and cooking. RO for a whole house multiplies the waste. If your concern is chlorine taste for the whole home, a [whole-house carbon filter](/whole-house/) drains nothing.
 
 ## Can you reuse reverse osmosis waste water?
 
@@ -143,7 +143,7 @@ Yes, for jobs that don't need drinking water, as long as you collect it rather t
 - Renters, or anyone who can't drill, can use a countertop RO unit (no drain needed) such as the AquaTru or Waterdrop M6CG.
 - Households that want the lowest drain water: a tankless unit with a stated 2:1 or 3:1 pure:drain ratio, if you have an outlet under the sink.
 
-**Skip it if:**
+Skip it if:
 - Your only concern is chlorine taste or smell. A filter certified under NSF/ANSI 42 handles that claim and wastes no water.
 - You can't add a drain connection and don't want a countertop unit you fill and empty.
 - Your water is very hard and you haven't tested it. Hardness shortens membrane life, and some makers set limits; a [water softener](/softeners/) may be the first step.
@@ -153,8 +153,8 @@ Start with your utility's annual [Consumer Confidence Report](https://www.epa.go
 ## Installation notes
 
 - **Under-sink RO** needs a cold-water connection, a drain connection (usually a saddle on the sink drain) and, where code requires it, an air gap or air-gap faucet. It usually also needs a hole for its own faucet.
-- **Tankless units** also need an outlet under the sink.
-- **Countertop units** need only an outlet and counter space.
+- Tankless units also need an outlet under the sink.
+- Countertop units need only an outlet and counter space.
 - Follow your local plumbing code. Many people use a licensed plumber for under-sink systems, especially on stone counters.
 
 Every RO system needs filter changes on the maker's schedule, typically pre-filters every 6 to 12 months and the membrane every 2 to 3 years for the systems above.
