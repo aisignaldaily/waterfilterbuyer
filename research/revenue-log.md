@@ -9,3 +9,7 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Season: New Year RO and under-sink upgrades.
 - Money: 5 live guides; Aquasana 10%+/30-day and US Water Systems 10%/45-day are the best programs; apply at 8-10.
 - Changed: priority topics and a refresh flag below.
+
+## 2026-12-13 (computer on): Search Console + Bing Webmaster check
+- Google: indexing report still processing; sitemap read Dec 13, 23 URLs.
+- Sitemaps submitted and read on both Google and Bing. Bing: 0 impressions yet. Nothing to fix; next check at the weekly review.
