@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11",
+ "checked": "2026-12-12",
  "notes": "Figures from each maker's own page (or the named retailer when the maker page showed no price) on the date checked. null = not stated or not readable. certifications[].verified = true only when we opened the certifier's own listing; otherwise basis says where the claim came from (maker data sheet, certificate copy hosted by the maker, or maker states). certified_reduces lists only contaminants on a certification listing or a maker document naming the certifier and standard. Prices change often; show them as of the date checked. claims_only lists contaminants the maker claims (own or third-party lab tests, or marketing) without a certification we found.",
  "products": [
   {
@@ -28,7 +28,7 @@
    "uses_salt": false,
    "well_note": null,
    "filter_cost_per_year": 144.97,
-   "filter_cost_note": "G3-N1CF $29.99 every 6 mo ($59.98/yr) + G3-N3CB $29.99 every 12 mo + G3P600-RO $109.99 every 24 mo ($55.00/yr) = $144.97/yr (maker prices)",
+   "filter_cost_note": "1-year set (2x G3-N1CF + G3-N3CB) $89.97 + G3P600-RO $109.99 every 24 mo ($55.00/yr) = $144.97/yr (set price checked 2026-12-12; membrane price from 2026-12-11)",
    "certifications": [
     {
      "standard": "NSF/ANSI 58",
@@ -66,7 +66,8 @@
     "https://www.waterdropfilter.com/products/waterdrop-reverse-osmosis-water-filtration-system",
     "https://www.waterdropfilter.com/products/ro-system-replacement-filters-g3p600",
     "https://cdn.shopify.com/s/files/1/0078/6156/7570/files/WC-13976_58_20230318.pdf",
-    "https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=G3P600"
+    "https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=G3P600",
+    "https://www.waterdropfilter.com/products/ro-system-replacement-filters-g3p600"
    ],
    "checked": "2026-12-11",
    "claims_only": []
@@ -615,7 +616,7 @@
    "tank": "tank",
    "price": 429,
    "regular_price": 539,
-   "price_note": null,
+   "price_note": "Event price $429 (regular $539) on 2026-12-12",
    "flow_gpd": 75,
    "flow_gpm": null,
    "pure_to_drain": "3:1",
@@ -632,7 +633,7 @@
    "uses_salt": false,
    "well_note": null,
    "filter_cost_per_year": 69.99,
-   "filter_cost_note": "M6RFG combined filter $69.99 every 12 mo or 528 gal = $69.99/yr (maker price; shown sold out on 2026-12-11)",
+   "filter_cost_note": "M6RFG combined filter $69.99 every 12 mo or 528 gal = $69.99/yr (maker price; $66.49 on subscription; shown sold out on 2026-12-12)",
    "certifications": [
     {
      "standard": "NSF/ANSI 58",
@@ -654,11 +655,12 @@
    "certified_reduces": [],
    "maker_tested_claims": "The maker says TDS, PFOA/PFOS, nitrate, fluoride, arsenic and lead are reduced, based on its own R&D lab evaluation (not certification).",
    "warranty": "1 year",
-   "url": "https://www.waterdropfilter.com/products/countertop-reverse-osmosis-system",
+   "url": "https://www.waterdropfilter.com/products/reverse-osmosis-system-m6cg",
    "sources": [
+    "https://www.waterdropfilter.com/products/reverse-osmosis-system-m6cg",
     "https://www.waterdropfilter.com/products/countertop-reverse-osmosis-system"
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "claims_only": [
     "tds",
     "pfas",
@@ -736,9 +738,10 @@
    "sources": [
     "https://www.aquasana.com/under-sink-water-filters/claryum-3-stage-AQ_6300_M.html",
     "https://www.aquasana.com/water-filter-replacements/under-sink-water-filter-replacements/claryum-3-stage-filter-replacements-100236384.html",
-    "https://www.aquasana.com/info/aquasana-certified-products-pd.html"
+    "https://www.aquasana.com/info/aquasana-certified-products-pd.html",
+    "https://www.aquasana.com/water-filter-replacements/under-sink-water-filter-replacements/claryum-3-stage-filter-replacements-100236384.html"
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "claims_only": []
   },
   {
@@ -1145,7 +1148,7 @@
    "uses_salt": false,
    "well_note": null,
    "filter_cost_per_year": 191.92,
-   "filter_cost_note": "At 20 gal/month about 16 filters a year = 8 two-packs x $23.99 (Walmart) = $191.92/yr; harder water uses filters faster",
+   "filter_cost_note": "At 20 gal/month about 16 filters a year = 8 two-packs x $23.99 (Walmart) = $191.92/yr; harder water uses filters faster; Target 4-pack $59.99 on 2026-12-12 ($15/filter); a ZeroWater answer on Target says 20-25 gal per filter on average",
    "certifications": [
     {
      "standard": "NSF/ANSI 53",
@@ -1175,7 +1178,8 @@
    "sources": [
     "https://zerowater.com/products/10-cup-water-filter-pitcher",
     "https://www.walmart.com/ip/22388191",
-    "https://www.walmart.com/ip/13724329"
+    "https://www.walmart.com/ip/13724329",
+    "https://www.target.com/p/zerowater-replacement-filters-4pk/-/A-10950409"
    ],
    "checked": "2026-12-11",
    "claims_only": [
@@ -1235,9 +1239,10 @@
    "url": "https://clearlyfiltered.com/products/clean-water-pitcher",
    "sources": [
     "https://clearlyfiltered.com/products/clean-water-pitcher",
+    "https://clearlyfiltered.com/products/clean-water-pitcher-replacement-filter",
     "https://clearlyfiltered.com/products/clean-water-pitcher-replacement-filter"
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "claims_only": [
     "fluoride",
     "lead",
@@ -1990,6 +1995,122 @@
    "claims_only": [
     "hardness"
    ]
+  },
+  {
+   "id": "waterdrop-c1s",
+   "brand": "Waterdrop",
+   "model": "C1S CoreRO",
+   "category": "countertop-ro",
+   "install": "countertop",
+   "tank": "tank",
+   "price": 209,
+   "regular_price": 259,
+   "price_note": "$209 sale, $259 regular, maker 2026-12-12",
+   "flow_gpd": 75,
+   "flow_gpm": null,
+   "pure_to_drain": "3:1",
+   "drain_per_gallon": 0.33,
+   "efficiency_note": "Maker states 3:1 pure:drain; 4-cup detachable pure water tank.",
+   "stages": 6,
+   "remineralization": false,
+   "capacity": null,
+   "bathrooms": null,
+   "filter_life": "12 months",
+   "needs_drain": false,
+   "needs_power": true,
+   "needs_drilling": "none",
+   "uses_salt": false,
+   "well_note": null,
+   "filter_cost_per_year": 59.0,
+   "filter_cost_note": "C1RF filter every 12 months; maker lists average annual cost $59.00 (filter price not shown on the page)",
+   "certifications": [],
+   "certified_reduces": [],
+   "maker_tested_claims": "No certification standard or certifier named on the product page (checked 2026-12-12).",
+   "warranty": "1 year",
+   "url": "https://www.waterdropfilter.com/products/waterdrop-c1s-countertop-core-ro-system",
+   "sources": [
+    "https://www.waterdropfilter.com/products/waterdrop-c1s-countertop-core-ro-system"
+   ],
+   "checked": "2026-12-12",
+   "claims_only": []
+  },
+  {
+   "id": "bluevua-ropot-lite",
+   "brand": "Bluevua",
+   "model": "ROPOT-Lite",
+   "category": "countertop-ro",
+   "install": "countertop",
+   "tank": "tank",
+   "price": 299,
+   "regular_price": 349,
+   "price_note": "$299 (regular $349) on the maker page; the page we read was a cached copy",
+   "flow_gpd": null,
+   "flow_gpm": null,
+   "pure_to_drain": "3:1",
+   "drain_per_gallon": 0.33,
+   "efficiency_note": null,
+   "stages": 5,
+   "remineralization": false,
+   "capacity": null,
+   "bathrooms": null,
+   "filter_life": "up to 12 months",
+   "needs_drain": false,
+   "needs_power": true,
+   "needs_drilling": "none",
+   "uses_salt": false,
+   "well_note": null,
+   "filter_cost_per_year": 79.9,
+   "filter_cost_note": "5-in-1 replacement filter $79.90, up to 12 months per the maker = $79.90/yr (remineralization filters extra: Wellness set $108.20)",
+   "certifications": [],
+   "certified_reduces": [],
+   "maker_tested_claims": "Maker says third-party labs certified filtration efficiency and material safety but names no standard, certifier or lab on the product page.",
+   "warranty": "1 year",
+   "url": "https://bluevua.com/products/affiliate-ropot-lite",
+   "sources": [
+    "https://bluevua.com/products/affiliate-ropot-lite",
+    "https://bluevua.com/products/affiliate-ropot-lite-uv"
+   ],
+   "checked": "2026-12-12",
+   "claims_only": []
+  },
+  {
+   "id": "ispring-rcd100",
+   "brand": "iSpring",
+   "model": "RCD100 (instant hot)",
+   "category": "countertop-ro",
+   "install": "countertop",
+   "tank": "tank",
+   "price": 419.99,
+   "regular_price": null,
+   "price_note": "SupplyHouse price 2026-12-12; maker page showed no price",
+   "flow_gpd": 100,
+   "flow_gpm": null,
+   "pure_to_drain": "2.5:1",
+   "drain_per_gallon": 0.4,
+   "efficiency_note": null,
+   "stages": 5,
+   "remineralization": false,
+   "capacity": null,
+   "bathrooms": null,
+   "filter_life": "1 year (3-pack)",
+   "needs_drain": false,
+   "needs_power": true,
+   "needs_drilling": "none",
+   "uses_salt": false,
+   "well_note": null,
+   "filter_cost_per_year": null,
+   "filter_cost_note": "Replacement F3RCD100 3-pack (2 FPC100 + 1 FCB100) rated 1 year; pack price not shown where we checked, so no yearly cost",
+   "certifications": [],
+   "certified_reduces": [],
+   "maker_tested_claims": "No certification listed on the retailer page we checked.",
+   "warranty": null,
+   "url": "https://www.ispringfilter.com/ac/countertop-ro",
+   "sources": [
+    "https://www.supplyhouse.com/iSpring-RCD100-RCD100-5-Stage-Countertop-Reverse-Osmosis-System-Instant-Hot-RO-Water-Dispenser-with-UV-2-51-Pure-to-Drain-100-GPD-Portable-Water-Filtration-System-Customizable-Temperature-Options-BPA-Free-Plug-and-Play",
+    "https://www.ispringfilter.com/ac/countertop-ro"
+   ],
+   "checked": "2026-12-12",
+   "claims_only": []
   }
  ]
 }

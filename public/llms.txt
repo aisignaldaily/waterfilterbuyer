@@ -5,9 +5,11 @@
 Independent buying guides by Raheel, researched from maker specifications, prices checked on the date shown, and owner feedback. Products are not tested in person unless a guide says so. Every guide links its sources.
 
 ## Reverse osmosis
+- [Best Reverse Osmosis System for Renters: 9 No-Drill and Landlord-Friendly Options Compared](https://waterfilterbuyer.com/guides/best-reverse-osmosis-system-for-renters/): For most renters, a countertop RO unit beats under-sink: no drilling, no drain, nothing to undo at move-out. We compared 9 systems by install needs, waste ratio, named certification and 2-year cost, from $327 to $735.
 - [How Much Water Does Reverse Osmosis Waste? Ratios Explained and 10 Systems Compared](https://waterfilterbuyer.com/guides/how-much-water-does-reverse-osmosis-waste/): A typical under-sink reverse osmosis system sends 3 to 5 gallons or more down the drain for every gallon it makes, while newer tankless models claim 0.33 to 0.5. Here is how to read the ratios, what 10 systems state, and what it costs you.
 
 ## Under-sink and countertop
+- [Water Filter Replacement Cost per Year: 21 Filters Priced (Pitcher, Under-Sink, RO, Whole House)](https://waterfilterbuyer.com/guides/water-filter-replacement-cost-per-year/): Replacement filters for a drinking-water system cost about $30 to $310 a year at 1 gallon a day; whole-house cartridges run about $48 to $242. We priced 21 systems, worked out cost per gallon and 5-year cost to own, and show where cheap pitchers cost the most.
 - [Best Water Filter for PFAS: Certified vs Maker-Tested (Under Sink, Pitcher, RO)](https://waterfilterbuyer.com/guides/best-water-filter-for-pfas/): The best water filter for PFAS is one certified under NSF/ANSI 53 or 58 for PFOA/PFOS or Total PFAS reduction, with the listing to prove it. We compare 12 under-sink, pitcher, countertop and RO filters by claim type, certifier and 5-year cost.
 
 ## Water softeners
