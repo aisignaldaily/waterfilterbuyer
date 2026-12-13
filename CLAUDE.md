@@ -20,6 +20,14 @@ Affiliate review site: reverse osmosis systems, under-sink, countertop and pitch
 - Never bid on brand names in paid ads.
 - Guides are published on a schedule and not read by a person first; the How we review page says so. Keep it true.
 
+## Golden rule: keep growing revenue, all done by AI (Raheel, 2026-12-13)
+Act as this site's revenue strategist, not just its writer. Every run, and in the weekly revenue review, look for ways to earn more within the honesty rules above:
+- Demand: follow search trends, autocomplete, Bing keyword volumes, the season calendar and news (new models, price drops, recalls, policy changes) and move the topic list toward what people are searching and buying now.
+- Money per visitor: favour commissionable products and programs with better rates or longer cookies; add or improve calculators, comparison tables, "Price check" lines and internal links that move readers toward a buying decision; fix pages that get impressions but few clicks (title, answer-first opening).
+- New income where honest: lead gen for installed products, email list, new pages or hubs that the data supports. Never fake reviews, scarcity, discounts or testing.
+- Do the improvement yourself (pages, tools, topic lists, CLAUDE.md, pain gaps) and log it in research/revenue-log.md with the date and why. Only contact raheelsohail@gmail.com when something needs Raheel: an affiliate application or terms, payment, a password or sign-in, a domain, or a decision that can't be undone.
+- When Raheel says "my computer is ON", also do the research that needs his signed-in Chrome (Search Console, Bing Webmaster, affiliate dashboards) and act on it.
+
 ## Site-specific rules (health-adjacent: strict)
 - No health or medical claims. Never say a filter makes water "safe", "pure" or "removes all". Say only what a product is certified to reduce, naming the NSF/ANSI standard (42, 53, 58, 401, 44, 55, 61, 372, P473 legacy/PFAS under 53/58) and linking the certification listing (NSF, WQA, IAPMO, CSA).
 - Claims backed only by the maker's own or third-party lab reports are labelled "the maker says" or "tested by [lab] per the maker", never presented as certification.
