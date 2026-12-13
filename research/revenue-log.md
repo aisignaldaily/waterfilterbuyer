@@ -3,3 +3,9 @@
 Dated record of revenue improvements (what changed and why). Newest at the bottom.
 
 - 2026-12-13: Golden rule added to CLAUDE.md; weekly revenue review scheduled.
+
+## 2026-12-13: revenue review (manual, in chat)
+- News: EPA proposed (May 18, 2026) rescinding limits for 4 PFAS (PFHxS, PFNA, GenX, Hazard Index) and extending PFOA/PFOS compliance to 2031. Utilities will act later, so home-filter interest stays. Our PFAS guide should say this, dated and sourced, without health claims.
+- Season: New Year RO and under-sink upgrades.
+- Money: 5 live guides; Aquasana 10%+/30-day and US Water Systems 10%/45-day are the best programs; apply at 8-10.
+- Changed: priority topics and a refresh flag below.
