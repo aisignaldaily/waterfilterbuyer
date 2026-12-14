@@ -55,6 +55,9 @@ Before writing ANY guide, pick the topic with the most search value, not just th
 4. Use the exact searcher wording in the title, H2s and FAQ questions, and answer each in the first sentence (for AI answers: Google AI Overviews, Bing Copilot, ChatGPT).
 5. Record the chosen phrasing and the runner-up topics at the end of research/pain-gaps.md or research/topic-log.md so later runs skip them or pick them up.
 
+## Demand check (Bing Webmaster, 3-month impressions, pulled 2026-12-14)
+water softener 9.8K (5.9K US) | shower filter 2.0K | reverse osmosis system 1.6K | water filter pitcher 1.1K. Softeners have 1 guide, so they are under-covered for the biggest term on the site. Next guides: water softener sizing by grains and household, salt-free conditioner vs softener (say plainly what conditioners do not do), softener salt and water cost per year (pain gap), and cheap-ticket shower filters and pitchers (only certified reductions, NSF/ANSI 177 for shower filters where listed).
+
 ## Season calendar (added 2026-12-11; our planning estimates, confirm with Google Trends when in doubt)
 Steady all year. Spring (Mar-May): well-water testing and whole-house topics. Summer: PFAS news cycles and city water quality reports (CCRs arrive by July 1). New Year: RO and under-sink upgrades.
 When two candidate topics score about the same in the Topic value check, pick the one whose season is now or starts within 8 weeks (Google needs weeks to rank a new page).
