@@ -13,3 +13,7 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 ## 2026-12-13 (computer on): Search Console + Bing Webmaster check
 - Google: indexing report still processing; sitemap read Dec 13, 23 URLs.
 - Sitemaps submitted and read on both Google and Bing. Bing: 0 impressions yet. Nothing to fix; next check at the weekly review.
+
+## 2026-12-13 (daily task): two buying guides
+- Published best under sink water filter (under-sink hub pillar; our pick is commissionable Aquasana, 10%+/30-day) and best reverse osmosis system for well water (AquaTru, Waterdrop, APEC, US Water: all online sellers with programs). Why: revenue review priorities #2 and #3, New Year RO/under-sink season.
+- Linked both from the cost, PFAS, renters and RO-waste guides so readers reach buying pages. Site now at 7 guides; apply to Aquasana and US Water Systems at 8-10.

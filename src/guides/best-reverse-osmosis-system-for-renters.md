@@ -103,7 +103,7 @@ None of these systems wastes much water on your bill, because countertop units c
 
 ## Who should skip reverse osmosis as a renter?
 
-Skip it if your only problem is chlorine taste. A pitcher or faucet-mount filter certified under NSF/ANSI 42 fixes that for far less and needs no counter space; a Brita Elite pitcher runs about $53 a year in filters at a gallon a day.
+Skip it if your only problem is chlorine taste. A pitcher or faucet-mount filter certified under NSF/ANSI 42 fixes that for far less and needs no counter space; a Brita Elite pitcher runs about $53 a year in filters at a gallon a day. If you can tee into the cold line, a direct-connect [under sink filter](/guides/best-under-sink-water-filter/) is another no-drill option.
 
 Skip it too if you have almost no counter space. A countertop RO unit takes up about as much room as a countertop appliance and has to sit near an outlet and the sink you fill from; check the maker's dimensions against your counter before ordering.
 

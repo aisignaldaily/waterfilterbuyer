@@ -121,7 +121,7 @@ For most households it is a few dollars to about $25 a year. Filters cost far mo
 | 3 (1:3) | 2,190 gal | $13.14 | $65.70 |
 | 5 (typical older RO) | 3,650 gal | $21.90 | $109.50 |
 
-Compare that with filters. Over 5 years, the Waterdrop G3P600's filters add up to $724.85 (5 × $144.97), against about $11 of drain water. A low ratio matters most if you pay high water rates, live with drought restrictions, or are on a well and septic system, where every gallon goes to your pump and drain field. To run your own numbers, use the [water filter cost calculator](/water-filter-cost-calculator/). It adds the purchase price, filters and drain water over any number of years and compares every RO model in our database.
+Compare that with filters. Over 5 years, the Waterdrop G3P600's filters add up to $724.85 (5 × $144.97), against about $11 of drain water. A low ratio matters most if you pay high water rates, live with drought restrictions, or are on a well and septic system, where every gallon goes to your pump and drain field. Our guide to the [best reverse osmosis system for well water](/guides/best-reverse-osmosis-system-for-well-water/) covers pressure and pretreatment too. To run your own numbers, use the [water filter cost calculator](/water-filter-cost-calculator/). It adds the purchase price, filters and drain water over any number of years and compares every RO model in our database.
 
 ## How can you make a reverse osmosis system waste less water?
 
