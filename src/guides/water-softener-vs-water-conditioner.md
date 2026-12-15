@@ -77,6 +77,8 @@ On our example, about the same per year: roughly $127 for an efficient softener 
 - Aquasana salt-free conditioner: pre- and post-filters at $146.98 a year (maker price), no salt, no drain water.
 - iSpring ED2000: no salt or filters; a small amount of electricity (wattage not on the pages we read).
 
+Not sure how many grains you need? Our [softener sizing guide](/guides/what-size-water-softener-do-i-need/) does the math by household and hardness, and shows why the capacity on the box drops at low salt settings. On a well, check the iron limits in our [best water softener for well water](/guides/best-water-softener-for-well-water/) guide.
+
 Salt prices vary a lot by store and delivery (one online listing we saw was over $30 a bag), so check your own. Your water rate is on your bill.
 
 <figure style="margin:24px 0">

@@ -19,3 +19,8 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Linked both from the cost, PFAS, renters and RO-waste guides so readers reach buying pages. Site now at 7 guides; apply to Aquasana and US Water Systems at 8-10.
 
 - 2026-12-14: Bing demand check (computer on). Added priorities from search volumes; see CLAUDE.md 'Demand check' and topic-log.md.
+
+## 2026-12-14 (daily task): two softener guides
+- Published what size water softener do I need and best water softener for well water. Why: "water softener" is the biggest Bing term on the site (9.8K) and the hub had 1 guide; both are buying-decision pages linking Aquasana (10%+) and US Water Systems (10%), with retailer links for NSF-listed Whirlpool/GE/Morton.
+- Linked from the conditioner and well RO guides. Site now at 9 guides: one more and it's time to apply to Aquasana and US Water Systems (needs Raheel).
+- Next money idea: a softener sizing calculator on the tools page (capacity by salt dose is now in products.json).

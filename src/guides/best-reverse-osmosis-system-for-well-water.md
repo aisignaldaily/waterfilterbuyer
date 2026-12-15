@@ -87,7 +87,7 @@ It can, and the manuals say so. Every maker in our table that publishes a hardne
 
 Plenty of wells blow past those numbers. In one [FiltersFast forum thread](https://forums.filtersfast.com/forums/forum/water-quality/what-is-in-my-water/761-iron-and-bacteria-in-my-well-water), an owner's test showed 2.53 mg/L iron, 955 mg/L TDS and iron bacteria, and the moderator wouldn't put RO on it without an iron filter or softener first. That's more than 12 times the highest iron limit in our table.
 
-So the order is: sediment filter, then iron or sulfur treatment, then a softener if you're over about 10 gpg, then RO at the kitchen sink. Our [softener vs conditioner guide](/guides/water-softener-vs-water-conditioner/) explains why a salt-free conditioner doesn't count as softening for these limits.
+So the order is: sediment filter, then iron or sulfur treatment, then a softener if you're over about 10 gpg, then RO at the kitchen sink. Our [softener vs conditioner guide](/guides/water-softener-vs-water-conditioner/) explains why a salt-free conditioner doesn't count as softening for these limits. For the softener step itself, our [best water softener for well water](/guides/best-water-softener-for-well-water/) compares the iron limit each maker publishes.
 
 ## Which RO systems are certified to reduce nitrate and arsenic?
 
