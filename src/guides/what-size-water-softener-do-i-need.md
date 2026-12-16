@@ -20,7 +20,7 @@ You need two numbers: your hardness and your daily water use. The math is short.
 3. **Daily gallons.** Your water bill beats any rule of thumb: divide the gallons billed by the days in the period. No bill? Use 75 gallons a person. Lowe's uses 75 to 80, Aquasana uses EPA's 82 and Angi uses 90, so 75 is the low end, and it fits homes where outdoor taps skip the softener. EPA says about [70% of home water use is indoors](https://www.epa.gov/watersense/how-we-use-water).
 4. **Grains per day** = gallons per day × gpg. **Grains per week** = that × 7.
 
-Here's the week for common households at 75 gallons a person:
+Our [water softener size calculator](/water-softener-size-calculator/) runs these four steps with your own numbers. Here's the week for common households at 75 gallons a person:
 
 | People | 5 gpg | 10 gpg | 15 gpg | 20 gpg | 25 gpg |
 |---|---|---|---|---|---|
@@ -138,7 +138,7 @@ A softener needs a drain for the brine and backwash, a standard outlet for the c
 
 Aquasana publishes capacity only at its lowest salt dose, so we can't say what the "40,000" delivers at full salt. GE's spec sheet gives no salt-dose table. US Water Systems publishes salt and water per regeneration for the Matrixx but not the capacity at that setting. SpringWell, Waterdrop and the Fleck 5600SXT publish no salt figures and show no system-level NSF/ANSI 44 certification. We didn't open IAPMO's directory for Aquasana, so that certification rests on the maker's data sheet. NSF's listing confirms which models are certified but doesn't print capacities.
 
-Not sure which type you need? The [water filter finder](/water-filter-finder/) starts from your water report, and the [certification checker](/water-filter-certification-checker/) explains what NSF/ANSI 44 covers.
+To redo the salt table with your own hardness, iron and salt price, use the [softener size calculator](/water-softener-size-calculator/). Not sure which type you need? The [water filter finder](/water-filter-finder/) starts from your water report, and the [certification checker](/water-filter-certification-checker/) explains what NSF/ANSI 44 covers.
 
 ## FAQ
 

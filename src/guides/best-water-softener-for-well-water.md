@@ -97,7 +97,7 @@ About $1,150 for the GE GXSH40V before installation, on our example. The math:
 - Aquasana SimplySoft 40,000: $849 + 5 × $117 (its 4,423 grains per pound comes out the same) = $1,434, if your iron is within its 1 ppm limit.
 - Iron filter plus softener: add the filter's price and its power and backwash water. US Water's Matrixx-Hybrid is $2,195 before salt.
 
-For the sizing math behind the 21 gpg, see [what size water softener do I need](/guides/what-size-water-softener-do-i-need/). The [cost calculator](/water-filter-cost-calculator/) adds up filters for the drinking-water side.
+For the sizing math behind the 21 gpg, see [what size water softener do I need](/guides/what-size-water-softener-do-i-need/). The [softener size calculator](/water-softener-size-calculator/) redoes it with your own hardness and iron and checks four softeners against their makers' iron limits. The [cost calculator](/water-filter-cost-calculator/) adds up filters for the drinking-water side.
 
 **Price check (December 14, 2026):** the cheapest NSF-listed softener with a published iron limit of 9 ppm or more that we found in stock was the GE GXSH40V at $569 on [GE's site](https://www.geappliances.com/appliance/GE-40-000-Grain-Water-Softener-GXSH40V). The Whirlpool WHES40 and Morton M34 were out of stock where we checked, and Lowe's showed no price for the WHES48. Maker and retailer prices; no discount codes.
 

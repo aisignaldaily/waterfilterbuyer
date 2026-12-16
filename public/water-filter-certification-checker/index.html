@@ -101,7 +101,7 @@ gtag('js',new Date());gtag('config','G-V6F1H6G78C');
 (function(){
 var DB={
  "checked": "2026-12-15",
- "notes": "Figures from each maker's own page (or the named retailer when the maker page showed no price) on the date checked. null = not stated or not readable. certifications[].verified = true only when we opened the certifier's own listing; otherwise basis says where the claim came from (maker data sheet, certificate copy hosted by the maker, or maker states). certified_reduces lists only contaminants on a certification listing or a maker document naming the certifier and standard. Prices change often; show them as of the date checked. claims_only lists contaminants the maker claims (own or third-party lab tests, or marketing) without a certification we found.",
+ "notes": "Figures from each maker's own page (or the named retailer when the maker page showed no price) on the date checked. null = not stated or not readable. certifications[].verified = true only when we opened the certifier's own listing; otherwise basis says where the claim came from (maker data sheet, certificate copy hosted by the maker, or maker states). certified_reduces lists only contaminants on a certification listing or a maker document naming the certifier and standard. Prices change often; show them as of the date checked. claims_only lists contaminants the maker claims (own or third-party lab tests, or marketing) without a certification we found. capacity_by_salt (softeners) lists [salt dose in lb, rated capacity in grains] pairs from the maker's manual or data sheet named in capacity_source, re-read on capacity_checked; max_iron_ppm and max_hardness_gpg are the maker's stated limits from the same document.",
  "products": [
   {
    "id": "waterdrop-g3p600",
@@ -2048,7 +2048,18 @@ var DB={
     "https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw6374b465/PDF/WH-SF40-SF60_Performance_Data.pdf"
    ],
    "checked": "2026-12-14",
-   "claims_only": []
+   "claims_only": [],
+   "capacity_by_salt": [
+    [
+     3.0,
+     13269
+    ]
+   ],
+   "max_iron_ppm": 1,
+   "max_hardness_gpg": 200,
+   "capacity_source": "https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw6374b465/PDF/WH-SF40-SF60_Performance_Data.pdf",
+   "capacity_source_name": "Aquasana data sheet",
+   "capacity_checked": "2026-12-16"
   },
   {
    "id": "waterdrop-whr01",
@@ -2782,7 +2793,26 @@ var DB={
     "https://www.farmandfleet.com/products/481503-whirlpool-40k-grain-water-softener.html"
    ],
    "checked": "2026-12-14",
-   "claims_only": []
+   "claims_only": [],
+   "capacity_by_salt": [
+    [
+     3.5,
+     18000
+    ],
+    [
+     7.0,
+     30900
+    ],
+    [
+     11.2,
+     40000
+    ]
+   ],
+   "max_iron_ppm": 10,
+   "max_hardness_gpg": 125,
+   "capacity_source": "https://www.manualsdir.com/manuals/663118/whirlpool-whes40.html?page=28",
+   "capacity_source_name": "Whirlpool manual",
+   "capacity_checked": "2026-12-16"
   },
   {
    "id": "whirlpool-whes48",
@@ -2883,7 +2913,26 @@ var DB={
     "https://www.walmart.com/ip/20575095"
    ],
    "checked": "2026-12-14",
-   "claims_only": []
+   "claims_only": [],
+   "capacity_by_salt": [
+    [
+     2.7,
+     13700
+    ],
+    [
+     8.6,
+     29200
+    ],
+    [
+     14.5,
+     34900
+    ]
+   ],
+   "max_iron_ppm": 9,
+   "max_hardness_gpg": 110,
+   "capacity_source": "https://mortonwatersofteners.zendesk.com/hc/en-us/article_attachments/18557686821911",
+   "capacity_source_name": "Morton manual",
+   "capacity_checked": "2026-12-16"
   },
   {
    "id": "ge-gxsh40v",
@@ -2986,7 +3035,18 @@ var DB={
     "https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw6374b465/PDF/WH-SF40-SF60_Performance_Data.pdf"
    ],
    "checked": "2026-12-14",
-   "claims_only": []
+   "claims_only": [],
+   "capacity_by_salt": [
+    [
+     4.5,
+     20443
+    ]
+   ],
+   "max_iron_ppm": 1,
+   "max_hardness_gpg": 200,
+   "capacity_source": "https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw6374b465/PDF/WH-SF40-SF60_Performance_Data.pdf",
+   "capacity_source_name": "Aquasana data sheet",
+   "capacity_checked": "2026-12-16"
   },
   {
    "id": "us-water-fleck-5600sxt",

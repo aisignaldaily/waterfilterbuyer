@@ -98,3 +98,19 @@ PRIORITY (Bing demand 2026-12-14): what size water softener do I need (grains ca
 - Products: +11 shower filters (new category "shower"), +6 pitchers; re-checked Brita Elite, PUR PLUS, ZeroWater, Clearly Filtered. 69 in total.
 - Runner-ups (pick next): "water softener cost per year"; "how to read your water quality report (CCR)"; "tankless vs tank reverse osmosis"; "best whole house water filter for city water" (hub has no whole-house guide yet); "Brita vs PUR" / "ZeroWater vs Brita" (data now in DB); "chlorine vs chloramine in tap water"; "NSF 42 vs 53 vs 58 explained"; "how to test well water".
 - Data to-do: open WQA and IAPMO directories in a browser for Sprite, AquaTru Shower, Brita Elite (W-13905), LifeStraw, Amazon Basics.
+
+## 2026-12-16 (weekly revenue review): steering for the daily task
+- Google/Bing suggest endpoints blocked again (WebFetch permission not answered for suggestqueries.google.com and api.bing.com), so no fresh autocomplete this week. WebSearch SERP checks were used instead. Re-run autocomplete in a browser when one is available.
+- New tool live: /water-softener-size-calculator/ (people x gallons x hardness, iron adjustment, days between regenerations, salt per year by salt setting). Every softener guide should link it. products.json softeners now carry `capacity_by_salt`, `max_iron_ppm`, `max_hardness_gpg`, `capacity_source`; when a new softener publishes capacity by salt dose (Morton M27 and M30 do, in the same Morton manual), add those fields and it appears in the calculator table automatically.
+- SERP check, "water softener size calculator": Lowe's, Angi, GE, Bob Vila, Culligan, Aquasana and WaterFilterGuru are articles with no working calculator; Lowe's and Aquasana charts are images. SoftPro has a calculator on a subdomain plus many near-duplicate pages, uses 80 gal/person, 5 gpg per ppm iron and a 1.25 factor, and shows no capacity by salt dose and no salt per year. Our gap filled: salt-dose capacity and salt cost per setting.
+- SERP check, "Brita vs PUR" / "ZeroWater vs Brita": Reviewed, Consumer Reports (paywall), WaterFilterGuru, YourBestDigs, tapwaterdata, Culligan's own comparison. Crowded, but none seen leading with certified vs claimed per filter model. Still worth one guide each from the pitcher data.
+- PRIORITY for the next runs (New Year RO/under-sink season starts now; softeners are the biggest Bing term):
+  1. "water softener cost per year" (salt, water, power): data and the calculator are ready; link the calculator as the worked example.
+  2. "tankless vs tank reverse osmosis" (New Year RO upgrades; pain gap #13).
+  3. "Brita vs PUR" (certified vs claimed per filter, cost per gallon; pitcher pain gap #14).
+  4. "ZeroWater vs Brita" (TDS cost table already in the pitcher guide).
+  5. "how to read your water quality report (CCR)" (feeds every tool).
+  6. "best whole house water filter for city water" (hub still has only the shower guide).
+- REFRESH flag, best-water-filter-for-pfas: a dated EPA rule-status paragraph and FAQ were added Dec 16 (proposals of May 2026 are NOT final; 2024 limits and the April 2029 date still apply). The full refresh is still due: re-check every price and listing, shorten the 79-character title (searcher phrase first), and add the "What changed" line. The `updated` date was left at Dec 11 on purpose because prices were not re-checked.
+- Title flag: water-softener-vs-water-conditioner has an 81-character title; shorten at its refresh.
+- Possible new product to check (not added): iSpring RSH8PAK tankless RO (press release seen in search results, not opened).

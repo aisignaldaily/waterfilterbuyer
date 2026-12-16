@@ -30,3 +30,56 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Renamed the empty whole-house hub "Whole-house and shower filters" (same URL) and gave it its first guide. Added shower filters to the cost calculator and certification checker.
 - Site is now at 11 guides, past the 8-10 mark: time to apply to Aquasana (10%+, 30-day) and US Water Systems (10%, 45-day). Needs Raheel.
 - Next money idea: softener sizing calculator; "Brita vs PUR" and "ZeroWater vs Brita" comparisons from the new pitcher data.
+
+## 2026-12-16: weekly revenue review
+**Demand**
+- Google and Bing suggest endpoints were blocked again (WebFetch permission not answered for suggestqueries.google.com and api.bing.com). No fresh autocomplete this week; WebSearch SERP checks were used instead. Demand ranking still rests on the Bing Webmaster pull of Dec 14: water softener 9.8K, shower filter 2.0K, RO system 1.6K, pitcher 1.1K.
+- Season: New Year RO and under-sink upgrades start now and run to mid-February.
+
+**News**
+- EPA PFAS rule: nothing is final. The two May 2026 proposals (two-year exemption to April 2031 for PFOA/PFOS; rescind limits for PFHxS, PFNA, HFPO-DA/GenX and mixtures with PFBS) closed for comment July 20, 2026. EPA's page was last updated Oct 8, 2026 and lists no final rule; the 2024 limits (4.0 ppt PFOA and PFOS) and the April 2029 date still apply. https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule and https://www.federalregister.gov/documents/2026/05/20/2026-10085/rescission-of-regulatory-determinations-and-removal-of-related-provisions-for-four-pfas-substances . A trade article dated Dec 1, 2026 says the same and that a D.C. Circuit challenge argued Sept 18 was undecided (https://smartwatermagazine.com/news/smart-water-magazine/us-epa-has-yet-to-finalise-its-rollback-of-forever-chemical-water-limits); the court detail is from that article only.
+- Glacier Fresh ran a voluntary upgrade program for some U03 under-sink RO and PC04 countertop units (press release dated May 20, 2026; not a CPSC recall per the release). We list no Glacier Fresh products, so no page changed. Worth a line if a guide ever adds them.
+- iSpring RSH8PAK tankless RO: a press release showed in search results; not opened, not added.
+
+**Program terms read today (no applications made)**
+- Aquasana: "starting at 10%", 30-day cookie, sign-up via LinkShare (Rakuten Advertising), managed with PartnerCentric. https://aquasana.com/affiliates
+- US Water Systems: 10% Gold, 15% Platinum after $20k in sales, Defender RO 5%, 30-day tracking, monthly pay with a 45-day hold, runs on UpPromote. https://uswatersystems.com/pages/affiliate-program (our older note said 45-day cookie; the page says 30-day tracking and a 45-day payout hold).
+- Waterdrop US: "at least 8%", cookie not stated, own platform (affiliate.waterdropfilter.com) plus Impact for coupon sites. https://www.waterdropfilter.com/es/pages/waterdrop-affiliate-program . Awin hosts only Waterdropfilter UK (7%, 30-day): https://ui.awin.com/merchant-profile/117649
+- SpringWell: 4%, 14-day, on FlexOffers. https://www.flexoffers.com/affiliate-programs/springwell-water-affiliate-program
+- AquaTru: could not verify (aquatru.com fetch blocked). iSpring: no program page found.
+- On Awin (Raheel's Awin account was approved Dec 16; impact.com declined):
+  - Weddell Water (US), shower filters: 10% to start, 30-day. https://ui.awin.com/merchant-profile/108506/commission-groups . Already our NSF-listed pick in the shower guide.
+  - Frizzlife: 10% rising to 15%, 30-day. https://ui.awin.com/merchant-profile/117015 (stored copy from Oct 21). In our under-sink guide.
+  - Water Anywhere: 6% CPA (meta text says 6-8%), 45-day. https://ui.awin.com/merchant-profile/129113
+  - Kind Water (whole-house, RO, salt-free): 60-day window, rate not shown publicly. https://ui.awin.com/merchant-profile-terms/123784 . Not on the site yet.
+  - DiscountFilterStore.com (US), replacement filters: from 5%, 30-day. https://ui.awin.com/merchant-profile/126373
+
+**Competitor gaps**
+- "water softener size calculator": Lowe's, Angi, GE, Bob Vila, Culligan and Aquasana rank with articles and no working calculator (Lowe's and Angi confirmed today). SoftPro has a calculator on a subdomain and many near-duplicate pages; it uses 80 gal/person, 5 gpg per ppm iron and a 1.25 factor, with no capacity by salt dose and no salt per year.
+- "Brita vs PUR", "ZeroWater vs Brita": Reviewed, Consumer Reports (paywall), WaterFilterGuru, YourBestDigs, tapwaterdata, Culligan. Crowded; our angle is certified vs claimed per filter model plus cost per gallon.
+
+**Changed today, and why**
+1. New tool /water-softener-size-calculator/ (src/pages/water-softener-size-calculator.html). Why: softeners are the biggest term on the site and no ranking sizing page has a calculator that shows capacity and salt per year at each salt setting. Inputs: people, gallons per person, hardness (gpg or mg/L), iron and gpg per ppm, days between regenerations, salt bag price. Outputs: gpg to size on, grains per day, capacity to look for, grains per year, USGS hardness class, and a per-setting table for Whirlpool WHES40, Morton M34 and Aquasana SimplySoft 40k/60k (days between regenerations, grains per lb, salt and salt cost a year, maker's iron and hardness limits, linked to the retailer or maker page). Linked from tools, home, the softeners hub, the finder and cost calculator, and the three softener guides.
+2. data/products.json: four softeners gained structured fields (capacity_by_salt, max_iron_ppm, max_hardness_gpg, capacity_source, capacity_checked 2026-12-16), re-read today from the Whirlpool manual, Morton manual and Aquasana data sheet. No prices or `checked` dates changed.
+3. PFAS guide: a dated paragraph, FAQ and source lines on where the EPA rule stands (proposed, not final). `updated` stays Dec 11 because prices were not re-checked; full refresh still flagged in topic-log.md.
+4. CLAUDE.md affiliate line: corrected networks and terms, Awin programs first. topic-log.md: new priority list for the daily task.
+
+**Numbers published today and their sources**
+- Salt $9.99 per 40 lb bag, Morton Clean and Protect, Ace Hardware, Dec 16: https://www.acehardware.com/p/7222243
+- WHES40 18,000 / 30,900 / 40,000 grains at 3.5 / 7.0 / 11.2 lb, 10 ppm iron, 125 gpg: https://www.manualsdir.com/manuals/663118/whirlpool-whes40.html?page=28
+- Morton M34 13,700 / 29,200 / 34,900 grains at 2.7 / 8.6 / 14.5 lb, 9 ppm iron, 110 gpg: https://mortonwatersofteners.zendesk.com/hc/en-us/article_attachments/18557686821911
+- Aquasana 13,269 grains at 3 lb and 20,443 at 4.5 lb, 1 ppm iron, 200 gpg: https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw6374b465/PDF/WH-SF40-SF60_Performance_Data.pdf
+- 82 gal/person/day (EPA): https://www.epa.gov/watersense/statistics-and-facts ; 75-80 gal and 3-5 gpg per ppm iron (Lowe's): https://www.lowes.com/n/buying-guide/water-softener-sizing-chart ; 90 gal and 3 gpg (Angi): https://www.angi.com/articles/what-size-water-softener-do-i-need.htm
+- USGS hardness classes (60 / 120 / 180 mg/L): https://www.usgs.gov/water-science-school/science/hardness-water
+- EPA WaterSense softener guide, more than 3,350 grains per lb: https://www.epa.gov/system/files/documents/2026-05/ws-products-water-softener-guide.pdf
+- The 17.1 mg/L per gpg conversion and the 1.25 seller factor come from Lowe's and SoftPro pages read today.
+
+**Tests**
+- build.py OK (30 pages). style_check: no FIX lines on the four guides touched (WARN: long titles on the PFAS and conditioner guides, left for their refreshes).
+- Playwright on the built calculator: no page errors; only blocked external requests (Google Fonts, Tag Manager) in the sandbox. 4 people x 75 gal x 15 gpg gives 31,500 grains a week and 319 lb of salt for the WHES40 at 3.5 lb, matching the guide. Zero, empty and negative inputs show dashes; 130 gpg flags the Whirlpool and Morton hardness limits. scrollWidth 390 at 390px.
+
+**Watch next week**
+- Search Console and Bing impressions for /water-softener-size-calculator/ and the softener guides (needs Raheel's computer on).
+- EPA final action on the two PFAS proposals; update the PFAS guide the day it lands.
+- Add Morton M27 and M30 (salt-dose data is in the same manual) and any other NSF/ANSI 44 softener with a published salt table to products.json so the calculator table grows.
+- Needs Raheel: Awin applications (Weddell Water, Frizzlife, Water Anywhere, Kind Water), plus Aquasana (Rakuten) and US Water Systems (UpPromote), which the Dec 15 entry already flagged.

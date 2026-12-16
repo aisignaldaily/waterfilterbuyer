@@ -105,7 +105,7 @@ Salt prices vary a lot by store and delivery (one online listing we saw was over
 <figcaption style="font-size:13px;color:var(--muted-2);margin-top:8px">Our chart: price (makers' and retailers' pages, December 11, 2026) + 5 years of running cost. Softeners use our example of $127 a year (15 gpg, 240 gal/day, NSF/ANSI 44 efficiency threshold, $8.99 salt bags, $6 per 1,000 gal); the conditioner uses Aquasana's $146.98 a year in filters. Blue = removes hardness; grey = does not. Installation not included.</figcaption>
 </figure>
 
-For your own model and numbers, the [water filter cost calculator](/water-filter-cost-calculator/) adds purchase price and yearly costs over any number of years.
+For your own model and numbers, the [water filter cost calculator](/water-filter-cost-calculator/) adds purchase price and yearly costs over any number of years. If you land on a salt-based softener, the [softener size calculator](/water-softener-size-calculator/) turns your hardness into a grain capacity and salt per year.
 
 ## Do I need a water softener or a water conditioner?
 
