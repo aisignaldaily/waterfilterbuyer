@@ -123,7 +123,7 @@ We'd skip the in-between filters whose broad claims we couldn't match to a listi
 
 ## Who should skip an under sink filter?
 
-Skip it if you need to reduce fluoride, nitrate, arsenic or total dissolved solids. Carbon filters aren't certified for those; that's [reverse osmosis](/guides/how-much-water-does-reverse-osmosis-waste/). Skip it if you rent and can't touch the plumbing at all: a certified pitcher or countertop unit is easier, and our [PFAS guide](/guides/best-water-filter-for-pfas/) compares several. And on a private well, test first; an under-sink filter won't fix bacteria, iron or hardness.
+Skip it if you need to reduce fluoride, nitrate, arsenic or total dissolved solids. Carbon filters aren't certified for those; that's [reverse osmosis](/guides/how-much-water-does-reverse-osmosis-waste/). Skip it if you rent and can't touch the plumbing at all: a [certified pitcher](/guides/best-water-filter-pitcher/) or countertop unit is easier, and our [PFAS guide](/guides/best-water-filter-for-pfas/) compares several. And on a private well, test first; an under-sink filter won't fix bacteria, iron or hardness.
 
 ## Installation notes
 

@@ -43,7 +43,7 @@ Here is how each filter's PFAS claim stands, as of December 11, 2026. "Certifier
 | [Epic Smart Shield](https://epicwaterfilters.com/products/epic-smart-shield-under-sink-water-filter-system) | Under-sink, feeds your faucet | Maker-tested only | Not certified for PFAS (certified for lead and others, per the maker) | Maker says "tested to reduce" PFOA 94%, PFOS 98% | $129 | $115 | $704 |
 | [Clearly Filtered pitcher](https://clearlyfiltered.com/products/clean-water-pitcher) | Pitcher | Lab-tested only | Not certified for PFAS (NSF/ANSI 42 for chlorine, per the maker) | Maker cites independent lab tests | $110 | $156 | $890 |
 | [Waterdrop M6CG](https://www.waterdropfilter.com/products/countertop-reverse-osmosis-system) | Countertop RO | Maker-tested only | Not certified for PFAS that we found | Maker cites its own R&D lab | $429 | $69.99 | $779 |
-| [Brita Tahoe, Elite filter](https://info.nsf.org/Certified/DWTU/Listings.asp?CompanyName=Brita) | Pitcher | None | No PFOA/PFOS claim on Brita's US data sheet | NSF listing (lead claim only) | $41.99 | $34.99 | $217 |
+| [Brita Tahoe, Elite filter](https://info.nsf.org/Certified/DWTU/Listings.asp?CompanyName=Brita) | Pitcher | PFOA/PFOS, in Canada only | NSF/ANSI 53, IAPMO, per [Brita Canada](https://brita.ca/wp-content/uploads/2024/07/Brita_Performance_Data_Sheet_Elite_PFOA_PFOS_021323_EN_FR.pdf); no claim on Brita's US page | Maker's Canadian data sheet (NSF's listing shows lead only) | $41.99 | $34.99 | $217 |
 
 How to read the table:
 
@@ -96,7 +96,9 @@ Choose under-sink reverse osmosis instead if your report also shows something ca
 
 ## What is the best water filter pitcher for PFAS?
 
-A pitcher costs the least upfront, but check the filter cartridge, not just the brand. In our table, the **PUR PLUS** filter (PPF951K) lists Total PFAS under NSF/ANSI 53 on PUR's IAPMO data sheet; PUR's basic filter does not. ZeroWater says its 5-stage ion exchange filter is IAPMO certified for PFOA/PFOS. Brita's Elite filter has no PFOA/PFOS claim on its US data sheet, and Clearly Filtered quotes lab tests rather than a PFAS certification.
+A pitcher costs the least upfront, but check the filter cartridge, not just the brand. In our table, the **PUR PLUS** filter (PPF951K) lists Total PFAS under NSF/ANSI 53 on PUR's IAPMO data sheet; PUR's basic filter does not. ZeroWater says its 5-stage ion exchange filter is IAPMO certified for PFOA/PFOS. Brita's Elite filter has no PFOA/PFOS claim on its US product page, though Brita's Canadian data sheet lists one for the same filter (corrected December 15, 2026), and Clearly Filtered quotes lab tests rather than a PFAS certification.
+
+Our [pitcher comparison](/guides/best-water-filter-pitcher/) covers ten models and what they cost to run.
 
 Pitcher filters are small. PUR rates the PLUS filter at 40 gallons, so a family drinking 20 gallons a month changes it every 2 months. A late filter change matters: EPA warns that not replacing a filter on schedule "can increase your risk of exposure to PFAS" ([EPA fact sheet](https://www.epa.gov/system/files/documents/2024-04/water-filter-fact-sheet.pdf)).
 
@@ -153,7 +155,7 @@ Not sure what fits? The [water filter finder](/water-filter-finder/) starts from
 
 **Do any water filters remove PFAS completely?** No certification promises that. Certified filters must reduce test water from 1,500 ppt of PFOA/PFOS to 70 ppt or less, or a 2,160 ppt PFAS mix to 20 ppt or less. EPA says current certifications don't yet show reduction to its 2024 limits of 4 ppt for PFOA and PFOS.
 
-**Does Brita filter PFAS?** Brita's US data sheet for the Elite filter has no PFOA/PFOS claim, and NSF's listing shows lead reduction for it. If PFAS is your concern, choose a filter that lists a PFAS claim.
+**Does Brita filter PFAS?** Brita makes no PFAS claim for the Elite filter in the US, and NSF's listing shows lead reduction for it. Brita's Canadian data sheet does list IAPMO certification for PFOA/PFOS on the same filter. If PFAS is your concern, choose a filter that lists a PFAS claim.
 
 **Does ZeroWater remove PFAS?** ZeroWater says its 5-stage ion exchange filter is IAPMO certified to reduce PFOA/PFOS, lead, chlorine, chromium and mercury. We could not open IAPMO's directory to confirm the listing. Its filters run out faster in water with high dissolved solids.
 
@@ -161,7 +163,7 @@ Not sure what fits? The [water filter finder](/water-filter-finder/) starts from
 
 **What does "tested to reduce PFAS" mean?** It usually means the maker paid for, or ran, a lab test. It can be useful information, but it is not certification: no certifier checks the product, the factory or later batches. We label these claims "the maker says".
 
-**Do water filter pitchers remove PFAS?** Some pitcher filters are certified to reduce it. PUR's PLUS filter lists Total PFAS under NSF/ANSI 53 (IAPMO data sheet) and ZeroWater lists PFOA/PFOS (IAPMO, per the maker). Brita's Elite does not list a PFAS claim.
+**Do water filter pitchers remove PFAS?** Some pitcher filters are certified to reduce it. PUR's PLUS filter lists Total PFAS under NSF/ANSI 53 (IAPMO data sheet) and ZeroWater lists PFOA/PFOS (IAPMO, per the maker). Brita's Elite lists PFOA/PFOS in Canada but not on its US page.
 
 **How often should I change a PFAS filter?** At the maker's rated gallons or months, whichever comes first: 40 gallons for a PUR PLUS pitcher filter, 1,452 gallons or 6 months for LARQ, 600 gallons or 6 months for the Claryum 3-Stage. The certified claim only applies within that service cycle.
 

@@ -52,7 +52,7 @@ description: Add up what a water filter really costs over five years: purchase, 
 (function(){
 var DB={{products_json}};
 var $=function(i){return document.getElementById(i)};
-var CAT={"reverse-osmosis":"Under-sink reverse osmosis","countertop-ro":"Countertop reverse osmosis","under-sink":"Under-sink carbon filters","countertop":"Countertop carbon filters","pitcher":"Pitchers","whole-house":"Whole-house filters","softener":"Salt-based softeners","salt-free-conditioner":"Salt-free conditioners"};
+var CAT={"reverse-osmosis":"Under-sink reverse osmosis","countertop-ro":"Countertop reverse osmosis","under-sink":"Under-sink carbon filters","countertop":"Countertop carbon filters","pitcher":"Pitchers","shower":"Shower filters","whole-house":"Whole-house filters","softener":"Salt-based softeners","salt-free-conditioner":"Salt-free conditioners"};
 var GPD={"whole-house":200,"softener":200,"salt-free-conditioner":200};
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function money(x,d){if(x==null||isNaN(x))return "–";return "$"+x.toLocaleString(undefined,{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
@@ -70,6 +70,7 @@ function load(){
  $("cc-filters").value=p.filter_cost_per_year!=null?p.filter_cost_per_year:"";
  $("cc-drain").value=p.drain_per_gallon!=null?p.drain_per_gallon:0;
  if(GPD[p.category]){$("cc-gpd").value=GPD[p.category];$("cc-gpdnote").textContent="Whole-house: an example of 200 gallons a day for a household; your water bill shows your real use."}
+ else if(p.category==="shower"){$("cc-gpd").value=31.6;$("cc-gpdnote").textContent="Two average showers a day at 15.8 gallons each (Home Water Works). More people means more filter changes, so raise the yearly filter cost to match."}
  else if(p.category==="pitcher"){$("cc-gpd").value=0.67;$("cc-gpdnote").textContent="Pitcher filter costs in our database assume about 20 gallons a month (0.67 a day). Use more and you buy filters more often, so raise the yearly filter cost to match."}
  else if(parseFloat($("cc-gpd").value)>20||parseFloat($("cc-gpd").value)<1){$("cc-gpd").value=2;$("cc-gpdnote").textContent="Drinking and cooking for a household is often 1 to 3 gallons a day."}
  if(p.category==="countertop-ro")$("cc-rate").value=0;else if(num("cc-rate")===0)$("cc-rate").value=6;

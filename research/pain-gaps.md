@@ -208,6 +208,23 @@ Whole-house filters and conditioners can lower water pressure (one owner's tankl
   - Guides: "tankless vs tank reverse osmosis" and "will a whole house filter lower water pressure".
   - Database fields: `flow_gpd` / `flow_gpm`, `tank`.
 
+## 14. Pitchers: lids, leaks and filters that die early (added 2026-12-15)
+Owners report lids that fall off while pouring, leaks, carbon specks and filters that last weeks, not months. Filter life is set by TDS for ion-exchange pitchers, which the box barely mentions.
+- Evidence: 4 pages, 3 brands.
+  - Trustpilot, ZeroWater: about 9 of 20 visible reviews on short filter life, 5 on leaks, 4 on taste. https://ca.trustpilot.com/review/zerowater.com
+  - Best Buy, ZeroWater: 3 of 10 on bad taste. https://www.bestbuy.com/site/reviews/zerowater-6-cup-water-filtration-pitcher-blue/9246064?page=7
+  - ConsumerAffairs, Brita: lids, leaks, black specks (about a dozen or more each). https://www.consumeraffairs.com/homeowners/brita_water_filters.html?page=3
+  - Clearly Filtered's own reviews: some recent leak reports. https://www.clearlyfiltered.com/collections/filtered-pitcher
+- What we do: filter life by TDS table; cost at a fixed gallon a day.
+
+## 15. Shower filters: sold for hard water, certified only for chlorine (added 2026-12-15)
+Buyers expect softer water and notice no change; cartridge cost and subscriptions surprise them; pressure falls when a cartridge clogs. NSF/ANSI 177 covers free chlorine only (50% minimum, no chloramine in the test water).
+- Evidence: 3 brands.
+  - Thingtesting, Jolie: about 7 of 40 no clear change, 5 on filter cost or canceling. https://thingtesting.com/brands/jolie/reviews?p=2 and ?p=11
+  - Home Depot, Brita in-line: pressure cut by half, cracked threads. https://www.homedepot.com/p/reviews/Brita-In-Line-Shower-Filtration-System-Chrome-WFSHS102/204644603/1
+  - Lowe's, Sprite Slim-Line: drips and cracked housings. https://www.lowes.com/reviews/Sprite-Slim-Line-Chlorgon-2-5-GPM-Shower-Head-Filter/1000224913?offset=160
+- What we do: certified vs tested column, showers per cartridge, cost for two people, "won't soften" stated up front.
+
 ## Weaker signals
 - **Countertop RO upkeep:** reject tank and early filter clogging in hard water. https://ca.trustpilot.com/review/aquatru.com?page=2
 - **Warranty and customer service:** refused claims and dealer visit fees.

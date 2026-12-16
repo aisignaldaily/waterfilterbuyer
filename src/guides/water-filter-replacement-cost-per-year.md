@@ -7,7 +7,7 @@ date: 2026-12-12
 updated: 2026-12-12
 minutes: 9
 ---
-Replacement filters cost **about $30 to $310 a year** for the 16 drinking-water systems we priced, assuming your household drinks and cooks with 1 gallon of filtered water a day. The cheapest was the Waterdrop 10UA under-sink filter at $30.99 a year. The most expensive were the Aquasana SmartFlow RO ($310) and, surprisingly, the ZeroWater pitcher (about $274), because its filters last only about 20 gallons. Whole-house cartridges added another $48 to $242 a year for the five we checked.
+Replacement filters cost **about $30 to $310 a year** for the 16 drinking-water systems we priced, assuming your household drinks and cooks with 1 gallon of filtered water a day. The cheapest was the Waterdrop 10UA under-sink filter at $30.99 a year. The most expensive were the Aquasana SmartFlow RO ($310) and, surprisingly, the ZeroWater pitcher (about $274), because its filters last only about 20 gallons. Our [pitcher comparison](/guides/best-water-filter-pitcher/) shows what each one is certified for. Whole-house cartridges added another $48 to $242 a year for the five we checked.
 
 If you want the lowest running cost and only need chlorine taste handled, a long-life under-sink carbon filter wins. Our [best under sink water filter](/guides/best-under-sink-water-filter/) guide shows which ones are certified for more than taste. If your water report shows something that needs reverse osmosis, the APEC ROES-50 and Waterdrop C1S were the cheapest RO systems to keep running.
 

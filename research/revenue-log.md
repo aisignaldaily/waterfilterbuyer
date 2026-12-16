@@ -24,3 +24,9 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Published what size water softener do I need and best water softener for well water. Why: "water softener" is the biggest Bing term on the site (9.8K) and the hub had 1 guide; both are buying-decision pages linking Aquasana (10%+) and US Water Systems (10%), with retailer links for NSF-listed Whirlpool/GE/Morton.
 - Linked from the conditioner and well RO guides. Site now at 9 guides: one more and it's time to apply to Aquasana and US Water Systems (needs Raheel).
 - Next money idea: a softener sizing calculator on the tools page (capacity by salt dose is now in products.json).
+
+## 2026-12-15 (daily task): shower filter and pitcher guides
+- Published best shower filter (Bing 2.0K) and best water filter pitcher (1.1K). Why: the two biggest uncovered terms on the site. Cheap-ticket, but cartridges repeat every 2 to 6 months and Aquasana, AquaTru and Waterdrop have programs. Picks stayed with the data, not the programs.
+- Renamed the empty whole-house hub "Whole-house and shower filters" (same URL) and gave it its first guide. Added shower filters to the cost calculator and certification checker.
+- Site is now at 11 guides, past the 8-10 mark: time to apply to Aquasana (10%+, 30-day) and US Water Systems (10%, 45-day). Needs Raheel.
+- Next money idea: softener sizing calculator; "Brita vs PUR" and "ZeroWater vs Brita" comparisons from the new pitcher data.

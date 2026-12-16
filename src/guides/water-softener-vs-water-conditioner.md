@@ -129,6 +129,8 @@ Skip a conditioner if:
 - You want soft-feeling water and better lather. It won't change hardness.
 - You have iron, manganese or sulfur without pre-treatment; they foul the media.
 
+A shower filter won't soften water either; our [shower filter guide](/guides/best-shower-filter/) explains what those are certified for.
+
 Not sure what your water needs overall? The [water filter finder](/water-filter-finder/) starts from your CCR or test results. If drinking-water contaminants are part of the picture, see the [certification checker](/water-filter-certification-checker/).
 
 ## Installation notes

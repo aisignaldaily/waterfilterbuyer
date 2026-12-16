@@ -27,7 +27,7 @@ GA_ID = (ROOT / "ga_id.txt").read_text().strip() if (ROOT / "ga_id.txt").exists(
 TEMPLATE = (ROOT / "templates" / "base.html").read_text().replace("{{ga_id}}", GA_ID)
 GUIDES = []
 SITE_NAME = "Water Filter Buyer"
-HUB_NAMES = {'reverse-osmosis': 'Reverse osmosis', 'under-sink': 'Under-sink and countertop', 'whole-house': 'Whole-house filters', 'softeners': 'Water softeners', 'water-testing': 'Water testing'}
+HUB_NAMES = {'reverse-osmosis': 'Reverse osmosis', 'under-sink': 'Under-sink and countertop', 'whole-house': 'Whole-house and shower filters', 'softeners': 'Water softeners', 'water-testing': 'Water testing'}
 
 
 def parse(path):
