@@ -88,3 +88,5 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - New guide /guides/water-softener-cost-per-year/ targets the site's biggest Bing term with per-model running costs; links out to five sellers' pages and into the calculator.
 - Softener calculator now shows drain water and salt + water cost for 11 softeners (was 4 with salt only), with a water/sewer rate input. Reason: at EPA's average rate, water costs about as much as salt, which no competing page shows by model.
 - Corrected the WHES40 data (2004 manual replaced by the 2023 one) across the site.
+## 2026-12-17 Awin approvals wired in
+Frizzlife (mid 117015) and Kind Water (mid 123784) approved. Added /go/frizzlife, /go/frizzlife-sk99, /go/kindwater; SK99 row in best-under-sink-water-filter now uses /go/frizzlife-sk99. Water Anywhere rejected (do not reapply). Kind Water has no product on the site yet: candidate for a guide once its product line is checked.
