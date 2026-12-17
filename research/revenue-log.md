@@ -90,3 +90,6 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Corrected the WHES40 data (2004 manual replaced by the 2023 one) across the site.
 ## 2026-12-17 Awin approvals wired in
 Frizzlife (mid 117015) and Kind Water (mid 123784) approved. Added /go/frizzlife, /go/frizzlife-sk99, /go/kindwater; SK99 row in best-under-sink-water-filter now uses /go/frizzlife-sk99. Water Anywhere rejected (do not reapply). Kind Water has no product on the site yet: candidate for a guide once its product line is checked.
+
+## 2026-12-17 Amazon Associates: decision to wait (revisit in weekly review)
+Amazon's rate page (stored copy Dec 16): Home Improvement, Home, Sports, Tools 3%; Kitchen 4.5%; Health and Personal Care 1%; all other 4%. Cookie 24 hours (cart items can extend it). New accounts need 3 qualifying sales in 180 days or are closed. Required line: "As an Amazon Associate I earn from qualifying purchases". Email-link and price-display rules not verified (policies page did not load). Decision: do not join until a guide gets steady clicks on a product no brand program covers and traffic makes 3 sales in 180 days realistic; Raheel does the tax and sign-in. Brand programs on Awin/CJ pay 5%+ with longer cookies.
