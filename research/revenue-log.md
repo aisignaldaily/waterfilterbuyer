@@ -83,3 +83,8 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - EPA final action on the two PFAS proposals; update the PFAS guide the day it lands.
 - Add Morton M27 and M30 (salt-dose data is in the same manual) and any other NSF/ANSI 44 softener with a published salt table to products.json so the calculator table grows.
 - Needs Raheel: Awin applications (Weddell Water, Frizzlife, Water Anywhere, Kind Water), plus Aquasana (Rakuten) and US Water Systems (UpPromote), which the Dec 15 entry already flagged.
+
+## 2026-12-16 (daily content run)
+- New guide /guides/water-softener-cost-per-year/ targets the site's biggest Bing term with per-model running costs; links out to five sellers' pages and into the calculator.
+- Softener calculator now shows drain water and salt + water cost for 11 softeners (was 4 with salt only), with a water/sewer rate input. Reason: at EPA's average rate, water costs about as much as salt, which no competing page shows by model.
+- Corrected the WHES40 data (2004 manual replaced by the 2023 one) across the site.

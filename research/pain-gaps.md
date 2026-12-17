@@ -225,6 +225,15 @@ Buyers expect softer water and notice no change; cartridge cost and subscription
   - Lowe's, Sprite Slim-Line: drips and cracked housings. https://www.lowes.com/reviews/Sprite-Slim-Line-Chlorgon-2-5-GPM-Shower-Head-Filter/1000224913?offset=160
 - What we do: certified vs tested column, showers per cartridge, cost for two people, "won't soften" stated up front.
 
+## 16. Over-set softeners: salt and water bills nobody can explain (added 2026-12-16)
+Owners don't know what normal salt or water use looks like, so a softener left on a timer, a too-high hardness setting or a short recharge interval wastes salt for years. Makers publish salt and water per regeneration but never a yearly figure.
+- Evidence: 4 threads or makers' help pages, several unnamed older brands.
+  - Yesterday's Tractors: 75 lb a month in an older unit vs about 20 lb for two people on a metered valve; one owner's mother went from a bag a month to two bags a year after switching to metered. https://forums.yesterdaystractors.com/threads/salt-useage-softener.1403116/
+  - Bob Is The Oil Guy: new homeowner, $100 water bill, softener regenerating every other morning. https://bobistheoilguy.com/forums/threads/water-softener-making-my-water-bill-very-high.338182/
+  - NewAgTalk: 50 lb a month from an old Culligan, far less after a metered replacement. https://talk.newagtalk.com/forums/thread-view.asp?tid=355333&DisplayType=flat
+  - Whirlpool and Morton both run "excess salt" / "recharging too often" help pages.
+- What we do: "water softener cost per year" guide; salt-use sanity check (people x gpg, 45 to 90% of that in lb a month); salt + water cost columns in the softener calculator.
+
 ## Weaker signals
 - **Countertop RO upkeep:** reject tank and early filter clogging in hard water. https://ca.trustpilot.com/review/aquatru.com?page=2
 - **Warranty and customer service:** refused claims and dealer visit fees.

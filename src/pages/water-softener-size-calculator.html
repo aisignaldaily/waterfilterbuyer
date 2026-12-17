@@ -1,11 +1,11 @@
 ---
 title: Water Softener Size Calculator: Grains, Salt per Year | Water Filter Buyer
-description: Enter people, water hardness and iron to get the grains your home uses per day and per week, the softener capacity to look for, and how often four softeners would regenerate and how much salt they'd use at each published salt setting.
+description: Enter people, water hardness and iron to get the grains your home uses per day and per week, the softener capacity to look for, and how often 11 softeners would regenerate, and what their salt and drain water cost a year at each published salt setting.
 ---
 <div class="wrap narrow page-head">
 <p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Softener size calculator</p>
 <h1>What size water softener do I need?</h1>
-<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Type in your household and your water hardness. The calculator works out the grains of hardness your home uses each day, the rated capacity to look for, and how the softeners that publish capacity at each salt setting would cope: days between regenerations, salt per year and salt cost.</p>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Type in your household and your water hardness. The calculator works out the grains of hardness your home uses each day, the rated capacity to look for, and how the softeners that publish capacity at each salt setting would cope: days between regenerations, salt per year, and what the salt and drain water cost.</p>
 </div>
 <div class="wrap narrow prose" style="padding-bottom:96px">
 <form class="calc" id="ss" onsubmit="return false">
@@ -18,6 +18,7 @@ description: Enter people, water hardness and iron to get the grains your home u
 <div><label for="ss-ironf">Hardness added per 1 ppm of iron</label><select id="ss-ironf"><option value="3">3 gpg (Angi)</option><option value="4" selected>4 gpg (middle of Lowe's 3 to 5)</option><option value="5">5 gpg (top of Lowe's range)</option></select></div>
 <div><label for="ss-days">Days between regenerations you want</label><input type="number" id="ss-days" min="1" max="14" step="1" value="7"><div class="hint">Sizing guides size for about a week.</div></div>
 <div><label for="ss-bag">Salt price ($ per 40 lb bag)</label><input type="number" id="ss-bag" min="0" step="0.5" value="9.99"><div class="hint">Morton Clean and Protect pellets were $9.99 a bag at <a href="https://www.acehardware.com/p/7222243" rel="nofollow noopener" target="_blank">Ace Hardware</a> on December 16, 2026. Type your local price.</div></div>
+<div><label for="ss-rate">Water + sewer rate ($ per 1,000 gallons)</label><input type="number" id="ss-rate" min="0" step="0.5" value="18.72"><div class="hint">18.72 is <a href="https://www.epa.gov/watersense/data-and-information-used-watersense" rel="nofollow noopener" target="_blank">EPA WaterSense's</a> 2024 national average. Use your bill, or 0 on a well with septic.</div></div>
 </div>
 <div class="calc-out" aria-live="polite">
 <div><b id="ss-comp">–</b><span>gpg to size on (hardness plus iron)</span></div>
@@ -28,8 +29,8 @@ description: Enter people, water hardness and iron to get the grains your home u
 <p class="calc-note" id="ss-note"></p>
 </form>
 <h2>How would these softeners handle your water?</h2>
-<p>These four publish their rated capacity at a stated salt dose, so we can do the math; most makers don't. The grain number in a softener's name is its capacity at the highest salt dose. Each row is one salt setting. Capacities and limits are the makers' rated figures, not our tests.</p>
-<div class="table-wrap"><table id="ss-table"><thead><tr><th>Softener and salt setting</th><th>Rated capacity</th><th>Regenerates about every</th><th>Meets your target?</th><th>Grains per lb of salt</th><th>Salt a year</th><th>Salt cost a year</th><th>Maker's limits</th></tr></thead><tbody></tbody></table></div>
+<p>These softeners publish their rated capacity at a stated salt dose, so we can do the math; most makers don't. The grain number in a softener's name is its capacity at the highest salt dose. Each row is one salt setting. Capacities and limits are the makers' rated figures, not our tests.</p>
+<div class="table-wrap"><table id="ss-table"><thead><tr><th>Softener and salt setting</th><th>Rated capacity</th><th>Regenerates about every</th><th>Meets your target?</th><th>Grains per lb of salt</th><th>Salt a year</th><th>Salt cost a year</th><th>Drain water a year</th><th>Salt + water a year</th><th>Maker's limits</th></tr></thead><tbody></tbody></table></div>
 <p class="calc-note" id="ss-checked"></p>
 <h2>How the calculator works</h2>
 <ul>
@@ -38,13 +39,14 @@ description: Enter people, water hardness and iron to get the grains your home u
 <li><strong>Capacity to look for</strong> = grains per day × the days you want between regenerations. Compare it with a softener's top rated capacity. Between sizes, go up one. We add no extra safety factor; some sellers multiply by 1.25.</li>
 <li><strong>Regenerates about every</strong> = rated capacity at that salt setting ÷ grains per day. <strong>Salt a year</strong> = grains per year ÷ (rated capacity ÷ salt dose). <strong>Grains per lb of salt</strong> is that same division. EPA's <a href="https://www.epa.gov/system/files/documents/2026-05/ws-products-water-softener-guide.pdf">WaterSense softener guide</a> (May 2026) lists more than 3,350 grains per lb in the NSF/ANSI 44 efficiency criteria, and tells buyers to pick a demand-initiated (metered) softener and not to oversize.</li>
 <li><strong>Hardness class</strong> under the hardness box is the <a href="https://www.usgs.gov/water-science-school/science/hardness-water">USGS</a> scale: 0 to 60 mg/L soft, 61 to 120 moderately hard, 121 to 180 hard, more than 180 very hard.</li>
-<li><strong>What it leaves out:</strong> regeneration water, electricity, resin wear and the price of the softener. A low salt setting regenerates more often and uses more water, though far less salt. Flow rate matters too: a softener with enough grains can still drop your pressure if its service flow is too low for your home.</li>
+<li><strong>What it leaves out:</strong> electricity, resin wear, reserve capacity and the price of the softener. Makers publish water use only at some salt settings, usually the lowest and the highest, so other rows say "not published". Our guide to <a href="/guides/water-softener-cost-per-year/">water softener cost per year</a> covers the rest. Flow rate matters too: a softener with enough grains can still drop your pressure if its service flow is too low for your home.</li>
 </ul>
-<p>Where the numbers come from: the <a href="https://www.manualsdir.com/manuals/663118/whirlpool-whes40.html?page=28">Whirlpool WHES40 manual</a>, the <a href="https://mortonwatersofteners.zendesk.com/hc/en-us/article_attachments/18557686821911">Morton M34 manual</a> and Aquasana's <a href="https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw6374b465/PDF/WH-SF40-SF60_Performance_Data.pdf">SimplySoft performance data sheet</a>, all re-read on December 16, 2026. Aquasana publishes one salt setting per model, so each has one row. GE, SpringWell, US Water Systems and Waterdrop didn't publish capacity by salt dose when we looked, so they aren't in the table.</p>
+<p>Where the numbers come from: the <a href="https://www.whirlpool.com/content/dam/global/documents/202306/owners-manual-w11484759-rev-B.pdf">Whirlpool WHES40 and WHES44 manual</a> (2023), the <a href="https://mortonwatersofteners.zendesk.com/hc/en-us/article_attachments/18557686821911">Morton M20 to M34 manual</a>, the <a href="https://images.homedepot-static.com/catalog/pdfImages/e4/e483633c-14f4-4029-89b7-b6c233925efd.pdf">GE GXSH40V performance table</a>, the Rheem, WaterBoss and WHES48 manuals linked in the table, and Aquasana's <a href="https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw6374b465/PDF/WH-SF40-SF60_Performance_Data.pdf">SimplySoft performance data sheet</a>, all re-read on December 16, 2026. Until that date this page used an older WHES40 manual with different ratings. Aquasana publishes one salt setting per model and no water figure. SpringWell, US Water Systems and Waterdrop didn't publish capacity by salt dose when we looked, so they aren't in the table.</p>
 <p>A softener is certified under NSF/ANSI 44 to reduce hardness. It isn't a drinking-water filter for lead or PFAS. Softened water carries some added sodium; if you're on a sodium-restricted diet, talk to your doctor before you buy. Start from your utility's <a href="https://www.epa.gov/ccr">Consumer Confidence Report</a> or, on a private well, a state-certified lab test, so the hardness and iron you type in are your own. Most softeners need a drain, an outlet and often a plumber; local code may require one.</p>
 <h2>Next steps</h2>
 <ul>
 <li><a href="/guides/what-size-water-softener-do-i-need/">What size water softener do I need? The math, nine softeners compared and a price check</a></li>
+<li><a href="/guides/water-softener-cost-per-year/">Water softener cost per year: salt, water and power for nine models</a></li>
 <li><a href="/guides/best-water-softener-for-well-water/">Best water softener for well water: iron limits by model</a></li>
 <li><a href="/guides/water-softener-vs-water-conditioner/">Water softener vs water conditioner: what salt-free units don't do</a></li>
 <li><a href="/water-filter-cost-calculator/">Water filter cost calculator</a> and <a href="/water-filter-certification-checker/">certification checker</a></li>
@@ -62,7 +64,7 @@ var SOFT=DB.products.filter(function(p){return p.category==="softener"&&p.capaci
 function usgs(mgl){return mgl<=60?"soft":mgl<=120?"moderately hard":mgl<=180?"hard":"very hard"}
 function calc(){
  var people=num("ss-people"),gpp=num("ss-gpp"),h=num("ss-hard"),iron=num("ss-iron"),f=parseFloat($("ss-ironf").value)||0;
- var days=Math.min(14,Math.max(1,Math.round(num("ss-days"))||7)),bag=num("ss-bag");
+ var days=Math.min(14,Math.max(1,Math.round(num("ss-days"))||7)),bag=num("ss-bag"),rate=num("ss-rate");
  var gpg=$("ss-unit").value==="mgl"?h/17.1:h,mgl=gpg*17.1;
  var comp=gpg+iron*f,perDay=people*gpp*comp,need=perDay*days,perYear=perDay*365;
  var ok=perDay>0;
@@ -89,14 +91,14 @@ function calc(){
   var over=(p.max_iron_ppm!=null&&iron>p.max_iron_ppm)||(p.max_hardness_gpg!=null&&comp>p.max_hardness_gpg);
   p.capacity_by_salt.forEach(function(pair){
    var dose=pair[0],cap=pair[1],gpl=cap/dose;
-   var d=ok?cap/perDay:null,salt=ok?perYear/gpl:null;
+   var d=ok?cap/perDay:null,salt=ok?perYear/gpl:null,wg=null;(p.water_by_salt||[]).forEach(function(w){if(w[0]===dose)wg=w[1]});var wat=ok&&wg!=null?perYear/cap*wg:null;
    var meets=!ok?"–":over?"No: over the maker's limit":cap>=need?"Yes":"No: short by "+n0(need-cap)+" grains";
-   tb.insertAdjacentHTML("beforeend","<tr><td><a href=\""+esc(p.url)+"\" rel=\"nofollow noopener\" target=\"_blank\">"+esc(p.brand+" "+p.model.replace(/ (salt-based )?softener.*$/,""))+"</a> at "+dose+" lb</td><td>"+n0(cap)+" grains</td><td>"+(ok?daysText(d):"–")+"</td><td>"+meets+"</td><td>"+n0(gpl)+"</td><td>"+(ok?n0(salt)+" lb":"–")+"</td><td>"+(ok?"$"+n0(salt/40*bag):"–")+"</td><td>"+esc(limits.join("; "))+" (<a href=\""+esc(p.capacity_source)+"\" rel=\"nofollow noopener\" target=\"_blank\">"+esc(p.capacity_source_name||"source")+"</a>)</td></tr>")});
+   tb.insertAdjacentHTML("beforeend","<tr><td><a href=\""+esc(p.url)+"\" rel=\"nofollow noopener\" target=\"_blank\">"+esc(p.brand+" "+p.model.replace(/ (salt-based )?softener.*$/,""))+"</a> at "+dose+" lb</td><td>"+n0(cap)+" grains</td><td>"+(ok?daysText(d):"–")+"</td><td>"+meets+"</td><td>"+n0(gpl)+"</td><td>"+(ok?n0(salt)+" lb":"–")+"</td><td>"+(ok?"$"+n0(salt/40*bag):"–")+"</td><td>"+(!ok?"–":wat==null?"not published":n0(wat)+" gal")+"</td><td>"+(!ok?"–":wat==null?"–":"$"+n0(salt/40*bag+wat/1000*rate))+"</td><td>"+esc(limits.join("; "))+" (<a href=\""+esc(p.capacity_source)+"\" rel=\"nofollow noopener\" target=\"_blank\">"+esc(p.capacity_source_name||"source")+"</a>)</td></tr>")});
  });
- if(!SOFT.length)tb.innerHTML='<tr><td colspan="8">No softener data loaded.</td></tr>';
+ if(!SOFT.length)tb.innerHTML='<tr><td colspan="10">No softener data loaded.</td></tr>';
  $("ss-checked").textContent="Capacities, salt doses and limits re-read from each maker's manual or data sheet on "+(SOFT[0]?SOFT[0].capacity_checked:"")+". Salt cost uses the bag price you entered. \"Meets your target\" compares that setting's capacity with your grains for the days you chose; a softener that misses at a low salt setting can still meet it at a higher one.";
 }
-["ss-people","ss-gpp","ss-hard","ss-iron","ss-days","ss-bag"].forEach(function(i){$(i).addEventListener("input",calc)});
+["ss-people","ss-gpp","ss-hard","ss-iron","ss-days","ss-bag","ss-rate"].forEach(function(i){$(i).addEventListener("input",calc)});
 ["ss-unit","ss-ironf"].forEach(function(i){$(i).addEventListener("change",calc)});
 calc();
 })();

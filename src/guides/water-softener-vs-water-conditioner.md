@@ -79,7 +79,7 @@ On our example, about the same per year: roughly $127 for an efficient softener 
 
 Not sure how many grains you need? Our [softener sizing guide](/guides/what-size-water-softener-do-i-need/) does the math by household and hardness, and shows why the capacity on the box drops at low salt settings. On a well, check the iron limits in our [best water softener for well water](/guides/best-water-softener-for-well-water/) guide.
 
-Salt prices vary a lot by store and delivery (one online listing we saw was over $30 a bag), so check your own. Your water rate is on your bill.
+Salt prices vary a lot by store and delivery (one online listing we saw was over $30 a bag), so check your own. Your water rate is on your bill, and many are higher than our $6: EPA's national average for water plus sewer is [$18.72 per 1,000 gallons](https://www.epa.gov/watersense/data-and-information-used-watersense), which would make the drain water about $123 a year at this threshold. Our [water softener cost per year](/guides/water-softener-cost-per-year/) guide runs nine real models at that rate.
 
 <figure style="margin:24px 0">
 <svg role="img" aria-labelledby="soft-chart-t soft-chart-d" viewBox="0 0 720 222" width="100%" style="max-width:720px;background:#fff;border-radius:12px" xmlns="http://www.w3.org/2000/svg">

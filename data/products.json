@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-16",
  "notes": "Figures from each maker's own page (or the named retailer when the maker page showed no price) on the date checked. null = not stated or not readable. certifications[].verified = true only when we opened the certifier's own listing; otherwise basis says where the claim came from (maker data sheet, certificate copy hosted by the maker, or maker states). certified_reduces lists only contaminants on a certification listing or a maker document naming the certifier and standard. Prices change often; show them as of the date checked. claims_only lists contaminants the maker claims (own or third-party lab tests, or marketing) without a certification we found. capacity_by_salt (softeners) lists [salt dose in lb, rated capacity in grains] pairs from the maker's manual or data sheet named in capacity_source, re-read on capacity_checked; max_iron_ppm and max_hardness_gpg are the maker's stated limits from the same document.",
  "products": [
   {
@@ -1906,7 +1906,7 @@
    "category": "softener",
    "install": "point-of-entry",
    "tank": "n/a",
-   "price": 849.0,
+   "price": 679.2,
    "regular_price": 1698.0,
    "price_note": null,
    "flow_gpd": null,
@@ -1946,7 +1946,7 @@
     "https://www.aquasana.com/water-softeners/simplysoft-40000-grain-water-softener-100381840.html",
     "https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw6374b465/PDF/WH-SF40-SF60_Performance_Data.pdf"
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "claims_only": [],
    "capacity_by_salt": [
     [
@@ -2652,24 +2652,24 @@
    "tank": "n/a",
    "price": 629.99,
    "regular_price": null,
-   "price_note": "Farm and Fleet price (out of stock) on 2026-12-14; Lowe's showed no price",
+   "price_note": "Farm and Fleet, in stock on 2026-12-16 (mfr no. WHES405)",
    "flow_gpd": null,
-   "flow_gpm": 12,
+   "flow_gpm": 7.6,
    "pure_to_drain": null,
    "drain_per_gallon": null,
    "efficiency_note": null,
    "stages": null,
    "remineralization": null,
-   "capacity": "40,000 grains at 11.2 lb salt; 30,900 at 7.0 lb; 18,000 at 3.5 lb (5,200 grains/lb at 3.5 lb per the maker)",
+   "capacity": "40,000 grains at 15.5 lb salt; 31,600 grains at 9.0 lb salt; 17,300 grains at 3.4 lb salt",
    "bathrooms": null,
    "filter_life": null,
    "needs_drain": true,
    "needs_power": true,
    "needs_drilling": "none",
    "uses_salt": true,
-   "well_note": "Max clear-water iron 10 ppm, max hardness 125 gpg; needs 3 gpm supply flow, drain 2.2 gpm; 20-125 psi (manual).",
+   "well_note": "Max clear-water iron 10 ppm, max hardness 125 gpg; needs 3 gpm supply flow, drain 2.0 gpm (manual rev. 1/24/23). A 2004 manual for the same model name lists other figures (18,000 at 3.5 lb, 12 gpm).",
    "filter_cost_per_year": null,
-   "filter_cost_note": "Salt only; see capacity by salt dose.",
+   "filter_cost_note": "Water: 3.0 gal per 1,000 grains at the lowest salt dose; 37.1 gal per regeneration at the highest (maker). Yearly salt and water depend on hardness and use.",
    "certifications": [
     {
      "standard": "NSF/ANSI 44",
@@ -2685,33 +2685,44 @@
    ],
    "maker_tested_claims": "Capacity and iron limit are the maker's NSF/ANSI 44 performance figures.",
    "warranty": "1 year parts and labor (5 with Whirlpool cleanser), 3 years electronics, 10 years tanks",
-   "url": "https://www.farmandfleet.com/products/481503-whirlpool-40k-grain-water-softener.html",
+   "url": "https://www.farmandfleet.com/products/481503-whirlpool-40000-grain-water-softener.html",
    "sources": [
-    "https://www.manualsdir.com/manuals/663118/whirlpool-whes40.html?page=28",
+    "https://www.whirlpool.com/content/dam/global/documents/202306/owners-manual-w11484759-rev-B.pdf",
     "https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=whirlpool",
-    "https://www.farmandfleet.com/products/481503-whirlpool-40k-grain-water-softener.html"
+    "https://www.farmandfleet.com/products/481503-whirlpool-40000-grain-water-softener.html"
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "claims_only": [],
    "capacity_by_salt": [
     [
-     3.5,
-     18000
+     3.4,
+     17300
     ],
     [
-     7.0,
-     30900
+     9.0,
+     31600
     ],
     [
-     11.2,
+     15.5,
      40000
     ]
    ],
    "max_iron_ppm": 10,
    "max_hardness_gpg": 125,
-   "capacity_source": "https://www.manualsdir.com/manuals/663118/whirlpool-whes40.html?page=28",
-   "capacity_source_name": "Whirlpool manual",
-   "capacity_checked": "2026-12-16"
+   "capacity_source": "https://www.whirlpool.com/content/dam/global/documents/202306/owners-manual-w11484759-rev-B.pdf",
+   "capacity_source_name": "Whirlpool manual (2023)",
+   "capacity_checked": "2026-12-16",
+   "water_by_salt": [
+    [
+     3.4,
+     51.9
+    ],
+    [
+     15.5,
+     37.1
+    ]
+   ],
+   "water_gal_per_1000_grains_min_dose": 3.0
   },
   {
    "id": "whirlpool-whes48",
@@ -2724,13 +2735,13 @@
    "regular_price": null,
    "price_note": "Lowe's showed no price on 2026-12-14",
    "flow_gpd": null,
-   "flow_gpm": 12,
+   "flow_gpm": 11.9,
    "pure_to_drain": null,
    "drain_per_gallon": null,
    "efficiency_note": null,
    "stages": null,
    "remineralization": null,
-   "capacity": "48,000 grains",
+   "capacity": "48,000 grains at 18.1 lb salt; 37,900 grains at 10.5 lb salt; 14,200 grains at 2.8 lb salt",
    "bathrooms": null,
    "filter_life": null,
    "needs_drain": true,
@@ -2739,7 +2750,7 @@
    "uses_salt": true,
    "well_note": "Maker: reduces up to 12 ppm clear-water (ferrous) iron, up to 160 gpg hardness; built-in self-cleaning sediment filter for well water.",
    "filter_cost_per_year": null,
-   "filter_cost_note": null,
+   "filter_cost_note": "Water: 3.0 gal per 1,000 grains at the lowest salt dose; 44.2 gal per regeneration at the highest (maker). Yearly salt and water depend on hardness and use.",
    "certifications": [
     {
      "standard": "NSF/ANSI 44",
@@ -2757,11 +2768,42 @@
    "warranty": null,
    "url": "https://www.lowes.com/pd/Whirlpool-48000-Grain-Water-Softener/5002098089",
    "sources": [
+    "https://manualslib.com/manual/3136005/Whirlpool-Whes48.html?page=3",
     "https://www.lowes.com/pd/Whirlpool-48000-Grain-Water-Softener/5002098089",
     "https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=whirlpool"
    ],
-   "checked": "2026-12-14",
-   "claims_only": []
+   "checked": "2026-12-16",
+   "claims_only": [],
+   "capacity_by_salt": [
+    [
+     2.8,
+     14200
+    ],
+    [
+     10.5,
+     37900
+    ],
+    [
+     18.1,
+     48000
+    ]
+   ],
+   "water_by_salt": [
+    [
+     2.8,
+     42.6
+    ],
+    [
+     18.1,
+     44.2
+    ]
+   ],
+   "water_gal_per_1000_grains_min_dose": 3.0,
+   "max_iron_ppm": 12,
+   "max_hardness_gpg": 160,
+   "capacity_source": "https://manualslib.com/manual/3136005/Whirlpool-Whes48.html?page=3",
+   "capacity_source_name": "Whirlpool manual",
+   "capacity_checked": "2026-12-16"
   },
   {
    "id": "morton-m34",
@@ -2772,7 +2814,7 @@
    "tank": "n/a",
    "price": 384.21,
    "regular_price": null,
-   "price_note": "Walmart price, out of stock on 2026-12-14",
+   "price_note": "Walmart price, out of stock on 2026-12-16",
    "flow_gpd": null,
    "flow_gpm": 7.8,
    "pure_to_drain": null,
@@ -2780,7 +2822,7 @@
    "efficiency_note": null,
    "stages": null,
    "remineralization": null,
-   "capacity": "34,900 grains at 14.5 lb salt; 29,200 at 8.6 lb; 13,700 at 2.7 lb (5,060 grains/lb)",
+   "capacity": "34,900 grains at 14.5 lb salt; 29,200 grains at 8.6 lb salt; 13,700 grains at 2.7 lb salt",
    "bathrooms": null,
    "filter_life": null,
    "needs_drain": true,
@@ -2789,7 +2831,7 @@
    "uses_salt": true,
    "well_note": "Manual: max clear-water iron 9 ppm (Walmart listing says 4 ppm), max hardness 110 gpg; needs 3 gpm supply flow, drain 2.2 gpm.",
    "filter_cost_per_year": null,
-   "filter_cost_note": "Water: 2.3 gal per 1,000 grains at min salt dose; 31.6 gal per regeneration at max dose (manual).",
+   "filter_cost_note": "Water: 2.3 gal per 1,000 grains at the lowest salt dose; 31.6 gal per regeneration at the highest (maker). Yearly salt and water depend on hardness and use.",
    "certifications": [
     {
      "standard": "NSF/ANSI 44",
@@ -2811,7 +2853,7 @@
     "https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044",
     "https://www.walmart.com/ip/20575095"
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "claims_only": [],
    "capacity_by_salt": [
     [
@@ -2831,7 +2873,18 @@
    "max_hardness_gpg": 110,
    "capacity_source": "https://mortonwatersofteners.zendesk.com/hc/en-us/article_attachments/18557686821911",
    "capacity_source_name": "Morton manual",
-   "capacity_checked": "2026-12-16"
+   "capacity_checked": "2026-12-16",
+   "water_by_salt": [
+    [
+     2.7,
+     31.5
+    ],
+    [
+     14.5,
+     31.6
+    ]
+   ],
+   "water_gal_per_1000_grains_min_dose": 2.3
   },
   {
    "id": "ge-gxsh40v",
@@ -2842,7 +2895,7 @@
    "tank": "n/a",
    "price": 569.0,
    "regular_price": 649.0,
-   "price_note": "GE price 2026-12-14; GE says no longer manufactured (Home Depot $497 on a Dec 11 copy)",
+   "price_note": "GE price 2026-12-16; GE says no longer manufactured (Home Depot $497 on a Dec 11 copy)",
    "flow_gpd": null,
    "flow_gpm": 9.5,
    "pure_to_drain": null,
@@ -2850,16 +2903,16 @@
    "efficiency_note": null,
    "stages": null,
    "remineralization": null,
-   "capacity": "40,200 grains (no salt-dose table published)",
+   "capacity": "40,000 grains at 15.1 lb salt; 31,500 grains at 8.7 lb salt; 11,700 grains at 2.3 lb salt",
    "bathrooms": null,
    "filter_life": null,
    "needs_drain": true,
    "needs_power": true,
    "needs_drilling": "none",
    "uses_salt": true,
-   "well_note": "Spec sheet: max iron 10 ppm, max hardness 125 gpg.",
+   "well_note": "Maker sheets disagree: 8 ppm iron and 110 gpg in the NSF/ANSI 44 performance table, 10 ppm and 125 gpg in the 12/11 spec sheet. Plan on the lower.",
    "filter_cost_per_year": null,
-   "filter_cost_note": null,
+   "filter_cost_note": "Water: 2.7 gal per 1,000 grains at the lowest salt dose; 37.0 gal per regeneration at the highest (maker). Yearly salt and water depend on hardness and use.",
    "certifications": [
     {
      "standard": "NSF/ANSI 44",
@@ -2879,12 +2932,43 @@
    "warranty": null,
    "url": "https://www.geappliances.com/appliance/GE-40-000-Grain-Water-Softener-GXSH40V",
    "sources": [
+    "https://images.homedepot-static.com/catalog/pdfImages/e4/e483633c-14f4-4029-89b7-b6c233925efd.pdf",
     "https://www.geappliances.com/appliance/GE-40-000-Grain-Water-Softener-GXSH40V",
     "https://images.homedepot-static.com/catalog/pdfImages/34/3424865a-b22e-465a-ac6b-fadf3c779065.pdf",
     "https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044"
    ],
-   "checked": "2026-12-14",
-   "claims_only": []
+   "checked": "2026-12-16",
+   "claims_only": [],
+   "capacity_by_salt": [
+    [
+     2.3,
+     11700
+    ],
+    [
+     8.7,
+     31500
+    ],
+    [
+     15.1,
+     40000
+    ]
+   ],
+   "water_by_salt": [
+    [
+     2.3,
+     31.6
+    ],
+    [
+     15.1,
+     37.0
+    ]
+   ],
+   "water_gal_per_1000_grains_min_dose": 2.7,
+   "max_iron_ppm": 8,
+   "max_hardness_gpg": 110,
+   "capacity_source": "https://images.homedepot-static.com/catalog/pdfImages/e4/e483633c-14f4-4029-89b7-b6c233925efd.pdf",
+   "capacity_source_name": "GE spec table",
+   "capacity_checked": "2026-12-16"
   },
   {
    "id": "aquasana-simplysoft-60k",
@@ -3851,6 +3935,426 @@
     "pfas",
     "fluoride"
    ]
+  },
+  {
+   "id": "whirlpool-whes44",
+   "brand": "Whirlpool",
+   "model": "WHES44 44,000-grain softener",
+   "category": "softener",
+   "install": "point-of-entry",
+   "tank": "n/a",
+   "price": null,
+   "regular_price": null,
+   "price_note": "Lowe's showed no price on 2026-12-16",
+   "flow_gpd": null,
+   "flow_gpm": 8.2,
+   "pure_to_drain": null,
+   "drain_per_gallon": null,
+   "efficiency_note": null,
+   "stages": null,
+   "remineralization": null,
+   "capacity": "44,000 grains at 16.7 lb salt; 34,800 grains at 9.7 lb salt; 18,700 grains at 3.7 lb salt",
+   "bathrooms": null,
+   "filter_life": null,
+   "needs_drain": true,
+   "needs_power": true,
+   "needs_drilling": "none",
+   "uses_salt": true,
+   "well_note": "Max clear-water iron 12 ppm, max hardness 140 gpg; needs 3 gpm supply flow, drain 1.8 gpm (manual).",
+   "filter_cost_per_year": null,
+   "filter_cost_note": "Water: 2.68 gal per 1,000 grains at the lowest salt dose; 43.2 gal per regeneration at the highest (maker). Yearly salt and water depend on hardness and use.",
+   "certifications": [
+    {
+     "standard": "NSF/ANSI 44",
+     "body": "NSF",
+     "covers": "hardness reduction and efficiency rating",
+     "listing_url": "https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044",
+     "verified": true,
+     "basis": "certifier listing"
+    }
+   ],
+   "certified_reduces": [
+    "hardness"
+   ],
+   "maker_tested_claims": "Capacity and iron limit are the maker's NSF/ANSI 44 performance figures.",
+   "warranty": "1 year parts and labor (5 with Whirlpool cleanser), 3 years electronics, 10 years tanks",
+   "url": "https://www.lowes.com/pd/Whirlpool-44000-Grain-Water-Softener-System/3824565",
+   "sources": [
+    "https://www.whirlpool.com/content/dam/global/documents/202306/owners-manual-w11484759-rev-B.pdf",
+    "https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044",
+    "https://www.lowes.com/pd/Whirlpool-44000-Grain-Water-Softener-System/3824565"
+   ],
+   "checked": "2026-12-16",
+   "claims_only": [],
+   "capacity_by_salt": [
+    [
+     3.7,
+     18700
+    ],
+    [
+     9.7,
+     34800
+    ],
+    [
+     16.7,
+     44000
+    ]
+   ],
+   "max_iron_ppm": 12,
+   "max_hardness_gpg": 140,
+   "capacity_source": "https://www.whirlpool.com/content/dam/global/documents/202306/owners-manual-w11484759-rev-B.pdf",
+   "capacity_source_name": "Whirlpool manual (2023)",
+   "capacity_checked": "2026-12-16",
+   "water_by_salt": [
+    [
+     3.7,
+     50.1
+    ],
+    [
+     16.7,
+     43.2
+    ]
+   ],
+   "water_gal_per_1000_grains_min_dose": 2.68
+  },
+  {
+   "id": "rheem-rhs42",
+   "brand": "Rheem",
+   "model": "RHS42 Preferred Plus 42,000-grain softener",
+   "category": "softener",
+   "install": "point-of-entry",
+   "tank": "n/a",
+   "price": 549.0,
+   "regular_price": null,
+   "price_note": "Home Depot, 2026-12-16; stock not shown",
+   "flow_gpd": null,
+   "flow_gpm": 9.9,
+   "pure_to_drain": null,
+   "drain_per_gallon": null,
+   "efficiency_note": null,
+   "stages": null,
+   "remineralization": null,
+   "capacity": "42,400 grains at 16.3 lb salt; 29,900 grains at 8.0 lb salt; 12,400 grains at 2.5 lb salt",
+   "bathrooms": null,
+   "filter_life": null,
+   "needs_drain": true,
+   "needs_power": true,
+   "needs_drilling": "none",
+   "uses_salt": true,
+   "well_note": "Max clear-water iron 11 ppm, max hardness 140 gpg in the manual (Home Depot says 120 gpg); needs 3 gpm supply flow.",
+   "filter_cost_per_year": null,
+   "filter_cost_note": "Water: 2.5 gal per 1,000 grains at the lowest salt dose; 45.9 gal per regeneration at the highest (maker). Yearly salt and water depend on hardness and use.",
+   "certifications": [
+    {
+     "standard": "NSF/ANSI 44",
+     "body": "NSF",
+     "covers": "hardness reduction and efficiency rating, barium, radium 226/228",
+     "listing_url": "https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044",
+     "verified": true,
+     "basis": "certifier listing"
+    }
+   ],
+   "certified_reduces": [
+    "hardness",
+    "barium",
+    "radium"
+   ],
+   "maker_tested_claims": "Capacity and iron limit are the maker's NSF/ANSI 44 performance figures.",
+   "warranty": "1 year parts and labor (5 with Rheem cleaner), 3 years electronics, 10 years tank",
+   "url": "https://www.homedepot.com/p/Rheem-Preferred-Plus-42-000-Grain-Water-Softener-RHS42/314448288",
+   "sources": [
+    "https://inspectapedia.com/plumbing/Rheem-RHS42-Water-Softener-Manual.pdf",
+    "https://www.homedepot.com/p/Rheem-Preferred-Plus-42-000-Grain-Water-Softener-RHS42/314448288",
+    "https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044"
+   ],
+   "checked": "2026-12-16",
+   "claims_only": [],
+   "capacity_by_salt": [
+    [
+     2.5,
+     12400
+    ],
+    [
+     8.0,
+     29900
+    ],
+    [
+     16.3,
+     42400
+    ]
+   ],
+   "max_iron_ppm": 11,
+   "max_hardness_gpg": 140,
+   "capacity_source": "https://inspectapedia.com/plumbing/Rheem-RHS42-Water-Softener-Manual.pdf",
+   "capacity_source_name": "Rheem manual",
+   "capacity_checked": "2026-12-16",
+   "water_by_salt": [
+    [
+     2.5,
+     31.0
+    ],
+    [
+     16.3,
+     45.9
+    ]
+   ],
+   "water_gal_per_1000_grains_min_dose": 2.5
+  },
+  {
+   "id": "morton-m27",
+   "brand": "Morton",
+   "model": "M27 27,000-grain softener",
+   "category": "softener",
+   "install": "point-of-entry",
+   "tank": "n/a",
+   "price": 352.34,
+   "regular_price": null,
+   "price_note": "Walmart price, out of stock on 2026-12-16",
+   "flow_gpd": null,
+   "flow_gpm": 6.5,
+   "pure_to_drain": null,
+   "drain_per_gallon": null,
+   "efficiency_note": null,
+   "stages": null,
+   "remineralization": null,
+   "capacity": "28,100 grains at 11.2 lb salt; 23,700 grains at 7.0 lb salt; 11,100 grains at 2.2 lb salt",
+   "bathrooms": null,
+   "filter_life": null,
+   "needs_drain": true,
+   "needs_power": true,
+   "needs_drilling": "none",
+   "uses_salt": true,
+   "well_note": "Manual: max clear-water iron 7 ppm, max hardness 95 gpg; needs 3 gpm supply flow, drain 2.2 gpm.",
+   "filter_cost_per_year": null,
+   "filter_cost_note": "Water: 2.5 gal per 1,000 grains at the lowest salt dose; 26.7 gal per regeneration at the highest (maker). Yearly salt and water depend on hardness and use.",
+   "certifications": [
+    {
+     "standard": "NSF/ANSI 44",
+     "body": "NSF",
+     "covers": "hardness reduction and efficiency rating (listed as M34)",
+     "listing_url": "https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044",
+     "verified": true,
+     "basis": "certifier listing"
+    }
+   ],
+   "certified_reduces": [
+    "hardness"
+   ],
+   "maker_tested_claims": "Capacities are the maker's NSF/ANSI 44 figures.",
+   "warranty": null,
+   "url": "https://www.walmart.com/ip/33069952",
+   "sources": [
+    "https://mortonwatersofteners.zendesk.com/hc/en-us/article_attachments/18557686821911",
+    "https://www.walmart.com/ip/33069952",
+    "https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044"
+   ],
+   "checked": "2026-12-16",
+   "claims_only": [],
+   "capacity_by_salt": [
+    [
+     2.2,
+     11100
+    ],
+    [
+     7.0,
+     23700
+    ],
+    [
+     11.2,
+     28100
+    ]
+   ],
+   "max_iron_ppm": 7,
+   "max_hardness_gpg": 95,
+   "capacity_source": "https://mortonwatersofteners.zendesk.com/hc/en-us/article_attachments/18557686821911",
+   "capacity_source_name": "Morton manual",
+   "capacity_checked": "2026-12-16",
+   "water_by_salt": [
+    [
+     2.2,
+     27.8
+    ],
+    [
+     11.2,
+     26.7
+    ]
+   ],
+   "water_gal_per_1000_grains_min_dose": 2.5
+  },
+  {
+   "id": "morton-m30",
+   "brand": "Morton",
+   "model": "M30 30,000-grain softener",
+   "category": "softener",
+   "install": "point-of-entry",
+   "tank": "n/a",
+   "price": null,
+   "regular_price": null,
+   "price_note": "No current US price found on 2026-12-16",
+   "flow_gpd": null,
+   "flow_gpm": 7.0,
+   "pure_to_drain": null,
+   "drain_per_gallon": null,
+   "efficiency_note": null,
+   "stages": null,
+   "remineralization": null,
+   "capacity": "30,000 grains at 13.1 lb salt; 25,500 grains at 8.0 lb salt; 13,200 grains at 2.9 lb salt",
+   "bathrooms": null,
+   "filter_life": null,
+   "needs_drain": true,
+   "needs_power": true,
+   "needs_drilling": "none",
+   "uses_salt": true,
+   "well_note": "Manual: max clear-water iron 7 ppm, max hardness 95 gpg; needs 3 gpm supply flow, drain 2.2 gpm.",
+   "filter_cost_per_year": null,
+   "filter_cost_note": "Water: 2.8 gal per 1,000 grains at the lowest salt dose; 33.6 gal per regeneration at the highest (maker). Yearly salt and water depend on hardness and use.",
+   "certifications": [
+    {
+     "standard": "NSF/ANSI 44",
+     "body": "NSF",
+     "covers": "hardness reduction and efficiency rating (listed as M34)",
+     "listing_url": "https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044",
+     "verified": true,
+     "basis": "certifier listing"
+    }
+   ],
+   "certified_reduces": [
+    "hardness"
+   ],
+   "maker_tested_claims": "Capacities are the maker's NSF/ANSI 44 figures.",
+   "warranty": null,
+   "url": "https://mortonwatersofteners.zendesk.com/hc/en-us/article_attachments/18557686821911",
+   "sources": [
+    "https://mortonwatersofteners.zendesk.com/hc/en-us/article_attachments/18557686821911",
+    "https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044"
+   ],
+   "checked": "2026-12-16",
+   "claims_only": [],
+   "capacity_by_salt": [
+    [
+     2.9,
+     13200
+    ],
+    [
+     8.0,
+     25500
+    ],
+    [
+     13.1,
+     30000
+    ]
+   ],
+   "max_iron_ppm": 7,
+   "max_hardness_gpg": 95,
+   "capacity_source": "https://mortonwatersofteners.zendesk.com/hc/en-us/article_attachments/18557686821911",
+   "capacity_source_name": "Morton manual",
+   "capacity_checked": "2026-12-16",
+   "water_by_salt": [
+    [
+     2.9,
+     37.0
+    ],
+    [
+     13.1,
+     33.6
+    ]
+   ],
+   "water_gal_per_1000_grains_min_dose": 2.8
+  },
+  {
+   "id": "waterboss-900",
+   "brand": "WaterBoss",
+   "model": "900 36,400-grain softener",
+   "category": "softener",
+   "install": "point-of-entry",
+   "tank": "n/a",
+   "price": 540.54,
+   "regular_price": null,
+   "price_note": "Home Depot, 2026-12-16 ($569.99 at Ace Hardware)",
+   "flow_gpd": null,
+   "flow_gpm": 7.5,
+   "pure_to_drain": null,
+   "drain_per_gallon": null,
+   "efficiency_note": null,
+   "stages": null,
+   "remineralization": null,
+   "capacity": "36,490 grains at 15.0 lb salt; 29,842 grains at 8.5 lb salt; 22,251 grains at 5.5 lb salt; 5,510 grains at 1.0 lb salt",
+   "bathrooms": null,
+   "filter_life": null,
+   "needs_drain": true,
+   "needs_power": true,
+   "needs_drilling": "none",
+   "uses_salt": true,
+   "well_note": "Max ferrous iron 10 ppm, max hardness 90 gpg (manual).",
+   "filter_cost_per_year": null,
+   "filter_cost_note": "Water per regeneration (manual): 11.1 gal at 1 lb, 13.9 at 5.5 lb, 23.5 at 8.5 lb, 32 at 15 lb. An earlier manual and the Home Depot page give other figures.",
+   "certifications": [
+    {
+     "standard": "NSF/ANSI 44",
+     "body": "NSF",
+     "covers": "hardness reduction and efficiency rating, barium, radium 226/228",
+     "listing_url": "https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044",
+     "verified": true,
+     "basis": "certifier listing"
+    }
+   ],
+   "certified_reduces": [
+    "hardness",
+    "barium",
+    "radium"
+   ],
+   "maker_tested_claims": "Capacity and iron limit are the maker's NSF/ANSI 44 performance figures.",
+   "warranty": "3 years mechanical and electronic parts, 10 years tanks (manual; Home Depot page says 4 and 5 years)",
+   "url": "https://www.homedepot.com/p/320467051",
+   "sources": [
+    "https://images.homedepot-static.com/catalog/pdfImages/e7/e7fd47ae-4b0a-43f1-902e-b5bea4a3bfa0.pdf",
+    "https://www.homedepot.com/p/320467051",
+    "https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044"
+   ],
+   "checked": "2026-12-16",
+   "claims_only": [],
+   "capacity_by_salt": [
+    [
+     1.0,
+     5510
+    ],
+    [
+     5.5,
+     22251
+    ],
+    [
+     8.5,
+     29842
+    ],
+    [
+     15.0,
+     36490
+    ]
+   ],
+   "max_iron_ppm": 10,
+   "max_hardness_gpg": 90,
+   "capacity_source": "https://images.homedepot-static.com/catalog/pdfImages/e7/e7fd47ae-4b0a-43f1-902e-b5bea4a3bfa0.pdf",
+   "capacity_source_name": "WaterBoss manual",
+   "capacity_checked": "2026-12-16",
+   "water_by_salt": [
+    [
+     1.0,
+     11.1
+    ],
+    [
+     5.5,
+     13.9
+    ],
+    [
+     8.5,
+     23.5
+    ],
+    [
+     15.0,
+     32.0
+    ]
+   ],
+   "water_gal_per_1000_grains_min_dose": null
   }
  ]
 }
