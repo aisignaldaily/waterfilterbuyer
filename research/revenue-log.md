@@ -97,3 +97,6 @@ Amazon's rate page (stored copy Dec 16): Home Improvement, Home, Sports, Tools 3
 ## 2026-12-17 (daily content run)
 - New guide /guides/tankless-vs-tank-reverse-osmosis/ for New Year RO buyers; every ranking page we saw is a seller's. It carries our second live Awin deep link, /go/frizzlife-pd600. The pick still follows the data: the tank APEC leads on cost, and the Frizzlife row says plainly it isn't certified.
 - build.py now adds rel="sponsored nofollow noopener" to every /go/ link in guides (the SK99 link had none). Search engines ask for this on paid links.
+
+## 2026-12-18 Pinterest API access rejected (Social Poster app)
+Pinterest emailed hello@homepowerandair.com at 08:38 UTC: "we weren't able to approve your request for API access", no reason given; appeals go through a ticket under Pinterest API and Developer Tools. Decision (Raheel agreed): do not reapply, do not appeal, and do not create new Pinterest developer or business accounts (ban-evasion risk). Pinterest stays a side channel: when Chrome is on, queue 1-2 pins a day per account using Pinterest's own publish-later option, and Raheel presses Schedule on each. No Buffer. Revenue effort goes to guides and affiliate links (EcoFlow and Clearlight approved on Awin, not yet wired, need a Chrome click-test).
