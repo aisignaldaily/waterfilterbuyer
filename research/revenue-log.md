@@ -107,3 +107,6 @@ Tested Pinterest's Create Pin tools in Chrome. Save-from-URL accepts our /pins/<
 
 ## 2026-12-18 Awin approvals check and /go/ click-test
 Awin 18 Dec: Frizzlife and Kind Water approved; Water Anywhere rejected (reapply only after about 17 Jan and only if its profile allows). Click-tested /go/frizzlife (www.frizzlife.com) and /go/kindwater (kindwater.com): both land on the brand sites. Weddell Water US still pending.
+
+## 2026-12-18 Rakuten check
+Rakuten login activated by Raheel; dashboard signed in as Water Filter Buyer (SID 4794075). Aquasana Home Water Filters (MID 36667): partnership pending approval. Profile checklist 1/4: company details and payment method still open (Raheel does these). No /go/ link until approved.
