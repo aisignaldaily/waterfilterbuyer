@@ -104,3 +104,6 @@ Pinterest emailed hello@homepowerandair.com at 08:38 UTC: "we weren't able to ap
 
 ## 2026-12-18 Pinterest posting method decided
 Tested Pinterest's Create Pin tools in Chrome. Save-from-URL accepts our /pins/<slug>.jpg image but locks the destination link to the image URL, so it is not usable. The regular Create Pin page has "Publish at a later date" but needs the image uploaded from the computer. Decision (Raheel: "follow your lead"): no daily Pinterest routine; keep Pinterest as an occasional batch only, and put effort into guides and affiliate approvals. Created the board "Home Backup Power and Mini Split Guides" on the Home Power and Air Pinterest account; no pins are published.
+
+## 2026-12-18 Awin approvals check and /go/ click-test
+Awin 18 Dec: Frizzlife and Kind Water approved; Water Anywhere rejected (reapply only after about 17 Jan and only if its profile allows). Click-tested /go/frizzlife (www.frizzlife.com) and /go/kindwater (kindwater.com): both land on the brand sites. Weddell Water US still pending.
