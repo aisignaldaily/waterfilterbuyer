@@ -93,3 +93,7 @@ Frizzlife (mid 117015) and Kind Water (mid 123784) approved. Added /go/frizzlife
 
 ## 2026-12-17 Amazon Associates: decision to wait (revisit in weekly review)
 Amazon's rate page (stored copy Dec 16): Home Improvement, Home, Sports, Tools 3%; Kitchen 4.5%; Health and Personal Care 1%; all other 4%. Cookie 24 hours (cart items can extend it). New accounts need 3 qualifying sales in 180 days or are closed. Required line: "As an Amazon Associate I earn from qualifying purchases". Email-link and price-display rules not verified (policies page did not load). Decision: do not join until a guide gets steady clicks on a product no brand program covers and traffic makes 3 sales in 180 days realistic; Raheel does the tax and sign-in. Brand programs on Awin/CJ pay 5%+ with longer cookies.
+
+## 2026-12-17 (daily content run)
+- New guide /guides/tankless-vs-tank-reverse-osmosis/ for New Year RO buyers; every ranking page we saw is a seller's. It carries our second live Awin deep link, /go/frizzlife-pd600. The pick still follows the data: the tank APEC leads on cost, and the Frizzlife row says plainly it isn't certified.
+- build.py now adds rel="sponsored nofollow noopener" to every /go/ link in guides (the SK99 link had none). Search engines ask for this on paid links.

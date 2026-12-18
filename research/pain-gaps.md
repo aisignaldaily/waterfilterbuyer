@@ -234,6 +234,20 @@ Owners don't know what normal salt or water use looks like, so a softener left o
   - Whirlpool and Morton both run "excess salt" / "recharging too often" help pages.
 - What we do: "water softener cost per year" guide; salt-use sanity check (people x gpg, 45 to 90% of that in lb a month); salt + water cost columns in the softener calculator.
 
+## 17. TDS creep: the first glass after the RO sits (added 2026-12-17)
+Owners of tankless units see a high first reading and wait 30 to 60 seconds before filling a glass. Sellers present it as a tankless-only fault, but a reviewer measured it on tank systems too.
+- Evidence: 3 owner posts (Waterdrop, Brio, general), 2 measured reviews, 3 brands.
+  - Slickdeals, Waterdrop D6: spike to 80-120 ppm, then about 10; waits 30 s to 1 min. https://slickdeals.net/f/16547566-waterdrop-d6-reverse-osmosis-system-600-gpd-tankless-ro-water-filter-system-2-1-pure-to-drain-299
+  - Slickdeals, Brio: about 120 ppm first cup, about 60 after. https://slickdeals.net/f/17158177-brio-reverse-osmosis-water-filtration-system-700-gpd-2-1-pure-to-drain-tank-less-under-sink-faucet-mount-138-73
+  - Slickdeals, Waterdrop G2 thread: one poster prefers tanks for this reason. https://slickdeals.net/f/15031396-waterdrop-ro-reverse-osmosis-system-g2-600-gpd-2-1-310-clip-50-coupon-310
+  - Water Filter Guru, after 10 h idle: G3P800 (tankless) 67 then 34 ppm; iSpring RCC7AK (tank) 114 then 44 ppm.
+- What we do: first-pour vs settled table; auto-flush interval as a column when the manual gives it.
+
+## 18. RO tanks lose air or fail; tankless electronics die (added 2026-12-17, weaker)
+- TUG forum: two tank owners with bladder or air-pressure trouble, one with 30 trouble-free years. https://tugbbs.com/forums/threads/reverse-osmosis-water-systems-under-counter.377158/
+- Lowe's G3P600: 1 of 16 visible reviews dead within 12 hours; JustAnswer G3 shutting off at 1-2 months.
+- What we do: warranty length as a column; never state a failure rate.
+
 ## Weaker signals
 - **Countertop RO upkeep:** reject tank and early filter clogging in hard water. https://ca.trustpilot.com/review/aquatru.com?page=2
 - **Warranty and customer service:** refused claims and dealer visit fees.

@@ -36,7 +36,7 @@ We used one assumption for every row: **1 gallon a day, 365 gallons a year**, ab
 | [LARQ Under Sink](https://www.livelarq.com/home/larq-under-sink-water-filter) | Under-sink carbon | $199 | $99 every 6 months | $198.00 | $0.54 | $1,189 |
 | [Clearly Filtered pitcher](https://clearlyfiltered.com/products/clean-water-pitcher) | Pitcher | $110 | $65 filter, 100 gal; about 3.7 filters | $237.25 | $0.65 | $1,296 |
 | [ZeroWater 10-cup](https://zerowater.com/products/10-cup-water-filter-pitcher) | Pitcher | $29.99 | 4-pack $59.99 at Target; about 20 gal each; about 18 filters | $273.70 | $0.75 | $1,398 |
-| [Aquasana SmartFlow RO](https://www.aquasana.com/under-sink-water-filters/smart-flow-reverse-osmosis/chrome-100385796.html) | Under-sink RO, tankless | $649.99 | Carbon $91.99 every 6 months + membrane $62.99 yearly + remineralizer $31.49 every 6 months | $309.95 | $0.85 | $2,200 |
+| [Aquasana SmartFlow RO](https://www.aquasana.com/under-sink-water-filters/smart-flow-reverse-osmosis/chrome-100385796.html) | Under-sink RO, 2.5 gal tank | $649.99 | Carbon $91.99 every 6 months + membrane $62.99 yearly + remineralizer $31.49 every 6 months | $309.95 | $0.85 | $2,200 |
 
 Notes on the table:
 

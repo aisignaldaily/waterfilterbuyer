@@ -15,7 +15,7 @@ Get a countertop unit. For most renters the **AquaTru Carafe ($375)** is the pic
 
 Yes, and a countertop RO system needs no permission at all because nothing gets connected to the plumbing. You fill a tank from the tap, it filters into a carafe or a pure-water tank, and the reject water collects in a second tank you empty. Moving out means unplugging it.
 
-Under-sink RO is a different job. It usually needs a hole for its own faucet, a saddle clamped to the sink drain, a tee on the cold-water line and, for tankless models, an outlet in the cabinet. Each of those is a change to the landlord's property. Some leases ban it outright; most just need written approval.
+Under-sink RO is a different job (our [tankless vs tank comparison](/guides/tankless-vs-tank-reverse-osmosis/) covers which type suits a small cabinet). It usually needs a hole for its own faucet, a saddle clamped to the sink drain, a tee on the cold-water line and, for tankless models, an outlet in the cabinet. Each of those is a change to the landlord's property. Some leases ban it outright; most just need written approval.
 
 ## Which reverse osmosis systems work best for renters? (9 compared)
 
