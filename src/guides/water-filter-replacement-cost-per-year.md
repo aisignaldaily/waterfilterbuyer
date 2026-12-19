@@ -148,7 +148,7 @@ The five whole-house systems we priced ran **$48 to $242 a year** in cartridges 
 | [Express Water WH300SCKS](https://www.expresswater.com/products/heavy-metal-whole-house) | $547.99 | Replacement set $142.15 yearly ($284.30 if changed every 6 months) | $142.15 |
 | [Aquasana Rhino 1,000,000](https://www.aquasana.com/whole-house-water-filters/rhino-100365488.html) | $999 | Pre- and post-filters $73.49 every 6 months + $949 tank every 10 years, spread out | $241.88 |
 
-SpringWell publishes no replacement prices on its CF1 and WS1 pages, so we left it out rather than guess. If pressure drop or well water is your worry, start with our [whole-house hub](/whole-house/).
+SpringWell publishes no replacement prices on its CF1 and WS1 pages, so we left it out rather than guess. If pressure drop is your worry, we compare certified flow and five-year cost in [the best whole house filters for city water](/guides/best-whole-house-water-filter-for-city-water/).
 
 ## What do owners complain about with filter costs?
 

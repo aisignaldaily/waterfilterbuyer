@@ -148,7 +148,7 @@ We'd pass on the Afina and Hydroviv at these prices. You'd pay three times the W
 
 Skip it if your complaint is scale, spots or stiff laundry (that's hardness), if your utility uses chloramine, or if you're worried about lead or PFAS. Those are about the water you drink, so spend the money on a certified [pitcher](/guides/best-water-filter-pitcher/) or [under-sink filter](/guides/best-under-sink-water-filter/).
 
-Want chlorine handled at every tap? That's a whole-house carbon filter, a bigger job and a bigger bill. The [cost calculator](/water-filter-cost-calculator/) has both types, so you can compare.
+Want chlorine handled at every tap? That's a [whole-house carbon filter](/guides/best-whole-house-water-filter-for-city-water/), a bigger job and a bigger bill. The [cost calculator](/water-filter-cost-calculator/) has both types, so you can compare.
 
 ## Installation notes
 

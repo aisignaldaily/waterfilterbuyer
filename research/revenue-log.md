@@ -110,3 +110,7 @@ Awin 18 Dec: Frizzlife and Kind Water approved; Water Anywhere rejected (reapply
 
 ## 2026-12-18 Rakuten check
 Rakuten login activated by Raheel; dashboard signed in as Water Filter Buyer (SID 4794075). Aquasana Home Water Filters (MID 36667): partnership pending approval. Profile checklist 1/4: company details and payment method still open (Raheel does these). No /go/ link until approved.
+
+## 2026-12-18 (daily content run)
+- New guide /guides/best-whole-house-water-filter-for-city-water/ opens the whole-house cluster (tickets of $270 to $1,120; the shower guide was the only page in the hub). Third Awin deep link: /go/kindwater-e1000 in the comparison table. The guide is plain that Kind's certification covers materials, not chlorine, and doesn't pick it. Needs a click-test next time Chrome is on.
+- Three older guides now link to it. SpringWell (FlexOffers, 4%) and Aquasana (Rakuten, pending) rows get /go/ links if approved.

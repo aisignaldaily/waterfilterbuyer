@@ -61,7 +61,7 @@ TAC conditioners also don't remove chlorine, lead, PFAS or iron. Iron and sedime
 
 They solve different problems, and many homes with hard, chlorinated city water use both. A **softener** removes hardness minerals. A whole-house filter (usually carbon) is aimed at chlorine taste and smell and sediment, and it leaves hardness in. Neither is a drinking-water treatment for lead or PFAS; for those, use a certified point-of-use filter at the kitchen sink (see the [best water filter for PFAS](/guides/best-water-filter-for-pfas/)).
 
-If you install both, the filter usually goes before the softener so chlorine doesn't wear the resin, but follow both makers' instructions. Browse [whole-house filters](/whole-house/) and [softeners](/softeners/).
+If you install both, the filter usually goes before the softener so chlorine doesn't wear the resin, but follow both makers' instructions. Compare [whole house filters for city water](/guides/best-whole-house-water-filter-for-city-water/) and [softeners](/softeners/).
 
 ## Water softener vs descaler: which is better?
 

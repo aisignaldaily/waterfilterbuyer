@@ -248,6 +248,15 @@ Owners of tankless units see a high first reading and wait 30 to 60 seconds befo
 - Lowe's G3P600: 1 of 16 visible reviews dead within 12 hours; JustAnswer G3 shutting off at 1-2 months.
 - What we do: warranty length as a column; never state a failure rate.
 
+## 19. Whole-house cartridges: leaking housings, filters that clog early, GPM on the box (added 2026-12-18)
+Owners report housings that drip at threads and O-rings, and cartridges that clog weeks into a "6 to 12 month" life. The advertised GPM is usually well above the flow a filter was certified at.
+- Evidence: 3 brands plus owner forums.
+  - Home Depot, iSpring WGB21B: 7 of 30 visible reviews mention leaks, 3 filter life (one cartridge lasted 12 days). https://www.homedepot.com/p/reviews/ISPRING-2-Stage-Whole-House-Water-Filtration-System-with-4-5-in-x-10-in-Sediment-and-Carbon-Block-Filters-WGB21B/306185026/1
+  - Home Depot, Express Water WH300SCKS: 2 of 30 leaks, 1 clogged in 60 days. https://homedepot.com/p/reviews/Express-Water-3-Stage-Whole-House-Water-Filtration-System-Sediment-KDF-Carbon-includes-Pressure-Gauges-and-more-WH300SCKS/308246491/2
+  - AnandTech: 10-inch cartridge sold as 6 months lasted about 1. https://forums.anandtech.com/threads/does-this-seem-right-to-you-guys-water-filter-question.2599247
+  - Advertised vs NSF-certified flow: 3M AP903 20 vs 10 GPM, Whirlpool WHELJ1 9.6 vs 6.
+- What we do: certified vs advertised flow column; replacements counted by gallons (82 gal per person a day), not the calendar.
+
 ## Weaker signals
 - **Countertop RO upkeep:** reject tank and early filter clogging in hard water. https://ca.trustpilot.com/review/aquatru.com?page=2
 - **Warranty and customer service:** refused claims and dealer visit fees.
