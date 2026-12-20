@@ -114,3 +114,7 @@ Rakuten login activated by Raheel; dashboard signed in as Water Filter Buyer (SI
 ## 2026-12-18 (daily content run)
 - New guide /guides/best-whole-house-water-filter-for-city-water/ opens the whole-house cluster (tickets of $270 to $1,120; the shower guide was the only page in the hub). Third Awin deep link: /go/kindwater-e1000 in the comparison table. The guide is plain that Kind's certification covers materials, not chlorine, and doesn't pick it. Needs a click-test next time Chrome is on.
 - Three older guides now link to it. SpringWell (FlexOffers, 4%) and Aquasana (Rakuten, pending) rows get /go/ links if approved.
+
+## 2026-12-19 (daily content run)
+- New guide /guides/best-countertop-reverse-osmosis-system/ for New Year RO buyers ($160 to $475 tickets). Fourth Awin deep link: /go/frizzlife-wb99 in the comparison table (needs a click-test next time Chrome is on). The pick follows the data: AquaTru Classic, with Waterdrop M6SL as the budget pick. The Frizzlife row says the certification covers the membrane only.
+- AquaTru and Waterdrop are our two main picks here and neither has an approved link yet. Both are worth Raheel's next affiliate applications (Waterdrop US runs its own program and Impact, "at least 8%"; AquaTru terms not yet read).

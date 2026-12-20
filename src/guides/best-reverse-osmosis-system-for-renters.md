@@ -24,7 +24,7 @@ Here's what each maker states, as of December 11 and 12, 2026. "Certification" s
 | System | Install | Drilling / drain / power | Waste water (pure:drain) | Certification named | Filters per year | Price | 2-year cost |
 |---|---|---|---|---|---|---|---|
 | [Waterdrop C1S](https://www.waterdropfilter.com/products/waterdrop-c1s-countertop-core-ro-system) | Countertop | None / none / outlet | 3:1 (maker) | None named on the page | $59 (maker's average) | $209 sale, $259 regular | $327 |
-| [Bluevua ROPOT-Lite](https://bluevua.com/products/affiliate-ropot-lite) | Countertop | None / none / outlet | 3:1 (maker) | "Third-party labs", no standard or certifier named | $79.90 | $299 | $459 |
+| [Bluevua ROPOT-Lite](https://bluevua.com/products/affiliate-ropot-lite) | Countertop | None / none / outlet | 3:1 (maker) | NSF/ANSI 58 for TDS only ([NSF listing](https://info.nsf.org/Certified/DWTU/Listings.asp?Standard=058&hdModlStd=ModlStd), seen December 19) | $79.90 | $299 | $459 |
 | [Waterdrop M6CG](https://www.waterdropfilter.com/products/reverse-osmosis-system-m6cg) | Countertop, hot and cold | None / none / outlet | 3:1 (maker) | NSF/ANSI 58 and 372, maker states; certifier not named | $69.99 | $429 sale, $539 regular | $569 |
 | [AquaTru Carafe](https://aquatru.com/products/carafe-countertop) | Countertop | None / none / outlet | About 1.7:1 (63% efficiency, our conversion) | NSF/ANSI 42, 53, 58, 401 via IAPMO, per the maker's [data sheet](https://shop.aquatruwater.com/wp-content/uploads/2024/12/AQT_PerfDataSheet_Carafe_10.24_R3_WEB-1.pdf) | $129.83 (rated 300 gal a year) | $375 | $635 |
 | [AquaTru Classic](https://aquatru.com/products/countertop-reverse-osmosis-water-purifier) | Countertop | None / none / outlet | About 3:1 (75% efficiency, our conversion) | NSF/ANSI 42, 53, 58, 401 and P473 via IAPMO, per the maker's [data sheet](https://cdn.shopify.com/s/files/1/0549/6556/7706/files/AquaTru_Performance_Data.pdf) | $129.83 | $475 | $735 |
@@ -74,7 +74,7 @@ The 2-year cost is price plus two years of filters on each maker's schedule. We 
 
 ## Which countertop RO should a renter pick?
 
-Pick by what your water report shows, then by how much you'll fiddle with tanks. If you need a certified reduction for lead, fluoride, nitrate or PFOA/PFOS, the two AquaTrus are the only countertop units here whose maker names the certifier, IAPMO, and publishes the data sheet. The Carafe is the cheaper one; the Classic costs $100 more and has the better rated efficiency (75% against 63%) and output (54 against 35 gallons a day).
+Pick by what your water report shows, then by how much you'll fiddle with tanks. If you need a certified reduction for lead, fluoride, nitrate or PFOA/PFOS, the two AquaTrus are the only countertop units here whose maker names the certifier, IAPMO, and publishes the data sheet. The Carafe is the cheaper one; the Classic costs $100 more and has the better rated efficiency (75% against 63%) and output (54 against 35 gallons a day). Its filters are also rated for twice the gallons, so for two or more people it works out cheaper over five years. We did that math in our guide to the [best countertop reverse osmosis system](/guides/best-countertop-reverse-osmosis-system/).
 
 If you mostly want RO-tasting water and lower dissolved solids, the Waterdrop C1S is the value pick. It costs $166 less than the Carafe and its filter runs about $59 a year against AquaTru's $129.83. You give up a named certification and get a small 4-cup pure tank, so you'll refill more often.
 
@@ -113,7 +113,7 @@ Start with your utility's [Consumer Confidence Report](https://www.epa.gov/ccr),
 
 ## What we couldn't verify
 
-IAPMO's and WQA's directories didn't load from our research tools, so the AquaTru, Waterdrop G3P600 and APEC certifications rest on the makers' data sheets and certificate copies, not listings we opened ourselves. The iSpring RCC7AK's NSF listing is the only one we checked directly. Waterdrop names no certifier for the M6CG and no certification at all for the C1S, and Bluevua names none for the ROPOT-Lite. We couldn't find the iSpring RCD100's replacement filter price, and the Bluevua page we read was a cached copy, so its price may have moved.
+IAPMO's and WQA's directories didn't load from our research tools, so the AquaTru, Waterdrop G3P600 and APEC certifications rest on the makers' data sheets and certificate copies, not listings we opened ourselves. The iSpring RCC7AK and Bluevua ROPOT-Lite are the only two we checked directly, on NSF's list. Waterdrop names no certifier for the M6CG and no certification at all for the C1S, and Bluevua's page names no standard for the ROPOT-Lite (NSF's list, which we read on December 19, has it under NSF/ANSI 58 for TDS only). We couldn't find the iSpring RCD100's replacement filter price, and the Bluevua page we read was a cached copy, so its price may have moved. On December 19 Bluevua's site showed $349 for the ROPOT-Lite, which would make its two-year cost $509.
 
 ## FAQ
 

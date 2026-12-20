@@ -257,8 +257,16 @@ Owners report housings that drip at threads and O-rings, and cartridges that clo
   - Advertised vs NSF-certified flow: 3M AP903 20 vs 10 GPM, Whirlpool WHELJ1 9.6 vs 6.
 - What we do: certified vs advertised flow column; replacements counted by gallons (82 gal per person a day), not the calendar.
 
+## 20. Countertop RO: small tanks, constant refilling, reject water to dump (added 2026-12-19)
+Owners say the feed tank or pitcher is too small for a family and needs filling several times a day, and the reject water has to be emptied each time.
+- Evidence: 3 brands.
+  - Waterdrop K19 on Trustpilot: about 5 of 20 visible reviews. https://ca.trustpilot.com/review/waterdropfilter.com/product/countertop-reverse-osmosis-water-filter-system-waterdrop-k19-69faa050412ac45fdb21cd21
+  - Dreo on Walmart: 3 of 10 visible reviews. https://www.walmart.com/reviews/product/19703502775
+  - Nu Aqua: several reviews on the maker's page mention the small tank. https://nuaquasystems.com/products/nu-aqua-countertop-reverse-osmosis-system
+- What we do: ounces you drink and dump per tank, fills per day for two gallons, tank weight and the height needed to lift it out.
+
 ## Weaker signals
-- **Countertop RO upkeep:** reject tank and early filter clogging in hard water. https://ca.trustpilot.com/review/aquatru.com?page=2
+- **Countertop RO in hard water:** early filter clogging (refilling is now #20). https://ca.trustpilot.com/review/aquatru.com?page=2
 - **Warranty and customer service:** refused claims and dealer visit fees.
 - **Filter-life indicators:** one report only.
 

@@ -68,7 +68,7 @@ How to read the table:
 
 - Ratios are the makers' best-case figures from their own test conditions. Expect more drain water at low pressure, in winter or with hard, high-TDS water.
 - "Certificate copy hosted by Waterdrop" and "per the maker's data sheet" mean we could not open the certifier's own listing. Only the iSpring row links to a certifier's listing we checked ourselves.
-- Countertop units send reject water to a tank you empty by hand, so none of it reaches your drain unless you pour it away.
+- Countertop units send reject water to a tank you empty by hand, so none of it reaches your drain unless you pour it away. Measured batches can fall short of the claim: one reviewer got 1.44:1 from a Waterdrop M6H sold as 3:1. See the [countertop RO comparison](/guides/best-countertop-reverse-osmosis-system/).
 - Filter costs come from each maker's replacement prices and schedules. The math for every row is in our [cost calculator](/water-filter-cost-calculator/).
 
 **Price check (December 11, 2026):** the cheapest system in the table was the Express Water ROALK5D at $209.99 on [expresswater.com](https://www.expresswater.com/products/ro-system-with-alkaline-roalk5d), and the cheapest with a stated low ratio was the Waterdrop G3P600 at $429 on [waterdropfilter.com](https://www.waterdropfilter.com/products/waterdrop-reverse-osmosis-water-filtration-system). Both are the makers' own prices; retailer prices may differ.
