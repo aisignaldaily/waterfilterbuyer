@@ -120,3 +120,8 @@ Rakuten login activated by Raheel; dashboard signed in as Water Filter Buyer (SI
 - AquaTru and Waterdrop are our two main picks here and neither has an approved link yet. Both are worth Raheel's next affiliate applications (Waterdrop US runs its own program and Impact, "at least 8%"; AquaTru terms not yet read).
 
 2026-12-20: New guide /guides/best-whole-house-water-filter-for-well-water/ completes the whole-house cluster (city + well) at tickets of $425 to $3,920. Added Awin deep links /go/kindwater-iron and /go/kindwater-iron-carbon (Kind is in the table but not picked: 1 ppm H2S limit; honest). US Water Systems (UpPromote, 10%) sells the Matrixx at $3,295, our pick for heavy sulfur: highest-value application to make when Raheel next applies. SpringWell (FlexOffers 4%) is the main pick. Click-test the two new Kind links when Chrome is on.
+
+## 2026-12-21: Aquasana approved on Rakuten; Weddell Water rejected on Awin
+- Rakuten emailed 21 Dec 2026 (12:03 PM CT) that Aquasana Home Water Filters (MID 36667) approved our channel "Water Filter Buyer". Terms to confirm in the dashboard: commission from 10%, 30-day cookie per the earlier program page.
+- Rakuten was signed out when checked, so no tracking links were pulled yet. Next: when Raheel signs in, open Advertisers > Aquasana > Links, copy the product deep links, add /go/aquasana* to static/_redirects, click-test, then link Aquasana picks. No payment or company details are set on Rakuten yet (reminder 23 Dec).
+- Awin rejected Weddell Water (US) (aid 108506) on 21 Dec: "Site does not complement advertiser brand". Do not reapply. Shower filter picks stay untracked.
