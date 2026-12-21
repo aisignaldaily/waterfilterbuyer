@@ -125,3 +125,8 @@ Rakuten login activated by Raheel; dashboard signed in as Water Filter Buyer (SI
 - Rakuten emailed 21 Dec 2026 (12:03 PM CT) that Aquasana Home Water Filters (MID 36667) approved our channel "Water Filter Buyer". Terms to confirm in the dashboard: commission from 10%, 30-day cookie per the earlier program page.
 - Rakuten was signed out when checked, so no tracking links were pulled yet. Next: when Raheel signs in, open Advertisers > Aquasana > Links, copy the product deep links, add /go/aquasana* to static/_redirects, click-test, then link Aquasana picks. No payment or company details are set on Rakuten yet (reminder 23 Dec).
 - Awin rejected Weddell Water (US) (aid 108506) on 21 Dec: "Site does not complement advertiser brand". Do not reapply. Shower filter picks stay untracked.
+
+## 2026-12-21: Aquasana wired (Rakuten, MID 36667)
+- Created deep link tool in Rakuten (Links > Deep Links); pattern https://click.linksynergy.com/deeplink?id=<SID token>&mid=36667&murl=<encoded page>. Added /go/aquasana, -smart-flow, -claryum-3-stage, -simplysoft-40k, -simplysoft-60k, -shower, -rhino, -healthshield.
+- Click-tested /go/aquasana-claryum-3-stage on the live site: landed on the Claryum page with ranMID=36667, utm_source=Rakuten. Other seven not individually tested.
+- Swapped plain Aquasana product links in guides to /go/ (certification PDFs and sources left as plain links). Rate and cookie still to confirm in Rakuten advertiser page (earlier notes: from 10%, 30-day).

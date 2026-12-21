@@ -57,7 +57,7 @@ Each row below is one family of four at 15 gpg. "Low" is the smallest salt dose 
 
 The WaterBoss looks like the winner because its manual lists so little rinse water. We'd hold off on crowning it. An [older manual](https://cdn.shopify.com/s/files/1/0659/5447/files/WaterBoss-700_900_950_v8.pdf) and the Home Depot page give different water figures, and Home Depot shows 3.8 stars with only 37% of 143 reviewers recommending it. The WaterBoss "low" figure here is its 8.5 lb setting, not its lowest. At 1 lb it would regenerate every day or so.
 
-One brand is missing: Aquasana publishes its salt dose but not its water. For the same family, the [SimplySoft 40,000](https://aquasana.com/water-softeners/simplysoft-40000-grain-water-softener-WH_SF40_M.html) works out to 371 lb of salt, about $81 a year, plus an unknown amount of water.
+One brand is missing: Aquasana publishes its salt dose but not its water. For the same family, the [SimplySoft 40,000](/go/aquasana-simplysoft-40k) works out to 371 lb of salt, about $81 a year, plus an unknown amount of water.
 
 <figure style="margin:24px 0">
 <svg role="img" aria-labelledby="sy-t sy-d" viewBox="0 0 720 368" width="100%" style="max-width:720px;background:#fff;border-radius:12px" xmlns="http://www.w3.org/2000/svg">

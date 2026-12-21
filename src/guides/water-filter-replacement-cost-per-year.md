@@ -32,11 +32,11 @@ We used one assumption for every row: **1 gallon a day, 365 gallons a year**, ab
 | [Epic Smart Shield](https://epicwaterfilters.com/products/epic-smart-shield-under-sink-water-filter-system) | Under-sink carbon | $129 | $115 a year / 651 gal | $115.00 | $0.32 | $704 |
 | [AquaTru Classic](https://aquatru.com/products/countertop-reverse-osmosis-water-purifier) | Countertop RO | $475 | 1-year combo $99.85 + RO filter $59.95 every 2 years | $129.83 | $0.36 | $1,124 |
 | [Waterdrop G3P600](https://www.waterdropfilter.com/products/waterdrop-reverse-osmosis-water-filtration-system) | Under-sink RO, tankless | $429 | 1-year set $89.97 + RO $109.99 every 2 years | $144.97 | $0.40 | $1,154 |
-| [Aquasana Claryum 3-Stage](https://www.aquasana.com/under-sink-water-filters/claryum-3-stage-AQ_6300_M.html) | Under-sink carbon | $164.99 | Replacement set $83.99 every 6 months / 600 gal | $167.98 | $0.46 | $1,005 |
+| [Aquasana Claryum 3-Stage](/go/aquasana-claryum-3-stage) | Under-sink carbon | $164.99 | Replacement set $83.99 every 6 months / 600 gal | $167.98 | $0.46 | $1,005 |
 | [LARQ Under Sink](https://www.livelarq.com/home/larq-under-sink-water-filter) | Under-sink carbon | $199 | $99 every 6 months | $198.00 | $0.54 | $1,189 |
 | [Clearly Filtered pitcher](https://clearlyfiltered.com/products/clean-water-pitcher) | Pitcher | $110 | $65 filter, 100 gal; about 3.7 filters | $237.25 | $0.65 | $1,296 |
 | [ZeroWater 10-cup](https://zerowater.com/products/10-cup-water-filter-pitcher) | Pitcher | $29.99 | 4-pack $59.99 at Target; about 20 gal each; about 18 filters | $273.70 | $0.75 | $1,398 |
-| [Aquasana SmartFlow RO](https://www.aquasana.com/under-sink-water-filters/smart-flow-reverse-osmosis/chrome-100385796.html) | Under-sink RO, 2.5 gal tank | $649.99 | Carbon $91.99 every 6 months + membrane $62.99 yearly + remineralizer $31.49 every 6 months | $309.95 | $0.85 | $2,200 |
+| [Aquasana SmartFlow RO](/go/aquasana-smart-flow) | Under-sink RO, 2.5 gal tank | $649.99 | Carbon $91.99 every 6 months + membrane $62.99 yearly + remineralizer $31.49 every 6 months | $309.95 | $0.85 | $2,200 |
 
 Notes on the table:
 
@@ -146,7 +146,7 @@ The five whole-house systems we priced ran **$48 to $242 a year** in cartridges 
 | [Waterdrop WD-WHF3T-PG](https://www.waterdropfilter.com/es/products/whole-house-water-filter-for-tap-water-wd-whf3t-pg) | $269.99 | WF20PG replacement $119.04 yearly | $119.04 |
 | [iSpring WGB32B](https://www.tractorsupply.com/tsc/product/ispring-3-stage-whole-house-water-filtration-system-wgb32b-2469254) | $517.99 | 3-pack $128.99 yearly | $128.99 |
 | [Express Water WH300SCKS](https://www.expresswater.com/products/heavy-metal-whole-house) | $547.99 | Replacement set $142.15 yearly ($284.30 if changed every 6 months) | $142.15 |
-| [Aquasana Rhino 1,000,000](https://www.aquasana.com/whole-house-water-filters/rhino-100365488.html) | $999 | Pre- and post-filters $73.49 every 6 months + $949 tank every 10 years, spread out | $241.88 |
+| [Aquasana Rhino 1,000,000](/go/aquasana-rhino) | $999 | Pre- and post-filters $73.49 every 6 months + $949 tank every 10 years, spread out | $241.88 |
 
 SpringWell publishes no replacement prices on its CF1 and WS1 pages, so we left it out rather than guess. If pressure drop is your worry, we compare certified flow and five-year cost in [the best whole house filters for city water](/guides/best-whole-house-water-filter-for-city-water/).
 

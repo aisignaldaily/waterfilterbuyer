@@ -29,7 +29,7 @@ Filter cost is for two people taking one shower a day each, changing cartridges 
 | [AquaTru Shower](https://www.tapwaterdata.com/filters/brand/aquatru/shower-filter) | IAPMO file W-30733, per TapWaterData | 1,300 gal or 90 days | $149 (Sept 3) | $354 ($160 for one person) | $1,921 |
 | [Sprite High Output HO2](https://www.allfilters.com/showerfilters/waterfilters/ho2-wh-m) | Retailer says certified; [data sheet](https://pdf.lowes.com/useandcareguides/741517120804_use.pdf) says tested; not on NSF's list | 25,000 gal, 12 months | $38.60 | $21.99 | $149 |
 | [Sprite Slim-Line 2](https://www.truevalue.com/product/430017/sprite-slim-line-2-series-universal-showerhead-water-filter-430017/) | [Lowe's](https://www.lowes.com/pd/Sprite-Slim-Line-Chlorgon-2-5-GPM-Shower-Head-Filter/1000224913) says certified; data sheet says tested; not on NSF's list | 10,000 gal, 6 months | $31.99 | $29.96 | $182 |
-| [Aquasana AQ-4100](https://www.aquasana.com/shower-head-water-filters/standard-shower-head-100236176.html) | Tested, not certified | 10,000 gal, 6 months | $79.99 sale, $139.99 regular | $125.98 | $710 |
+| [Aquasana AQ-4100](/go/aquasana-shower) | Tested, not certified | 10,000 gal, 6 months | $79.99 sale, $139.99 regular | $125.98 | $710 |
 | [Canopy](https://getcanopy.co/products/the-canopy-filtered-shower-head1) | Tested, not certified | 90 days | $150 | $148 | $890 |
 | [Hydroviv](https://www.hydroviv.com/products/filtered-showerhead) | Maker says it's pursuing certification | 10,000 gal, 6 months | $173.32 sale | $209.30 | $1,220 |
 | [Afina](https://afina.com/products/replacement-filter) | None found | 60 days | $129 | $240 | $1,329 |
@@ -154,7 +154,7 @@ Want chlorine handled at every tap? That's a [whole-house carbon filter](/guides
 
 You don't need a drain, power or drilling. Unscrew the shower head, wrap the arm's threads with plumber's tape, screw the filter on and refit the head. In-line models push the head down and out a few inches, so measure if your ceiling or shower arm is low. Run the water for a few minutes to flush loose carbon dust, following the maker's instructions.
 
-Check the heat limit. Aquasana's is [115°F](https://www.aquasana.com/shower-head-water-filters/standard-shower-head-100236176.html) and Sprite's is 120°F. Renters can take the filter along; keep the original head to put back.
+Check the heat limit. Aquasana's is [115°F](/go/aquasana-shower) and Sprite's is 120°F. Renters can take the filter along; keep the original head to put back.
 
 ## What we couldn't verify
 

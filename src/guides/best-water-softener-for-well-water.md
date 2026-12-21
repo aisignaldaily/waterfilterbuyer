@@ -32,8 +32,8 @@ Here's the iron limit each maker publishes, next to the other numbers that matte
 | [Whirlpool WHES40](https://www.farmandfleet.com/products/481503-whirlpool-40000-grain-water-softener.html) | 10 ppm | 125 gpg | 3 gpm / 2 gpm | [Listed](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=whirlpool) | $629.99 (Farm and Fleet, in stock Dec 16) |
 | [Morton M34 (MSD34C)](https://www.walmart.com/ip/20575095) | 9 ppm in the manual; 4 ppm on Walmart's listing | 110 gpg | 3 gpm / 2.2 gpm | [Listed](https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044) | $384.21 (Walmart; out of stock) |
 | [SpringWell SS1](https://www.springwellwater.com/product/water-softeners/salt-water-softeners/?afmc=3c) | 3 ppm, per [WaterFilterGuru](https://waterfilterguru.com/best-water-softener-for-well-water/); not on the maker page we read | Not stated | Not stated | Not listed | No base price shown |
-| [Aquasana SimplySoft 40,000](https://aquasana.com/water-softeners/simplysoft-40000-grain-water-softener-WH_SF40_M.html) | 1 ppm | 200 gpg | Backwash 2.4 gpm | IAPMO, per the maker's data sheet | $679.20 (Aquasana, Dec 16) |
-| [Aquasana SimplySoft 60,000](https://www.aquasana.com/water-softeners/simplysoft-60000-grain-water-softener-100381867.html) | 1 ppm | 200 gpg | Backwash 3.5 gpm | IAPMO, per the maker's data sheet | $1,149 (Aquasana) |
+| [Aquasana SimplySoft 40,000](/go/aquasana-simplysoft-40k) | 1 ppm | 200 gpg | Backwash 2.4 gpm | IAPMO, per the maker's data sheet | $679.20 (Aquasana, Dec 16) |
+| [Aquasana SimplySoft 60,000](/go/aquasana-simplysoft-60k) | 1 ppm | 200 gpg | Backwash 3.5 gpm | IAPMO, per the maker's data sheet | $1,149 (Aquasana) |
 | [US Water Systems Matrixx MXX-100](https://www.uswatersystems.com/products/matrixx-smart-metered-water-softener) | Not stated; US Water says not to rely on a softener for iron | Not stated | Not stated | Not listed (components only) | $1,466.95 (US Water) |
 | [Waterdrop WHR01](https://waterdropfilter.com/products/waterdrop-water-softener-system-for-home) | Not stated | Not stated | Not stated | Not listed | $2,499 |
 

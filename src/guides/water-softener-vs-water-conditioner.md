@@ -33,7 +33,7 @@ What each maker states, as of December 11, 2026. None of these listings were con
 
 | System | Type | Removes hardness? | Capacity or range (maker) | Service flow | Salt and drain | Certification (maker states) | Price checked | Warranty |
 |---|---|---|---|---|---|---|---|---|
-| [Aquasana SimplySoft 40,000](https://www.aquasana.com/water-softeners/simplysoft-40000-grain-water-softener-100381840.html) | Salt-based softener, metered | Yes | 40,000 grains; up to 4 bathrooms | 11 GPM | Salt, drain, 12V power; maker says 50% less salt than timer units | NSF/ANSI 44 hardness reduction, IAPMO | $849 | 5/10-year limited |
+| [Aquasana SimplySoft 40,000](/go/aquasana-simplysoft-40k) | Salt-based softener, metered | Yes | 40,000 grains; up to 4 bathrooms | 11 GPM | Salt, drain, 12V power; maker says 50% less salt than timer units | NSF/ANSI 44 hardness reduction, IAPMO | $849 | 5/10-year limited |
 | [US Water Systems Matrixx MXX-100](https://www.uswatersystems.com/products/matrixx-smart-metered-water-softener) | Salt-based softener, metered | Yes | 35,000 grains | 10 GPM | 3 lb salt and 33 gal per regeneration in high-efficiency mode | WQA Gold Seal valve, NSF resin (components, not the system) | $1,194 | Lifetime tank and resin; 10 years valve |
 | [SpringWell SS1](https://www.springwellwater.com/product/water-softeners/salt-water-softeners/) | Salt-based softener | Yes | 32,000 grains; 1-3 bathrooms | 11 GPM | Salt, drain, power; figures not stated | None named | No price shown | Lifetime on covered parts; 5 years electronic head |
 | [Waterdrop WHR01](https://waterdropfilter.com/products/waterdrop-water-softener-system-for-home) | Salt-based softener | Yes | 32,000 / 48,000 / 64,000 grains | Not stated | Salt, drain, power; figures not stated | "NSF-approved materials" (no standard named) | $2,499 | 10 years resin tank; 5 years valve |
@@ -47,7 +47,7 @@ How to read the table:
 - Scale-reduction percentages for conditioners are the makers' own claims. None of the conditioners here names a DVGW W512 or IAPMO Z601 certification on its page.
 - SpringWell's pages did not show system prices when we checked, so we leave them blank rather than guess.
 
-**Price check (December 11, 2026):** the lowest-priced salt-based softener in the table was the Aquasana SimplySoft 40,000 at $849 on [aquasana.com](https://www.aquasana.com/water-softeners/simplysoft-40000-grain-water-softener-100381840.html), the only one whose page claims a system-level NSF/ANSI 44 certification. The lowest-priced salt-free option was the iSpring ED2000 descaler at $181.99 at [SupplyHouse](https://www.supplyhouse.com/iSpring-ED2000-Whole-House-Salt-Free-Electronic-Hard-Water-Descaler). Makers' and retailers' own prices; no discount codes.
+**Price check (December 11, 2026):** the lowest-priced salt-based softener in the table was the Aquasana SimplySoft 40,000 at $849 on [aquasana.com](/go/aquasana-simplysoft-40k), the only one whose page claims a system-level NSF/ANSI 44 certification. The lowest-priced salt-free option was the iSpring ED2000 descaler at $181.99 at [SupplyHouse](https://www.supplyhouse.com/iSpring-ED2000-Whole-House-Salt-Free-Electronic-Hard-Water-Descaler). Makers' and retailers' own prices; no discount codes.
 
 ## Do salt-free water conditioners actually work?
 
