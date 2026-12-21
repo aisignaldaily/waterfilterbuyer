@@ -154,7 +154,7 @@ Skip it if:
 - It's only the shower. A [certified shower filter](/guides/best-shower-filter/) costs $75 to $100 and takes minutes to fit.
 - You rent. It goes on the main line, so it isn't your call.
 
-If you're on a private well, this is the wrong guide. Start with a certified lab test, because iron, bacteria and sulfur need different equipment.
+If you're on a private well, this is the wrong guide. Start with a certified lab test, because iron, bacteria and sulfur need different equipment; our [well water whole house filter guide](/guides/best-whole-house-water-filter-for-well-water/) matches filters to the test.
 
 ## How is it installed?
 

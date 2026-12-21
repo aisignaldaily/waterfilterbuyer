@@ -265,6 +265,16 @@ Owners say the feed tank or pitcher is too small for a family and needs filling 
   - Nu Aqua: several reviews on the maker's page mention the small tank. https://nuaquasystems.com/products/nu-aqua-countertop-reverse-osmosis-system
 - What we do: ounces you drink and dump per tank, fills per day for two gallons, tank weight and the height needed to lift it out.
 
+## 21. Iron filters that stop working: cartridges overwhelmed, air injection that can't keep up (added 2026-12-20)
+Well owners report iron stains or the sulfur smell returning weeks after install, from cartridge systems and from air-injection and peroxide systems alike. Usually the filter was sized to the average reading, or the well changed (drought, wet season).
+- Evidence: 4 brands/systems plus owner forums.
+  - Home Depot, Home Master HMF3SDGFEC: 5 of 30 visible reviews (filters replaced after a month, smell back in a month, leaks). https://www.homedepot.com/p/reviews/Home-Master-Whole-House-Three-Stage-Fine-Sediment-Iron-and-Carbon-Water-Filtration-System-HMF3SdgFeC/203515354/4
+  - Home Depot, iSpring WCFM500K: reviews of iron not removed, lingering smell, a unit that would not backflush. https://homedepot.com/p/ISPRING-Iron-Manganese-and-Hydrogen-Sulfide-Water-Filtration-System-Whole-House-Set-and-Forget-Last-up-to-10-Years-WCFM500K/316668042
+  - Home Depot, Aquasana Rhino Well UV: owner says it doesn't remove iron (it isn't rated for it). https://www.homedepot.com/p/reviews/1Aquasana-Rhino-Whole-House-Well-Water-Filter-System-Carbon-and-KDF-Filtration-with-UV-Purifier-Filters-Sediment-WH-WELL-CT-UV/326570288/1
+  - TractorByNet: 20-inch cartridge black in 3-4 weeks instead of 3-6 months. https://www.tractorbynet.com/forums/goto/post?id=3455426
+  - AnandTech 2022: sulfur breakthrough in drought on peroxide/air injection. https://forums.anandtech.com/threads/well-water-sulfide-question.2605648
+- What we do: maker limits side by side, "buy for the worst reading, leave headroom", backwash pump-flow column, gallons of backwash per year.
+
 ## Weaker signals
 - **Countertop RO in hard water:** early filter clogging (refilling is now #20). https://ca.trustpilot.com/review/aquatru.com?page=2
 - **Warranty and customer service:** refused claims and dealer visit fees.
