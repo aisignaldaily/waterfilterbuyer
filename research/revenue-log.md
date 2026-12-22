@@ -133,3 +133,5 @@ Rakuten login activated by Raheel; dashboard signed in as Water Filter Buyer (SI
 
 ## 2026-12-21 Well testing guide
 New /guides/how-to-test-well-water/ fills the empty water-testing hub and sends every well reader into the three well buying guides (tickets $425 to $3,920). No affiliate links on it yet. Next: check whether Tap Score/SimpleLab or Mid Atlantic Water have an affiliate program (both sell $199-$399 kits); if one is on Awin, the kit table can carry a /go/ link without changing the picks. SpringWell's $169 kit (FlexOffers 4%) is in the table, labelled as refunded with a SpringWell system purchase.
+## 2026-12-22: Aquasana link click-tests
+All eight /go/aquasana* links click-tested live: each carries Rakuten tracking (ranMID=36667, utm_source=Rakuten, campaign 4794075). Note: /go/aquasana-smart-flow lands on Aquasana's reverse osmosis category page, not a product page, so that product URL has moved or been retired. Check the Smart Flow RO references in the RO guides at the next refresh and relink to a current product. Rakuten adds discountcode=LS to its own links; it is their tracking parameter, not a code we offer.
