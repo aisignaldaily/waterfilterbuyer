@@ -1,0 +1,143 @@
+{
+ "checked": "2026-12-21",
+ "notes": "Well and home water testing options used by /guides/how-to-test-well-water/. Kept apart from products.json so the filter tools do not list test kits. Prices from each page on the date checked.",
+ "tests": [
+  {
+   "id": "vermont-health-lab",
+   "name": "Vermont Health Lab Kit A / Kit C / Kit RA",
+   "kind": "state lab",
+   "price": {
+    "bacteria": 14,
+    "inorganics": 100,
+    "gross_alpha": 45
+   },
+   "bacteria": true,
+   "url": "https://healthvermont.gov/environment/drinking-water/residential-drinking-water-testing",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "penn-state-wd04",
+   "name": "Penn State AASL WD04 Agriculture/Septic",
+   "kind": "university lab",
+   "price": 70,
+   "bacteria": true,
+   "arsenic": false,
+   "note": "Coliform, E. coli, pH, TDS, nitrate-N. Must arrive within 30 hours; no Friday bacteria samples. Fee page read 2026-12-16 (stored copy), no effective date.",
+   "url": "https://agsci.psu.edu/aasl/water-testing/drinking-water-testing",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "penn-state-wd08",
+   "name": "Penn State AASL WD08 Extensive",
+   "kind": "university lab",
+   "price": 220,
+   "bacteria": true,
+   "arsenic": true,
+   "url": "https://agsci.psu.edu/aasl/water-testing/drinking-water-testing",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "wslh",
+   "name": "Wisconsin State Lab of Hygiene",
+   "kind": "state lab",
+   "price": {
+    "coliform": 35,
+    "nitrate": 35,
+    "arsenic": 38,
+    "lead": 38,
+    "fluoride": 33,
+    "hardness": 46,
+    "iron": 38,
+    "manganese": 38,
+    "radon": 111,
+    "homeowner_package": 450,
+    "loan_package": 146
+   },
+   "bacteria": true,
+   "note": "Effective July 1, 2026. Coliform 2 business days; homeowner package 21.",
+   "url": "https://www.slh.wisc.edu/environmental/water/public-environmental-and-water-testing-prices/",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "wake-county-nc",
+   "name": "Wake County NC well testing",
+   "kind": "county",
+   "price": {
+    "coliform": 25,
+    "inorganic_panel": 50,
+    "first_timers": 175,
+    "trip_fee": 50
+   },
+   "bacteria": true,
+   "url": "https://www.wake.gov/departments-government/onsite-water-protection/groundwater-protection-and-wells/well-water-testing/available-well-water-tests-and-fees",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "midatlantic-well-test",
+   "name": "Mid Atlantic Water Well Water Test (53 items)",
+   "kind": "mail-in",
+   "price": 199,
+   "bacteria": true,
+   "arsenic": true,
+   "note": "SimpleLab network, ISO/IEC 17025. Coliform & E. coli kit $139, nitrate $139, PFAS $349, radon $129. No H2S, radon, VOCs, PFAS in the 53.",
+   "url": "https://midatlanticwater.net/collections/well-water-test-kits",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "tapscore-essential-well",
+   "name": "Tap Score Essential Well Water Test (54)",
+   "kind": "mail-in",
+   "price": 209,
+   "regular_price": 235,
+   "bacteria": true,
+   "arsenic": true,
+   "note": "5 business days; standard shipping to lab. Advanced $399 (114), Extended $1,125 (142). PFAS add-on $335, radon $145.",
+   "url": "https://mytapscore.com/collections/well-water-tests",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "springwell-well-test",
+   "name": "SpringWell Well Water Test Kit (53+, bacteria)",
+   "kind": "mail-in (filter seller)",
+   "price": 169,
+   "bacteria": true,
+   "note": "Refunded if you buy a SpringWell system; $25 restocking fee on returns. Lab not named.",
+   "url": "https://www.springwellwater.com/product/water-testing/well-water-test-kit/",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "uswater-waterlogix-well",
+   "name": "US Water Systems WaterLogix Advanced Well Water Test (56)",
+   "kind": "mail-in (filter seller)",
+   "price": 249,
+   "bacteria": true,
+   "arsenic": true,
+   "note": "On-site IRB/SRB and H2S tubes. Lab not named. 3-5 business days.",
+   "url": "https://uswatersystems.com/products/americas-premier-well-water-test-waterlogix-premium",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "watercheck-fws",
+   "name": "National Testing Laboratories WaterCheck (107)",
+   "kind": "mail-in",
+   "price": 235,
+   "bacteria": true,
+   "arsenic": true,
+   "note": "FreshWater Systems price; overnight to lab paid by buyer; results 3-4 weeks.",
+   "url": "https://www.freshwatersystems.com/products/watercheck-test-kit",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "safehome-premium-ii",
+   "name": "Safe Home Premium II In-Lab (50)",
+   "kind": "mail-in",
+   "price": 249.99,
+   "price_note": "$19.99 kit at Target + $230 lab fee",
+   "bacteria": false,
+   "arsenic": true,
+   "note": "Bacteria by DIY vial only. 10 business days.",
+   "url": "https://www.target.com/p/-/A-90275480",
+   "checked": "2026-12-21"
+  }
+ ]
+}

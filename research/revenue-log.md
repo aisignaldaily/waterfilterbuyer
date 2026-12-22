@@ -130,3 +130,6 @@ Rakuten login activated by Raheel; dashboard signed in as Water Filter Buyer (SI
 - Created deep link tool in Rakuten (Links > Deep Links); pattern https://click.linksynergy.com/deeplink?id=<SID token>&mid=36667&murl=<encoded page>. Added /go/aquasana, -smart-flow, -claryum-3-stage, -simplysoft-40k, -simplysoft-60k, -shower, -rhino, -healthshield.
 - Click-tested /go/aquasana-claryum-3-stage on the live site: landed on the Claryum page with ranMID=36667, utm_source=Rakuten. Other seven not individually tested.
 - Swapped plain Aquasana product links in guides to /go/ (certification PDFs and sources left as plain links). Rate and cookie still to confirm in Rakuten advertiser page (earlier notes: from 10%, 30-day).
+
+## 2026-12-21 Well testing guide
+New /guides/how-to-test-well-water/ fills the empty water-testing hub and sends every well reader into the three well buying guides (tickets $425 to $3,920). No affiliate links on it yet. Next: check whether Tap Score/SimpleLab or Mid Atlantic Water have an affiliate program (both sell $199-$399 kits); if one is on Awin, the kit table can carry a /go/ link without changing the picks. SpringWell's $169 kit (FlexOffers 4%) is in the table, labelled as refunded with a SpringWell system purchase.

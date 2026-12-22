@@ -13,7 +13,7 @@ If your well test shows nitrate or arsenic, start with the **AquaTru Classic ($4
 
 ## What should you test a well for before buying reverse osmosis?
 
-Test for at least coliform bacteria, nitrate, total dissolved solids (TDS) and pH, which is what the [CDC recommends](https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html) once a year, at a state-certified lab. For RO shopping, add hardness, iron, manganese and hydrogen sulfide, and arsenic if your area has it. Your county health department will know.
+Test for at least coliform bacteria, nitrate, total dissolved solids (TDS) and pH, which is what the [CDC recommends](https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html) once a year, at a state-certified lab. For RO shopping, add hardness, iron, manganese and hydrogen sulfide, and arsenic if your area has it. Your county health department will know. Our guide to [how to test well water](/guides/how-to-test-well-water/) compares state labs and mail-in kits by price and what they cover.
 
 Those extra lines matter because RO manuals set limits on them. A membrane fed hard, iron-rich water scales or fouls early, and several warranties are void outside the limits. City water rarely gets near them. Well water often does.
 

@@ -19,7 +19,7 @@ None of the 10 systems below is certified for iron, manganese or sulfur reductio
 
 Iron, manganese, hydrogen sulfide, pH, hardness and total coliform bacteria, from a state-certified lab. Those six numbers decide which of the systems below can work, and the cheap mistakes start when people skip them.
 
-[EPA tells well owners](https://www.epa.gov/privatewells/protect-your-homes-water) to test every year for coliform bacteria, nitrate, total dissolved solids and pH, and right away after a flood, a well repair or a change in smell or color. Your local health department can point you to a certified lab, and some test for free.
+[EPA tells well owners](https://www.epa.gov/privatewells/protect-your-homes-water) to test every year for coliform bacteria, nitrate, total dissolved solids and pH, and right away after a flood, a well repair or a change in smell or color. Your local health department can point you to a certified lab, and some test for free. Our [well water testing guide](/guides/how-to-test-well-water/) compares 10 lab options and what each costs over five years.
 
 For scale: EPA's [secondary standards](https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals) put iron at 0.3 mg/L and manganese at 0.05 mg/L. Those are staining and taste levels, not health limits, but above them you'll see orange or black stains in toilets and laundry.
 

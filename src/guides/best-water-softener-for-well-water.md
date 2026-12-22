@@ -15,7 +15,7 @@ If your well test shows hardness plus clear-water iron under about 7 ppm, buy a 
 
 ## What should your well test show before you buy a softener?
 
-At minimum: hardness, iron, manganese, pH and hydrogen sulfide, on top of the coliform bacteria, nitrate and TDS the [CDC suggests testing](https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html) every year. Use a state-certified lab; your county health department can point you to one.
+At minimum: hardness, iron, manganese, pH and hydrogen sulfide, on top of the coliform bacteria, nitrate and TDS the [CDC suggests testing](https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html) every year. Use a state-certified lab; your county health department can point you to one, and our [well testing guide](/guides/how-to-test-well-water/) compares the options.
 
 Ask the lab whether the iron is dissolved (ferrous, "clear water" iron) or already rusted out (ferric, "red water"). That one detail decides whether a softener can help. GE's [support page on iron](https://products.geappliances.com/appliance/gea-support-search-content?contentId=18865) puts it plainly: its softeners remove moderate amounts of clear-water iron, while red-water iron usually needs a separate filter, and bacterial iron needs chlorination.
 

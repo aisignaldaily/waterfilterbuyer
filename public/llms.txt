@@ -28,6 +28,9 @@ Independent buying guides by Raheel, researched from maker specifications, price
 - [What Size Water Softener Do I Need? (Grain Math)](https://waterfilterbuyer.com/guides/what-size-water-softener-do-i-need/): Multiply people x 75 gallons x your hardness in grains per gallon x 7 days. A family of 4 at 15 gpg needs about 31,500 grains a week. We compare 9 softeners by the capacity they actually deliver at each salt setting, not the number on the box.
 - [Water Softener vs Water Conditioner: What's the Difference and Which Do You Need?](https://waterfilterbuyer.com/guides/water-softener-vs-water-conditioner/): A water softener removes the calcium and magnesium that make water hard; a salt-free water conditioner leaves them in and only aims to reduce scale. We compare 7 softeners, conditioners and descalers by what they do, certification, running cost and 5-year cost.
 
+## Water testing
+- [How to Test Well Water: What to Test, Where, and the Cost](https://waterfilterbuyer.com/guides/how-to-test-well-water/): Send a sample to a state-certified lab once a year for coliform bacteria and nitrate, and run a wider panel every few years. State and university labs charge $14 to $70 for that; mail-in kits run $169 to $399. 10 options compared, with five-year costs and the 30-hour bacteria rule.
+
 ## Tools and site pages
 - [About us | Water Filter Buyer](https://waterfilterbuyer.com/about/): Who runs Water Filter Buyer, why we started it, and how we keep our recommendations independent.
 - [About Raheel, who runs Water Filter Buyer](https://waterfilterbuyer.com/author-raheel/): Raheel runs Water Filter Buyer, an independent site about reverse osmosis systems, under-sink and whole-house water filters, softeners and water testing. How the guides are researched, what has and hasn't been tried in person, and how to get in touch.
