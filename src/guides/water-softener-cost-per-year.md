@@ -141,7 +141,7 @@ TapWaterData's is the most careful of the bunch. Its yearly totals are our sum o
 
 ## Is a softener worth $160 a year, or should you skip it?
 
-Skip it if your water is under about 7 gpg. EPA's [softener guide](https://www.epa.gov/system/files/documents/2026-05/ws-products-water-softener-guide.pdf) says hard water starts above that and softeners are often recommended above 10 gpg. Renters, and homes where the town restricts brine, should skip it too.
+Skip it if your water is under about 7 gpg. EPA's [softener guide](https://www.epa.gov/system/files/documents/2026-05/ws-products-water-softener-guide.pdf) says hard water starts above that and softeners are often recommended above 10 gpg. Renters, and homes where the town restricts brine, should skip it too. Not sure where you fall? [Do I need a water softener?](/guides/do-i-need-a-water-softener/) walks through each hardness band with the monthly cost.
 
 If you're choosing between salt and salt-free, don't expect the yearly bill to settle it. Aquasana's conditioner runs about $147 a year in filters, and it leaves the hardness in the water. Our [softener vs conditioner guide](/guides/water-softener-vs-water-conditioner/) covers that trade.
 

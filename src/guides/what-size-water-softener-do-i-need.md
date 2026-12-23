@@ -128,7 +128,7 @@ Iron is the other common miss. If your well has iron, size on compensated hardne
 
 ## Who doesn't need a water softener at all?
 
-If your water is under about 7 gpg (120 mg/L), you're in USGS's "moderately hard" range or softer ([USGS](https://www.usgs.gov/water-science-school/science/hardness-water)), and many homes live fine without one. USGS notes hardness is a nuisance, not a health concern. Renters, homes where the town limits brine discharge, and septic owners whose installer says no are also better off looking at a [salt-free conditioner](/guides/water-softener-vs-water-conditioner/), with the trade-offs that guide explains.
+If your water is under about 7 gpg (120 mg/L), you're in USGS's "moderately hard" range or softer ([USGS](https://www.usgs.gov/water-science-school/science/hardness-water)), and many homes live fine without one. Our [do I need a water softener](/guides/do-i-need-a-water-softener/) guide puts a monthly cost on each hardness band. USGS notes hardness is a nuisance, not a health concern. Renters, homes where the town limits brine discharge, and septic owners whose installer says no are also better off looking at a [salt-free conditioner](/guides/water-softener-vs-water-conditioner/), with the trade-offs that guide explains.
 
 A softener also isn't a drinking-water filter. It's certified for hardness (and on GE's listing, barium and radium), not lead or PFAS. For those, use a certified filter at the kitchen sink, like the ones in our [under-sink filter guide](/guides/best-under-sink-water-filter/). Softening adds some sodium to the water; if you're on a sodium-restricted diet, ask your doctor, and ask about potassium chloride in place of salt.
 

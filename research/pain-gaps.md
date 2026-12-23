@@ -275,6 +275,16 @@ Well owners report iron stains or the sulfur smell returning weeks after install
   - AnandTech 2022: sulfur breakthrough in drought on peroxide/air injection. https://forums.anandtech.com/threads/well-water-sulfide-question.2605648
 - What we do: maker limits side by side, "buy for the worst reading, leave headroom", backwash pump-flow column, gallons of backwash per year.
 
+## 22. Dealer softener quotes: $2,000 to $10,000 for the same ion exchange (added 2026-12-22)
+In-home demos and "free water tests" lead to softener quotes several times the price of NSF-listed box-store units, with deadlines and financing. Owners can't tell what the extra money buys.
+- Evidence: 3 sources, 4 brands (Culligan, EcoWater, Kinetico, RainSoft), 14+ owners.
+  - Houzz: installed softener-only quotes $2,053 Culligan, $2,449 EcoWater, $2,796 Kinetico; no vendor mentioned bypassing hose bibs. https://www.houzz.com/discussions/2526941/water-softener-kinetico-vs-ecowater-vs-culligan-and-other
+  - Straight Dope: RainSoft in-home demo $7,000, dropped to $2,500 with an end-of-week deadline. https://boards.straightdope.com/t/rainsoft-water-conditoners-softners/417083
+  - ConsumerAffairs RainSoft page 4: about 12 price complaints ($6,000, $9,000+, a $10,000 plan), one on financing interest. https://www.consumeraffairs.com/homeowners/rainsoft.html?page=4
+  - Penn State Extension warns against sellers' free tests and claims. https://extension.psu.edu/water-softening
+- Why underserved: "do I need a water softener" pages are written by sellers or send readers to "free estimate" forms.
+- What we do: H2 in "do I need a water softener"; possible guide "Culligan vs box-store softener" or "is RainSoft worth it" if Search Console shows dealer-name impressions; ask for the exact model's NSF/ANSI 44 listing.
+
 ## Weaker signals
 - **Countertop RO in hard water:** early filter clogging (refilling is now #20). https://ca.trustpilot.com/review/aquatru.com?page=2
 - **Warranty and customer service:** refused claims and dealer visit fees.

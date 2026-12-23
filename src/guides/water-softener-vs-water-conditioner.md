@@ -109,7 +109,7 @@ For your own model and numbers, the [water filter cost calculator](/water-filter
 
 ## Do I need a water softener or a water conditioner?
 
-Choose by what bothers you and what your house allows:
+First check whether you need either: our [do I need a water softener](/guides/do-i-need-a-water-softener/) guide gives the hardness line and the monthly cost. Choose by what bothers you and what your house allows:
 
 **A water softener is good for:**
 - Hard or very hard water (above about 7 to 10 gpg) where you want soap to lather, less scum and fewer spots on glass and dishes.
