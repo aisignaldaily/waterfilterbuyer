@@ -83,7 +83,12 @@ def guide_cards(items):
 
 def products_json():
     f = ROOT / "data" / "products.json"
-    return f.read_text().replace("</", "<\\/") if f.exists() else '{"products":[]}'
+    if not f.exists():
+        return '{"products":[]}'
+    # products marked "discontinued" stay in the database for the record but not in the tools
+    d = json.loads(f.read_text())
+    d["products"] = [p for p in d.get("products", []) if not p.get("discontinued")]
+    return json.dumps(d, ensure_ascii=False).replace("</", "<\\/")
 
 
 def fill_placeholders(body, guides):

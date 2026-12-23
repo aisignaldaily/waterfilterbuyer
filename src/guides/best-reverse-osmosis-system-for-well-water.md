@@ -9,7 +9,9 @@ minutes: 10
 ---
 If your well test shows nitrate or arsenic, start with the **AquaTru Classic ($475)**. It sits on the counter, so your well pressure doesn't matter, and its data sheet lists IAPMO certification under NSF/ANSI 58 for nitrate/nitrite and arsenic V. For an under-sink system on a 30/50 pressure switch, buy one with a pump, like the Waterdrop G3P600 ($429, rated for 14.5 to 87 psi). And if your iron is above 0.2 ppm or your hardness is above 10 grains per gallon, fix that first. Every maker below that publishes limits sets them at or under those numbers.
 
-*Researched from maker manuals, data sheets, prices and owner feedback. We haven't tested these systems ourselves. Prices were checked December 11 to 13, 2026.*
+*Researched from maker manuals, data sheets, prices and owner feedback. We haven't tested these systems ourselves. Prices were checked December 11 to 13, 2026, except the Aquasana row, checked December 23.*
+
+*What changed, December 23, 2026: Aquasana no longer lists the SmartFlow RO, so its row is now the tankless HealthShield that replaced it. That changed the pressure chart, the five-year table and why we'd skip it on a well. The other rows weren't re-checked.*
 
 ## What should you test a well for before buying reverse osmosis?
 
@@ -30,12 +32,12 @@ The table puts the feed-water limits from each maker's manual next to the things
 | [Home Master TMAFC-ERP](https://www.theperfectwater.com/Home-Master-Artesian-Full-Contact-Reverse-Osmosis-Water-Filtration-System.html) | 35 to 95 with the permeate pump | 10 gpg | 0.2 ppm | Tank, permeate pump | No system certification named | About $420 (unit plus pump upgrade) | $79.95 plus a membrane every 3 to 5 years |
 | [APEC ROES-50](https://www.apecwater.com/products/roes-50) | 40 to 85 | Not stated | Not stated | 4 gal tank | No (WQA Gold Seal per the maker; arsenic and nitrate claims not certified) | $230.99 | $54.97 |
 | [APEC RO-PERM](https://homedepot.com/p/APEC-Water-Systems-Ultimate-Premium-Quality-Permeate-Pumped-Under-Sink-RO-Drinking-Water-System-for-Low-Water-Pressure-Home-RO-PERM/206314522) | "Designed for 30 to 50" | Not stated | Not stated | Tank, permeate pump | Not stated | $402.99 at Home Depot | Not found |
-| [Aquasana SmartFlow RO](/go/aquasana-smart-flow) | 40 to 80 | 10 gpg | Not stated | 2.5 gal tank, no pump | Yes, both, WQA under NSF/ANSI 58 per the maker's [data sheet](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/PDF/AQ-SFRO_Performance_Data.pdf) | $649.99 | $309.95 |
+| [Aquasana HealthShield](/go/aquasana-healthshield) | 60 to 125 (data sheet; the manual also prints 15 to 60) | 10 gpg | Not stated | Tankless, built-in pump, needs an outlet | Yes, both, IAPMO under NSF/ANSI 58 per the maker's [data sheet](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw21605fab/PDF/AQ-HSRO800_Performance_Data.pdf); nitrate only at 60 psi or more | $549.99 | $349.97 |
 | [iSpring RCC7AK](https://www.ispringfilter.com/ispring-6-stage-superb-taste-75-gpd-high-capacity-under-sink-reverse-osmosis-drinking-water-filter-system-with-alkaline-remineralization-nsf-certified) | 45 to 70 | Not clear (manual misprint) | None allowed (warranty) | 3.2 gal tank | No ([NSF listing](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=RCC7AK): TDS only for the base model) | $241.99 | $102.49 |
 | [Express Water ROALK5D](https://www.expresswater.com/products/ro-system-with-alkaline-roalk5d) | 45 to 80 (sister-model manual) | Not stated | Not stated | Tank | No certification named | $209.99 | Not computable |
 | [US Water Aquapurion (nitrate or arsenic version)](https://uswatersystems.com/products/us-water-aquapurion-5-stage-reverse-osmosis-system-with-enhanced-nitrate-removal) | Not stated (rated at 60) | "Softened water preferred" | Not stated | 4.5 gal tank, pump optional | No system certification; extra media stage per the maker | $479.95 ($579.95 with pump) | Not found |
 
-Limits come from each maker's manual or install guide: [AquaTru](https://aquatruwater.com/wp-content/uploads/2022/11/AQT_CLASSIC_Manual_07.22_R2_WEB.pdf), [Waterdrop](https://manuals.plus/m/f54dbc3f862582ef4ba2bc24618f3a34672ea48a151c2c31c820a9399ac62f0d), [Home Master](https://images.thdstatic.com/catalog/pdfImages/12/12f4021c-54f2-42a1-a5db-63a6307cc335.pdf), [APEC](https://espwaterproducts.com/cdn/shop/files/APEC_ROES-50_Owners_Manual.pdf), [Aquasana](https://www.aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw99a3af01/PDF/AQ-SFRO2_Install.pdf), [iSpring](https://espwaterproducts.com/cdn/shop/files/iSpring_RCC7_RO_System_Manual_2-21.pdf), [Express Water](https://cdn.shopify.com/s/files/1/0025/0963/5637/files/RO_System_Instruction_Manual_2022.pdf) and [US Water](https://espwaterproducts.com/cdn/shop/files/USWater_Aquapurion_5-Stage.pdf). Filter costs use each maker's schedule; the math for each is in our [replacement cost guide](/guides/water-filter-replacement-cost-per-year/).
+Limits come from each maker's manual or install guide: [AquaTru](https://aquatruwater.com/wp-content/uploads/2022/11/AQT_CLASSIC_Manual_07.22_R2_WEB.pdf), [Waterdrop](https://manuals.plus/m/f54dbc3f862582ef4ba2bc24618f3a34672ea48a151c2c31c820a9399ac62f0d), [Home Master](https://images.thdstatic.com/catalog/pdfImages/12/12f4021c-54f2-42a1-a5db-63a6307cc335.pdf), [APEC](https://espwaterproducts.com/cdn/shop/files/APEC_ROES-50_Owners_Manual.pdf), [Aquasana](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dwcb3650d1/PDF/AQ-HSRO800_Install.pdf), [iSpring](https://espwaterproducts.com/cdn/shop/files/iSpring_RCC7_RO_System_Manual_2-21.pdf), [Express Water](https://cdn.shopify.com/s/files/1/0025/0963/5637/files/RO_System_Instruction_Manual_2022.pdf) and [US Water](https://espwaterproducts.com/cdn/shop/files/USWater_Aquapurion_5-Stage.pdf). Filter costs use each maker's schedule; the math for each is in our [replacement cost guide](/guides/water-filter-replacement-cost-per-year/).
 
 **Price check (December 13, 2026):** the cheapest under-sink system here is the APEC ROES-50, $230.99 on [APEC's site](https://www.apecwater.com/products/roes-50) (checked December 11) and $185.58 at [Home Depot](https://www.homedepot.com/p/APEC-Water-Systems-Essence-Premium-Quality-5-Stage-Under-Sink-Reverse-Osmosis-Drinking-Water-Filter-System-ROES-50/206275647) in a listing copy dated December 3, so check it before you buy. Waterdrop's page for a remineralizing G3P600 version showed [$456.99 with its own event code](https://waterdropfilter.com/products/remineralization-ro-system-g3p600) today.
 
@@ -46,7 +48,7 @@ Probably not for a standard tank RO, if your pressure switch is set at 30/50. Th
 <figure style="margin:24px 0">
 <svg role="img" aria-labelledby="wp-t wp-d" viewBox="0 0 720 330" width="100%" style="max-width:720px;background:#fff;border-radius:12px" xmlns="http://www.w3.org/2000/svg">
 <title id="wp-t">Inlet pressure each RO system accepts, against common well pressure switch settings</title>
-<desc id="wp-d">Horizontal bars of the inlet pressure range each maker states. Waterdrop G3P600 14.5 to 87 psi; Home Master TMAFC-ERP 35 to 95 psi with its permeate pump; APEC ROES-50 40 to 85; Aquasana SmartFlow RO 40 to 80; iSpring RCC7AK 45 to 70; Express Water 45 to 80. Dashed lines mark 30 psi and 40 psi, the low points of 30/50 and 40/60 well pressure switches. Only the Waterdrop and the Home Master with its pump reach below 40 psi.</desc>
+<desc id="wp-d">Horizontal bars of the inlet pressure range each maker states. Waterdrop G3P600 14.5 to 87 psi; Home Master TMAFC-ERP 35 to 95 psi with its permeate pump; APEC ROES-50 40 to 85; iSpring RCC7AK 45 to 70; Express Water 45 to 80; Aquasana HealthShield 60 to 125 on its data sheet, drawn to the 100 psi edge of the chart. Dashed lines mark 30 psi and 40 psi, the low points of 30/50 and 40/60 well pressure switches. Only the Waterdrop and the Home Master with its pump reach below 40 psi.</desc>
 <text x="16" y="24" font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#14202B">Inlet pressure each system accepts (maker's range, psi)</text>
 <line x1="404" y1="44" x2="404" y2="272" stroke="#B5562B" stroke-width="1.5" stroke-dasharray="4 4"/>
 <line x1="442" y1="44" x2="442" y2="272" stroke="#B5562B" stroke-width="1.5" stroke-dasharray="4 4"/>
@@ -58,12 +60,13 @@ Probably not for a standard tank RO, if your pressure switch is set at 30/50. Th
 <rect x="423" y="109" width="228" height="19" rx="4" fill="#1F6FA8"/>
 <text x="280" y="158" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">APEC ROES-50</text>
 <rect x="442" y="145" width="171" height="19" rx="4" fill="#7A8C99"/>
-<text x="280" y="194" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Aquasana SmartFlow RO</text>
-<rect x="442" y="181" width="152" height="19" rx="4" fill="#7A8C99"/>
-<text x="280" y="230" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">iSpring RCC7AK</text>
-<rect x="461" y="217" width="95" height="19" rx="4" fill="#7A8C99"/>
-<text x="280" y="266" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Express Water (RO5DX manual)</text>
-<rect x="461" y="253" width="133" height="19" rx="4" fill="#7A8C99"/>
+<text x="280" y="194" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">iSpring RCC7AK</text>
+<rect x="461" y="181" width="95" height="19" rx="4" fill="#7A8C99"/>
+<text x="280" y="230" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Express Water (RO5DX manual)</text>
+<rect x="461" y="217" width="133" height="19" rx="4" fill="#7A8C99"/>
+<text x="280" y="266" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Aquasana HealthShield (pump)</text>
+<rect x="518" y="253" width="152" height="19" rx="4" fill="#1F6FA8"/>
+<text x="676" y="267" font-family="Inter,sans-serif" font-size="11" fill="#4A5A68">to 125</text>
 <line x1="290" y1="282" x2="670" y2="282" stroke="#9AA7B2"/>
 <text x="290" y="300" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" fill="#4A5A68">0</text>
 <text x="366" y="300" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" fill="#4A5A68">20</text>
@@ -74,7 +77,7 @@ Probably not for a standard tank RO, if your pressure switch is set at 30/50. Th
 <rect x="290" y="312" width="12" height="12" fill="#1F6FA8"/><text x="308" y="322" font-family="Inter,sans-serif" font-size="11.5" fill="#1F2E3B">has a pump</text>
 <rect x="400" y="312" width="12" height="12" fill="#7A8C99"/><text x="418" y="322" font-family="Inter,sans-serif" font-size="11.5" fill="#1F2E3B">no pump (booster sold separately)</text>
 </svg>
-<figcaption style="font-size:13px;color:var(--muted-2);margin-top:8px">Our chart from the inlet pressure ranges in each maker's manual or product page (linked under the table), checked December 13, 2026. Home Master's range is the product page's figure with the permeate pump; its manual says 40 to 100 psi without it. AquaTru is countertop and has no inlet pressure limit.</figcaption>
+<figcaption style="font-size:13px;color:var(--muted-2);margin-top:8px">Our chart from the inlet pressure ranges in each maker's manual or product page (linked under the table), checked December 13, 2026 (Aquasana HealthShield: [data sheet](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw21605fab/PDF/AQ-HSRO800_Performance_Data.pdf), December 23). Home Master's range is the product page's figure with the permeate pump; its manual says 40 to 100 psi without it. AquaTru is countertop and has no inlet pressure limit.</figcaption>
 </figure>
 
 Low pressure doesn't just slow things down. A membrane at low pressure makes less water and sends more down the drain, and APEC's manual warns that below 30 psi its shut-off valve may not close at all, so it needs the pump version. Well owners report the same thing in their own words: several [Lowe's reviewers of the APEC RO-PERM](https://www.lowes.com/reviews/APEC-Water-High-Efficiency-Permeate-Pumped-Reverse-Osmosis-Drinking-Water-System-ULTIMATE-RO-PERM/1002824114?offset=120) say a standard RO only trickled at 40 to 60 psi until they switched to a pumped model. In a [Reef Central thread](https://forums.reefcentral.com/threads/well-pump-and-r-o-system.32376858), well owners describe 30/50 and 40/60 switches and an RO that faulted when pressure fell to about 25 psi.
@@ -91,15 +94,17 @@ So the order is: sediment filter, then iron or sulfur treatment, then a softener
 
 ## Which RO systems are certified to reduce nitrate and arsenic?
 
-Of the nine, only the AquaTru Classic and the Aquasana SmartFlow RO list certified nitrate/nitrite and arsenic V reduction under NSF/ANSI 58, per their makers' data sheets (IAPMO for AquaTru, WQA for Aquasana). AquaTru's sheet shows nitrate reduced from a 30 mg/L challenge to 10 mg/L or less, and arsenic V from 0.050 to 0.010 mg/L or less. We couldn't open either certifier's listing, so treat these as the makers' statements of certification.
+Of the nine, only the AquaTru Classic and the Aquasana HealthShield list certified nitrate/nitrite and arsenic V reduction under NSF/ANSI 58, per their makers' data sheets (IAPMO for both). AquaTru's sheet shows nitrate reduced from a 30 mg/L challenge to 10 mg/L or less, and arsenic V from 0.050 to 0.010 mg/L or less. We couldn't open the certifier's listing, so treat these as the makers' statements of certification.
+
+The HealthShield comes with a condition well owners shouldn't miss. Its [manual](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dwcb3650d1/PDF/AQ-HSRO800_Install.pdf) says the nitrate/nitrite certification applies only to supplies at **60 psi or more**. A 40/60 switch only touches 60 at the top of its cycle, and a 30/50 switch never gets there.
 
 APEC lists arsenic and nitrate among what it reduces, and US Water sells nitrate and arsenic versions with an extra media stage, but neither names a certification for those claims. That's the [certified vs "tested"](https://www.nsf.org/blog/consumer/nsf-certified-vs-tested-to-nsf-standards) gap that trips up a lot of buyers.
 
-There's a catch with arsenic on wells. The Water Quality Association's [arsenic fact sheet](https://wqa.org/wp-content/uploads/2025/10/ArsenicFactSheet.pdf) says well water usually carries arsenic III, that RO membranes are best used for arsenic V, and that arsenic III needs an oxidation step such as chlorination first. Aquasana's install guide says the same for its arsenic claim. Most private wells aren't chlorinated, so ask your lab to test arsenic species (III and V) before you count on RO for it.
+There's a catch with arsenic on wells. The Water Quality Association's [arsenic fact sheet](https://wqa.org/wp-content/uploads/2025/10/ArsenicFactSheet.pdf) says well water usually carries arsenic III, that RO membranes are best used for arsenic V, and that arsenic III needs an oxidation step such as chlorination first. Aquasana's [HealthShield manual](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dwcb3650d1/PDF/AQ-HSRO800_Install.pdf) says the same for its arsenic claim: pentavalent arsenic only, on water with a detectable free chlorine residual. Most private wells aren't chlorinated, so ask your lab to test arsenic species (III and V) before you count on RO for it.
 
 ## How much does reverse osmosis on a well cost over 5 years?
 
-For the systems with published filter prices, five years runs from about $506 to $2,200, before any pretreatment. We added the price to five years of filters on each maker's schedule:
+For the systems with published filter prices, five years runs from about $506 to $2,300, before any pretreatment. We added the price to five years of filters on each maker's schedule:
 
 | System | Price | Filters × 5 years | 5-year cost |
 |---|---|---|---|
@@ -108,7 +113,7 @@ For the systems with published filter prices, five years runs from about $506 to
 | Home Master TMAFC-ERP | $419.90 | $399.75 | $820 plus one membrane |
 | AquaTru Classic | $475 | $649.15 | $1,124 |
 | Waterdrop G3P600 | $429 | $724.85 | $1,154 |
-| Aquasana SmartFlow RO | $649.99 | $1,549.75 | $2,200 |
+| Aquasana HealthShield | $549.99 | $1,749.85 | $2,300 |
 
 The pretreatment can cost more than the RO. If your test says you need an iron filter or softener, budget for it first; the [cost calculator](/water-filter-cost-calculator/) lets you add up any combination.
 
@@ -122,7 +127,7 @@ Pick by your test results, not by stage count.
 - **Low pressure, mostly taste and TDS:** Waterdrop G3P600. It's the only under-sink unit here rated down to 14.5 psi, and its 2:1 ratio is the best stated drain figure in the table. It needs an outlet in the cabinet, and its 7 gpg warranty limit is the strictest on hardness.
 - **Tight budget, decent pressure (40/60 or above):** APEC ROES-50 at about $506 over five years. Below 40 psi, step up to the RO-PERM or add a booster.
 
-We'd skip the Aquasana SmartFlow for most wells. It's certified for a lot, but at $309.95 a year in filters it costs about $1,000 more than the AquaTru over five years, and its arsenic claim depends on chlorine in the feed water that most wells don't have.
+We'd skip the Aquasana HealthShield for most wells. It's certified for a lot, but at $349.97 a year in filters ($99.99 every six months plus a $149.99 membrane every year, Aquasana's prices on December 23) it costs about $1,180 more than the AquaTru over five years. Its nitrate certification needs 60 psi, and its arsenic claim depends on chlorine in the feed water that most wells don't have.
 
 ## Who should skip reverse osmosis on a well?
 
@@ -140,7 +145,7 @@ Not sure where to start? The [water filter finder](/water-filter-finder/) has a 
 
 ## What we couldn't verify
 
-We couldn't open IAPMO's or WQA's directories, so the AquaTru and Aquasana nitrate and arsenic certifications rest on the makers' data sheets. The only listing we opened for a system here is iSpring's on NSF. Express Water publishes no manual for the ROALK5D, so its pressure range comes from the manual for its RO5DX sister models, which states two conflicting ranges. iSpring's manual prints its hardness limit in a way that doesn't make sense, and its pH and chlorine limits differ between the spec table and the warranty. Home Master's product page and manual disagree on pressure and TDS limits; we used the product page. US Water publishes no feed-water limits, and we found no filter-pack prices for it or the APEC RO-PERM. The Home Depot APEC price came from a listing copy dated December 3.
+Aquasana's HealthShield manual prints two supply pressures, 15 to 60 psi and "at or above 60 psi", while its data sheet says 60 to 125 psi. We used the data sheet and couldn't get the conflict explained, so ask Aquasana before buying one for a well. We couldn't open IAPMO's or WQA's directories, so the AquaTru and Aquasana nitrate and arsenic certifications rest on the makers' data sheets. The only listing we opened for a system here is iSpring's on NSF. Express Water publishes no manual for the ROALK5D, so its pressure range comes from the manual for its RO5DX sister models, which states two conflicting ranges. iSpring's manual prints its hardness limit in a way that doesn't make sense, and its pH and chlorine limits differ between the spec table and the warranty. Home Master's product page and manual disagree on pressure and TDS limits; we used the product page. US Water publishes no feed-water limits, and we found no filter-pack prices for it or the APEC RO-PERM. The Home Depot APEC price came from a listing copy dated December 3.
 
 ## FAQ
 
@@ -150,7 +155,7 @@ We couldn't open IAPMO's or WQA's directories, so the AquaTru and Aquasana nitra
 
 **Does reverse osmosis remove bacteria from well water?** RO makers don't sell these systems for disinfection, and AquaTru's manual says to use it only on microbiologically safe water. If your test finds coliform, deal with the well first through your health department.
 
-**Does reverse osmosis remove nitrates from well water?** RO can, and two systems here list certified nitrate/nitrite reduction under NSF/ANSI 58: the AquaTru Classic and Aquasana SmartFlow RO, per their data sheets. Check the certified challenge level against your test result.
+**Does reverse osmosis remove nitrates from well water?** RO can, and two systems here list certified nitrate/nitrite reduction under NSF/ANSI 58: the AquaTru Classic and Aquasana HealthShield, per their data sheets. Aquasana's applies only at 60 psi or more, so check your pressure as well as the challenge level.
 
 **Does reverse osmosis remove arsenic from well water?** Certified RO systems cover arsenic V. Wells often carry arsenic III, which the WQA says needs oxidation first, so get your lab to test both forms.
 
@@ -160,7 +165,7 @@ We couldn't open IAPMO's or WQA's directories, so the AquaTru and Aquasana nitra
 
 - Maker pages, manuals and data sheets linked in the tables above, checked December 11 to 13, 2026
 - AquaTru Classic [performance data sheet](https://shop.aquatruwater.com/wp-content/uploads/2024/10/Classic-Connect-Updated-PDS.pdf) and [manual](https://aquatruwater.com/wp-content/uploads/2022/11/AQT_CLASSIC_Manual_07.22_R2_WEB.pdf)
-- Aquasana SmartFlow RO [performance data](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/PDF/AQ-SFRO_Performance_Data.pdf) and [install guide](https://www.aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw99a3af01/PDF/AQ-SFRO2_Install.pdf)
+- Aquasana HealthShield [performance data](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw21605fab/PDF/AQ-HSRO800_Performance_Data.pdf), [manual](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dwcb3650d1/PDF/AQ-HSRO800_Install.pdf), [Claryum filter](https://www.aquasana.com/water-filter-replacements/reverse-osmosis-water-filter-replacements/healthshield-reverse-osmosis-claryum-replacement-100401120.html) and [membrane](https://www.aquasana.com/water-filter-replacements/reverse-osmosis-water-filter-replacements/healthshield-reverse-osmosis-membrane-replacement-100401119.html) prices, checked December 23, 2026
 - NSF listing, [iSpring RCC7AK](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=RCC7AK); NSF, [certified vs tested](https://www.nsf.org/blog/consumer/nsf-certified-vs-tested-to-nsf-standards)
 - CDC, [Guidelines for testing well water](https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html)
 - Water Quality Association, [arsenic fact sheet](https://wqa.org/wp-content/uploads/2025/10/ArsenicFactSheet.pdf)

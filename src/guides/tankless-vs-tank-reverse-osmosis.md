@@ -89,6 +89,8 @@ Tank, in most cases. Three of the seven systems we could price fully have a tank
 | iSpring RO500AK-BN (tankless) | $692.99 | $170 | 365 gal, $7 | $1,577 | $1,543 |
 | Waterdrop G3P800 (tankless) | $759 | $159.97 | 243 gal, $5 | $1,582 | $1,559 |
 
+One system isn't in the chart: the [Aquasana HealthShield](/go/aquasana-healthshield), because we only found its filter prices on December 23. At $549.99, with a [$99.99 Claryum filter](https://www.aquasana.com/water-filter-replacements/reverse-osmosis-water-filter-replacements/healthshield-reverse-osmosis-claryum-replacement-100401120.html) rated 6 months or 320 gallons and a [$149.99 membrane](https://www.aquasana.com/water-filter-replacements/reverse-osmosis-water-filter-replacements/healthshield-reverse-osmosis-membrane-replacement-100401119.html) every year, two gallons a day uses up each Claryum in about 160 days. That's about $378 a year in filters and about **$2,480 over five years** on city water, the most of any system here. You'd be paying for its certification list, not for being tankless.
+
 What we assumed, so you can argue with it:
 
 - Two gallons of RO water a day, five years of filters on each maker's schedule, and you install it yourself.
@@ -182,14 +184,14 @@ Skip both if you rent and can't drill. A countertop unit needs no plumbing at al
 
 Not by much. Both need a tee on the cold line, a faucet hole in the sink or counter, and a drain connection. Many places also require an air gap on that drain line, so check your local plumbing code.
 
-Tankless adds the outlet. Aquasana's manual wants a 120V one within 6 feet that isn't on a wall switch, so the plug that only works when the disposal runs won't do. A tank adds setup time: you fill it and dump it before drinking, once on the APEC and three times on Aquasana's older SmartFlow.
+Tankless adds the outlet. Aquasana's manual wants a 120V one within 6 feet that isn't on a wall switch, so the plug that only works when the disposal runs won't do. A tank adds setup time: you fill it and dump it before drinking, once on the APEC and three times on Aquasana's SmartFlow, a tank model it has since dropped from its site.
 
 After that, prefilters are due every 6 to 12 months on either type, and most membranes every 2 to 3 years.
 
 ## What we couldn't verify
 
 - APEC's waste figure for the ROES-50. It isn't in the manual or on the product page, so our drain-water cost for it is an assumption.
-- HealthShield filter prices. Aquasana gives the schedule (every 6 months, membrane yearly) but we found no prices, so it's not in the cost table. Its manual also contradicts itself on pressure: 15 to 60 psi in one place, "at or above 60 psi" in another.
+- The HealthShield's pressure range. Its manual contradicts itself: 15 to 60 psi in one place, "at or above 60 psi" in another. The data sheet says 60 to 125 psi.
 - IAPMO and WQA listings. We read the makers' documents, not the certifiers' own directories. We did open NSF's.
 - APEC and iSpring RCC7AK filter prices, and the G3P800's, are from December 11.
 - Long-term failure rates. Nobody publishes them for either type.

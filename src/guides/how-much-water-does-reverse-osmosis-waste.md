@@ -9,7 +9,9 @@ minutes: 9
 ---
 A typical under-sink reverse osmosis (RO) system sends **3 to 5 gallons of water down the drain for every gallon it makes**, according to [Consumer Reports](https://www.consumerreports.org/home-garden/water-filters/buying-guide/). EPA says it is often [five gallons or more, and up to 10](https://www.epa.gov/watersense/point-use-reverse-osmosis-systems) for inefficient units. Newer tankless systems are rated much lower: the makers of the Waterdrop G3P600 and G3P800 state 2:1 and 3:1 pure:drain, or 0.5 and 0.33 gallons drained per gallon. For a household using 2 gallons of RO water a day, that is roughly 240 to 3,650 gallons a year, a few dollars to about $22 on a water bill at $6 per 1,000 gallons.
 
-*Researched from maker specs, certification documents, prices and owner feedback. We have not tested these systems ourselves. Prices and specs were checked on December 11, 2026.*
+*Researched from maker specs, certification documents, prices and owner feedback. We have not tested these systems ourselves. Prices and specs were checked on December 11, 2026, except the Aquasana row, checked December 23.*
+
+*What changed, December 23, 2026: Aquasana no longer lists the SmartFlow RO (27.4% efficiency), so its row and chart bar now show the tankless HealthShield (64%) that replaced it. The other rows weren't re-checked.*
 
 ## How much water does reverse osmosis waste per gallon?
 
@@ -55,7 +57,7 @@ Here is what each maker states, or what its NSF/ANSI 58 data sheet gives, as of 
 |---|---|---|---|---|---|---|---|
 | [Waterdrop G3P800](https://www.waterdropfilter.com/products/tankless-reverse-osmosis-system-wd-g3p800-w-fc-1) | Under-sink, tankless (needs power) | 3:1 pure:drain | 0.33 | 800 GPD | IAPMO ([certificate copy hosted by Waterdrop](https://cdn.shopify.com/s/files/1/0078/6156/7570/files/WC-13976_58_20230318.pdf)) | $759 | $159.97 |
 | [Waterdrop G3P600](https://www.waterdropfilter.com/products/waterdrop-reverse-osmosis-water-filtration-system) | Under-sink, tankless (needs power) | 2:1 pure:drain | 0.5 | 600 GPD | IAPMO ([certificate copy hosted by Waterdrop](https://cdn.shopify.com/s/files/1/0078/6156/7570/files/WC-13976_58_20230318.pdf)) | $429 | $144.97 |
-| [Aquasana SmartFlow RO](/go/aquasana-smart-flow) | Under-sink, 2.5 gal tank | 27.4% efficiency, 42.8% recovery ([data sheet](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/PDF/AQ-SFRO_Performance_Data.pdf)) | 1.34 from recovery, 2.65 from efficiency (our conversion) | 25.7 GPD (data sheet) | WQA, per the maker's data sheet | $649.99 | $309.95 |
+| [Aquasana HealthShield](/go/aquasana-healthshield) | Under-sink, tankless (needs power) | 64% efficiency ([data sheet](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw21605fab/PDF/AQ-HSRO800_Performance_Data.pdf)); 1.8:1 pure:drain on the product page | 0.56 (our conversion) | 800 GPD | IAPMO, per the maker's data sheet | $549.99 (Dec 23) | $349.97 |
 | [iSpring RCC7AK](https://www.ispringfilter.com/ispring-6-stage-superb-taste-75-gpd-high-capacity-under-sink-reverse-osmosis-drinking-water-filter-system-with-alkaline-remineralization-nsf-certified) | Under-sink, 3.2 gal tank | 12.6% efficiency ([manual](https://espwaterproducts.com/cdn/shop/files/iSpring_RCC7_RO_System_Manual_2-21.pdf), standard model) | 6.9 (our conversion) | 75 GPD | NSF ([listing](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=RCC7AK); base white model for TDS only) | $241.99 | $102.49 |
 | [APEC ROES-50](https://www.apecwater.com/products/roes-50) | Under-sink, 4 gal tank | Not stated | Not stated | 50 GPD at 60 psi | WQA Gold Seal, per the maker (standard not named) | $230.99 | $54.97 |
 | [Express Water ROALK5D](https://www.expresswater.com/products/ro-system-with-alkaline-roalk5d) | Under-sink, 4 gal tank | 1 to 3 gal of waste per gallon | 1 to 3 | Not stated | None stated | $209.99 | Not published |
@@ -69,6 +71,7 @@ How to read the table:
 - Ratios are the makers' best-case figures from their own test conditions. Expect more drain water at low pressure, in winter or with hard, high-TDS water.
 - "Certificate copy hosted by Waterdrop" and "per the maker's data sheet" mean we could not open the certifier's own listing. Only the iSpring row links to a certifier's listing we checked ourselves.
 - Countertop units send reject water to a tank you empty by hand, so none of it reaches your drain unless you pour it away. Measured batches can fall short of the claim: one reviewer got 1.44:1 from a Waterdrop M6H sold as 3:1. See the [countertop RO comparison](/guides/best-countertop-reverse-osmosis-system/).
+- The HealthShield's $349.97 is two [Claryum filters](https://www.aquasana.com/water-filter-replacements/reverse-osmosis-water-filter-replacements/healthshield-reverse-osmosis-claryum-replacement-100401120.html) at $99.99 plus a $149.99 [membrane](https://www.aquasana.com/water-filter-replacements/reverse-osmosis-water-filter-replacements/healthshield-reverse-osmosis-membrane-replacement-100401119.html) a year. The Claryum is rated 6 months or 320 gallons, so at 2 gallons a day it's spent in about 160 days and the year comes to about $378.
 - Filter costs come from each maker's replacement prices and schedules. The math for every row is in our [cost calculator](/water-filter-cost-calculator/).
 
 **Price check (December 11, 2026):** the cheapest system in the table was the Express Water ROALK5D at $209.99 on [expresswater.com](https://www.expresswater.com/products/ro-system-with-alkaline-roalk5d), and the cheapest with a stated low ratio was the Waterdrop G3P600 at $429 on [waterdropfilter.com](https://www.waterdropfilter.com/products/waterdrop-reverse-osmosis-water-filtration-system). Both are the makers' own prices; retailer prices may differ.
@@ -80,7 +83,7 @@ For most households it is a few dollars to about $25 a year. Filters cost far mo
 <figure style="margin:24px 0">
 <svg role="img" aria-labelledby="ro-chart-t ro-chart-d" viewBox="0 0 720 358" width="100%" style="max-width:720px;background:#fff;border-radius:12px" xmlns="http://www.w3.org/2000/svg">
 <title id="ro-chart-t">Gallons of drain water per year at 2 gallons of RO water a day</title>
-<desc id="ro-chart-d">Bar chart. Waterdrop G3P800 (3:1, maker): 241 gallons a year; Waterdrop M6CG (3:1, maker): 241 gallons a year; AquaTru Classic (75% efficiency): 241 gallons a year; Waterdrop G3P600 (2:1, maker): 365 gallons a year; AquaTru Carafe (63% efficiency): 429 gallons a year; Aquasana SmartFlow (42.8% recovery): 978 gallons a year; EPA WaterSense limit (2.3): 1,679 gallons a year; Express Water ROALK5D (worst case, 3): 2,190 gallons a year; Typical older RO, per EPA (5): 3,650 gallons a year.</desc>
+<desc id="ro-chart-d">Bar chart. Waterdrop G3P800 (3:1, maker): 241 gallons a year; Waterdrop M6CG (3:1, maker): 241 gallons a year; AquaTru Classic (75% efficiency): 241 gallons a year; Waterdrop G3P600 (2:1, maker): 365 gallons a year; Aquasana HealthShield (64% efficiency): 411 gallons a year; AquaTru Carafe (63% efficiency): 429 gallons a year; EPA WaterSense limit (2.3): 1,679 gallons a year; Express Water ROALK5D (worst case, 3): 2,190 gallons a year; Typical older RO, per EPA (5): 3,650 gallons a year.</desc>
 <text x="16" y="24" font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#14202B">Drain water per year at 2 gallons of RO water a day</text>
 <text x="290" y="59" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Waterdrop G3P800 (3:1, maker)</text>
 <rect x="300" y="45" width="21" height="20" rx="4" fill="#1F6FA8"/>
@@ -94,12 +97,12 @@ For most households it is a few dollars to about $25 a year. Filters cost far mo
 <text x="290" y="161" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Waterdrop G3P600 (2:1, maker)</text>
 <rect x="300" y="147" width="32" height="20" rx="4" fill="#1F6FA8"/>
 <text x="340" y="161" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">365 gal</text>
-<text x="290" y="195" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">AquaTru Carafe (63% efficiency)</text>
-<rect x="300" y="181" width="38" height="20" rx="4" fill="#1F6FA8"/>
-<text x="346" y="195" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">429 gal</text>
-<text x="290" y="229" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Aquasana SmartFlow (42.8% recovery)</text>
-<rect x="300" y="215" width="86" height="20" rx="4" fill="#1F6FA8"/>
-<text x="394" y="229" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">978 gal</text>
+<text x="290" y="195" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Aquasana HealthShield (64% efficiency)</text>
+<rect x="300" y="181" width="36" height="20" rx="4" fill="#1F6FA8"/>
+<text x="344" y="195" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">411 gal</text>
+<text x="290" y="229" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">AquaTru Carafe (63% efficiency)</text>
+<rect x="300" y="215" width="38" height="20" rx="4" fill="#1F6FA8"/>
+<text x="346" y="229" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">429 gal</text>
 <text x="290" y="263" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">EPA WaterSense limit (2.3)</text>
 <rect x="300" y="249" width="147" height="20" rx="4" fill="#B5562B"/>
 <text x="455" y="263" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">1,679 gal</text>
@@ -110,7 +113,7 @@ For most households it is a few dollars to about $25 a year. Filters cost far mo
 <rect x="300" y="317" width="320" height="20" rx="4" fill="#8A96A0"/>
 <text x="628" y="331" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">3,650 gal</text>
 </svg>
-<figcaption style="font-size:13px;color:var(--muted-2);margin-top:8px">Our chart: drain gallons = 2 × 365 × gallons drained per gallon made, using the ratios in the comparison table above (makers' pages and data sheets, checked December 11, 2026) and EPA's WaterSense figures. Real drain water is usually higher than rated.</figcaption>
+<figcaption style="font-size:13px;color:var(--muted-2);margin-top:8px">Our chart: drain gallons = 2 × 365 × gallons drained per gallon made, using the ratios in the comparison table above (makers' pages and data sheets, checked December 11, 2026; Aquasana HealthShield December 23) and EPA's WaterSense figures. Real drain water is usually higher than rated.</figcaption>
 </figure>
 
 | Gallons drained per gallon made | Drain water per year | Cost per year at $6 per 1,000 gal | Over 5 years |
