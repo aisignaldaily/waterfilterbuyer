@@ -141,7 +141,7 @@ Pressure cuts both ways. Below about 40 psi, APEC says the ROES-50 can run water
 
 ## 10 tank and tankless RO systems compared
 
-If you want a tank and certified lead and fluoride reduction, pick the iSpring RCC7AK with the black or brushed-nickel faucet. The tankless one with the widest certified list here is the Aquasana HealthShield. Buy on the certification column, then on price.
+If you want a tank and certified lead and fluoride reduction, pick the iSpring RCC7AK with the black or brushed-nickel faucet. The tankless one with the widest certified list here is the Aquasana HealthShield. Buy on the certification column, then on price. If you've settled on tankless, our [best tankless reverse osmosis systems](/guides/best-tankless-reverse-osmosis-system/) guide compares 12 of them, including a non-electric one.
 
 | System | Type | Output and flow | Drain water per gallon (maker) | Certified to reduce | Warranty | Price |
 |---|---|---|---|---|---|---|

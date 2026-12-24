@@ -82,7 +82,7 @@ Probably not for a standard tank RO, if your pressure switch is set at 30/50. Th
 
 Low pressure doesn't just slow things down. A membrane at low pressure makes less water and sends more down the drain, and APEC's manual warns that below 30 psi its shut-off valve may not close at all, so it needs the pump version. Well owners report the same thing in their own words: several [Lowe's reviewers of the APEC RO-PERM](https://www.lowes.com/reviews/APEC-Water-High-Efficiency-Permeate-Pumped-Reverse-Osmosis-Drinking-Water-System-ULTIMATE-RO-PERM/1002824114?offset=120) say a standard RO only trickled at 40 to 60 psi until they switched to a pumped model. In a [Reef Central thread](https://forums.reefcentral.com/threads/well-pump-and-r-o-system.32376858), well owners describe 30/50 and 40/60 switches and an RO that faulted when pressure fell to about 25 psi.
 
-You have three ways out. A pumped tankless unit like the G3P600 needs an outlet under the sink. A permeate pump (Home Master ERP, APEC RO-PERM) needs no power and helps the tank fill against back-pressure. Or a countertop unit sidesteps the question entirely.
+You have three ways out. A pumped tankless unit like the G3P600 needs an outlet under the sink (we compare 12 in [the best tankless reverse osmosis systems](/guides/best-tankless-reverse-osmosis-system/), with each one's pressure range). A permeate pump (Home Master ERP, APEC RO-PERM) needs no power and helps the tank fill against back-pressure. Or a countertop unit sidesteps the question entirely.
 
 ## Will iron or hard water ruin a reverse osmosis membrane?
 
