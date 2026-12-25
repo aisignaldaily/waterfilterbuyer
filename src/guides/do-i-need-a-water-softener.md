@@ -144,7 +144,7 @@ About 7.5 mg per quart for every grain of hardness removed, [per Penn State Exte
 | 15 gpg | 28 mg | 225 mg |
 | 25 gpg | 47 mg | 375 mg |
 
-If you've been told to limit sodium, talk to your doctor before you buy. The usual fixes: leave the kitchen cold tap unsoftened, put a reverse osmosis filter at the sink, or regenerate with potassium chloride, which costs several times more per bag. Minnesota's health department suggests the same.
+If you've been told to limit sodium, talk to your doctor before you buy. The usual fixes: leave the kitchen cold tap unsoftened, put a reverse osmosis filter at the sink, or regenerate with [potassium chloride](/guides/potassium-chloride-vs-salt-for-water-softener/), which costs several times more per bag. Minnesota's health department suggests the same.
 
 ## Who should skip a water softener?
 

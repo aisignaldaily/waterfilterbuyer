@@ -122,7 +122,7 @@ About $25 to $70 a year more, for cleaner and eventually new resin.
 
 - Resin cleaner: Whirlpool stretches its 1-year warranty to 5 if you use its cleaner every four months. At [$14.99 a bottle](https://www.farmandfleet.com/products/836079-whirlpool-water-softener-cleanser.html), that's $45 a year. Morton has the same deal with its own brand. Without iron in your water, it's mostly a warranty cost.
 - Resin: one supplier sells 1¼ cubic feet for [$258](https://plumbingsupply.com/watersoftenersresins.html), about what a 40,000-grain unit holds. Owners on [FineHomebuilding](https://finehomebuilding.com/forum/replacing-water-softener-resin) talk about 10 years or so of life. Spread out, that's $26 a year if you do the swap yourself. Cabinet models often get replaced instead.
-- Potassium chloride in place of salt: painful. Bags were [$41.99](https://www.acehardware.com/departments/plumbing/water-treatment/water-softener-chemicals/7295629) at Ace, and a [Whirlpool manual](https://whirlpoolwatersolutions.zendesk.com/hc/en-us/article_attachments/29756349710999) says to set hardness 25% higher when you use it. Our family of four would go from $71 to roughly $424 a year.
+- Potassium chloride in place of salt: painful. Bags were [$41.99](https://www.acehardware.com/departments/plumbing/water-treatment/water-softener-chemicals/7295629) at Ace, and a [Whirlpool manual](https://whirlpoolwatersolutions.zendesk.com/hc/en-us/article_attachments/29756349710999) says to set hardness 25% higher when you use it. Our family of four would go from $71 to roughly $424 a year. Our [potassium chloride vs salt](/guides/potassium-chloride-vs-salt-for-water-softener/) guide has the full math and which softeners allow it.
 
 ## Why do other sites give such different numbers?
 
