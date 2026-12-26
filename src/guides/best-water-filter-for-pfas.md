@@ -52,7 +52,7 @@ Here is how each filter's PFAS claim stands, as of December 11, 2026. "Certifier
 How to read the table:
 
 - **5-year cost** = price + 5 × filters per year, using each maker's replacement price and schedule (ZeroWater, PUR and Brita at Walmart prices; pitchers assume 20 gallons a month). ZeroWater filters run out faster in water with more dissolved solids, so its cost can be higher than shown.
-- PUR: only the PUR PLUS filter (PPF951K) carries the Total PFAS claim. PUR's basic filter (PPF900Z) is listed as not certified for it on the same data sheet.
+- PUR: only the PUR PLUS filter (PPF951K) carries the Total PFAS claim. PUR's basic filter (PPF900Z) is listed as not certified for it on the same data sheet. PUR's October 2025 faucet sheet also lists Total PFAS for the RF9999 faucet filter; see [Brita vs PUR](/guides/brita-vs-pur/).
 - AquaTru Classic lists PFOA/PFOS under P473, the protocol NSF has since folded into NSF/ANSI 53 and 58. Its newer Carafe lists the claim under NSF/ANSI 53.
 - LARQ's product page calls its claim PFOA/PFOS; the NSF listing names it Total PFAS, the stricter of the two claims. We go by the listing.
 - Every figure is in our [products database](/water-filter-certification-checker/), so the certification checker and this table show the same numbers.

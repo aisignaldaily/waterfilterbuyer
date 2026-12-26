@@ -1042,8 +1042,8 @@
       "needs_drilling": "none",
       "uses_salt": false,
       "well_note": null,
-      "filter_cost_per_year": 32.99,
-      "filter_cost_note": "At 20 gal a month: 2 filters a year = one 2-pack, $32.99 at brita.com",
+      "filter_cost_per_year": 28.42,
+      "filter_cost_note": "At 20 gal a month: 2 filters a year = one 2-pack, $28.42 at Walmart on 2026-12-25 ($32.99 at brita.com on 2026-12-15)",
       "certifications": [
         {
           "standard": "NSF/ANSI 53",
@@ -1095,9 +1095,12 @@
         "https://www.walmart.com/ip/1683904748",
         "https://www.brita.com/products/elite-filter/",
         "https://brita.ca/wp-content/uploads/2024/07/Brita_Performance_Data_Sheet_Elite_PFOA_PFOS_021323_EN_FR.pdf",
-        "https://www.tapwaterdata.com/filters/brand/brita/elite"
+        "https://www.tapwaterdata.com/filters/brand/brita/elite",
+        "https://www.walmart.com/ip/128876038",
+        "https://www.brita.com/landing/lead/",
+        "https://www.brita.com/why-brita/what-we-filter/"
       ],
-      "checked": "2026-12-15",
+      "checked": "2026-12-25",
       "claims_only": []
     },
     {
@@ -1307,7 +1310,7 @@
       "uses_salt": false,
       "well_note": null,
       "filter_cost_per_year": 44.62,
-      "filter_cost_note": "At 20 gal a month: 6 filters = 2 three-packs x $22.31 (Walmart sale; $35 list)",
+      "filter_cost_note": "At 20 gal a month: 6 filters = 2 three-packs x $22.31 (Walmart sale, re-checked 2026-12-25; $35 list = $70/yr)",
       "certifications": [
         {
           "standard": "NSF/ANSI 42",
@@ -1356,7 +1359,7 @@
         "microplastics",
         "pfas"
       ],
-      "maker_tested_claims": "The IAPMO data sheet lists Total PFAS under NSF/ANSI 53 for the PPF951K (PUR PLUS) filter only; the basic PPF900Z filter is not certified for it. IAPMO listing not opened by us. PUR says the filter does not filter microbes.",
+      "maker_tested_claims": "The IAPMO data sheet lists Total PFAS under NSF/ANSI 53 for the PPF951K (PUR PLUS) filter only; the basic PPF900Z filter is not certified for it. IAPMO listing not opened by us. PUR says the filter does not filter microbes. PUR's 2024 pitcher sheet (PDS_PPF951K_Pitcher_2024.pdf) names WQA and has no PFAS line; the newer sheet names IAPMO and lists Total PFAS 99.75%.",
       "warranty": null,
       "url": "https://www.pur.com/shop/pitchers/11-cup-pitcher-ppt111/",
       "sources": [
@@ -1367,7 +1370,7 @@
         "https://www.walmart.com/ip/188291351",
         "https://www.tapwaterdata.com/filters/brand/pur/pitcher"
       ],
-      "checked": "2026-12-15",
+      "checked": "2026-12-25",
       "claims_only": []
     },
     {
@@ -5897,6 +5900,150 @@
       "sources": [
         "https://www.ispringfilter.com/collections/undersink-tankless",
         "https://info.nsf.org/Certified/DWTU/Listings.asp?CompanyName=iSpring"
+      ]
+    },
+    {
+      "flow_gpd": null,
+      "pure_to_drain": null,
+      "drain_per_gallon": null,
+      "efficiency_note": null,
+      "stages": 1,
+      "remineralization": false,
+      "capacity": null,
+      "bathrooms": null,
+      "needs_drain": false,
+      "needs_power": false,
+      "needs_drilling": "none",
+      "uses_salt": false,
+      "well_note": null,
+      "tank": "n/a",
+      "category": "countertop",
+      "install": "faucet-mount",
+      "regular_price": null,
+      "claims_only": [],
+      "checked": "2026-12-25",
+      "id": "pur-plus-faucet-pfm200b",
+      "brand": "PUR",
+      "model": "PLUS faucet mount system PFM200B (RF9999 filter)",
+      "price": 28.99,
+      "price_note": "Walmart, PFM200B horizontal; PFM400H $39.98 at Home Depot (Dec 1 copy)",
+      "flow_gpm": 0.52,
+      "filter_life": "100 gallons or 3 months",
+      "filter_cost_per_year": 52.48,
+      "filter_cost_note": "At 20 gal a month the 3-month limit sets it: 4 filters a year x $13.12 (RF99993 3-pack $39.36, Walmart 2026-12-25)",
+      "certifications": [
+        {
+          "standard": "NSF/ANSI 42",
+          "body": "IAPMO",
+          "covers": "chlorine taste and odor, Class I particulate",
+          "listing_url": null,
+          "verified": false,
+          "basis": "maker data sheet (Oct 2025)"
+        },
+        {
+          "standard": "NSF/ANSI 53",
+          "body": "IAPMO",
+          "covers": "lead 99.7%, Total PFAS 99.92%, mercury, VOCs, TTHM",
+          "listing_url": null,
+          "verified": false,
+          "basis": "maker data sheet (Oct 2025)"
+        },
+        {
+          "standard": "NSF/ANSI 401",
+          "body": "IAPMO",
+          "covers": "microplastics 99.65%, 14 emerging compounds",
+          "listing_url": null,
+          "verified": false,
+          "basis": "maker data sheet (Oct 2025)"
+        }
+      ],
+      "certified_reduces": [
+        "chlorine",
+        "lead",
+        "pfas",
+        "microplastics",
+        "vocs"
+      ],
+      "maker_tested_claims": "Certifications from PUR's Oct 2025 data sheet naming IAPMO R&T; IAPMO listing not opened by us. Older PUR sheet names no certifier and has no PFAS line; retailers say NSF and WQA. Not for pull-out faucets. PUR says it does not filter microbes.",
+      "warranty": "2 years (Home Depot spec table)",
+      "url": "https://www.walmart.com/ip/936724942",
+      "sources": [
+        "https://www.walmart.com/ip/936724942",
+        "https://www.walmart.com/ip/7386199",
+        "https://www.pur.com/wp-content/uploads/NEW-PDS_RF9999_FM_28OCT25.pdf",
+        "https://www.pur.com/wp-content/uploads/PDS_RF3375_final.pdf",
+        "https://homedepot.com/p/PUR-PLUS-Faucet-Mount-Filtration-System-Chrome-PFM400H/300173955",
+        "https://qualitywaterlab.com/faucet/pur-vs-brita-faucet-filter/"
+      ]
+    },
+    {
+      "flow_gpd": null,
+      "pure_to_drain": null,
+      "drain_per_gallon": null,
+      "efficiency_note": null,
+      "stages": 1,
+      "remineralization": false,
+      "capacity": null,
+      "bathrooms": null,
+      "needs_drain": false,
+      "needs_power": false,
+      "needs_drilling": "none",
+      "uses_salt": false,
+      "well_note": null,
+      "tank": "n/a",
+      "category": "countertop",
+      "install": "faucet-mount",
+      "regular_price": null,
+      "claims_only": [],
+      "checked": "2026-12-25",
+      "id": "brita-elite-faucet",
+      "brand": "Brita",
+      "model": "Elite faucet mount system, chrome",
+      "price": 35.88,
+      "price_note": "Walmart (was $44.43)",
+      "flow_gpm": 0.58,
+      "filter_life": "100 gallons or 4 months",
+      "filter_cost_per_year": 38.95,
+      "filter_cost_note": "At 20 gal a month the 4-month limit sets it: 3 filters a year = one 3-pack, $38.95 at Walmart 2026-12-25",
+      "certifications": [
+        {
+          "standard": "NSF/ANSI 42",
+          "body": "WQA",
+          "covers": "chlorine taste and odor",
+          "listing_url": null,
+          "verified": false,
+          "basis": "retailer listing"
+        },
+        {
+          "standard": "NSF/ANSI 53",
+          "body": "WQA",
+          "covers": "lead (99%), benzene, asbestos",
+          "listing_url": null,
+          "verified": false,
+          "basis": "retailer listing"
+        },
+        {
+          "standard": "NSF/ANSI 401",
+          "body": "WQA",
+          "covers": "emerging compounds",
+          "listing_url": null,
+          "verified": false,
+          "basis": "third-party review (Quality Water Lab)"
+        }
+      ],
+      "certified_reduces": [
+        "chlorine",
+        "lead"
+      ],
+      "maker_tested_claims": "Walmart: certified by WQA to NSF/ANSI standards, 60+ contaminants including 99% lead. Brita's what-we-filter page lists chlorine, lead, benzene, asbestos, particulates, 1,2,4-trichlorobenzene. No PFAS claim. Not for pull-out or sprayer faucets. 0.58 gpm rating per Quality Water Lab.",
+      "warranty": null,
+      "url": "https://www.walmart.com/ip/16940394",
+      "sources": [
+        "https://www.walmart.com/ip/16940394",
+        "https://www.walmart.com/ip/975259167",
+        "https://www.walmart.com/ip/870351",
+        "https://www.brita.com/why-brita/what-we-filter/",
+        "https://qualitywaterlab.com/faucet/pur-vs-brita-faucet-filter/"
       ]
     }
   ]

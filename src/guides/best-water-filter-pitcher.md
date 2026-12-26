@@ -203,7 +203,7 @@ Our only direct looks at a certifier's live listing were NSF's, for Brita, PUR, 
 
 **Do water filter pitchers remove fluoride?** Most don't. The Culligan ZeroWater has fluoride on its IAPMO certificate under NSF/ANSI 53; Brita and PUR don't claim it.
 
-**Is PUR better than Brita?** For PFAS, yes, because PUR PLUS is certified for Total PFAS in the US. For lead and running cost, the Brita Elite wins: about $50 a year against $68, with three times the gallons per filter.
+**Is PUR better than Brita?** For PFAS, yes, because PUR PLUS is certified for Total PFAS in the US. For lead and running cost, the Brita Elite wins: about $50 a year against $68, with three times the gallons per filter. Our [Brita vs PUR comparison](/guides/brita-vs-pur/) adds the faucet filters and PUR's newer PFAS paperwork.
 
 **How often should I change my pitcher filter?** At the rated gallons: 40 for PUR and the Brita Original, 120 for the Brita Elite, 15 to 20 for ZeroWater. At a gallon a day, a 40-gallon filter is done in under six weeks, not two months.
 
