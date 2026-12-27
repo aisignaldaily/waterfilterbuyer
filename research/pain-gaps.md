@@ -285,6 +285,14 @@ In-home demos and "free water tests" lead to softener quotes several times the p
 - Why underserved: "do I need a water softener" pages are written by sellers or send readers to "free estimate" forms.
 - What we do: H2 in "do I need a water softener"; possible guide "Culligan vs box-store softener" or "is RainSoft worth it" if Search Console shows dealer-name impressions; ask for the exact model's NSF/ANSI 44 listing.
 
+## 23. Certified only under a condition the buyer may not meet (added 2026-12-26)
+A certification holds at the tested capacity, pressure or water type, but the maker's own instructions or indicator let buyers go past it. Owners don't see the gap; reviewers don't mention it.
+- Evidence: 2 brands, maker documents.
+  - Culligan ZeroWater: IAPMO certificate W-17155 rates ZEROF filters at 20 gal (2 gal/day) for lead, PFAS, fluoride and nitrate, while Culligan's filter-life chart says 40+ gal in water under 50 ppm TDS and tells buyers to swap at a meter reading of 6. https://shop.culligan.com/cdn/shop/files/W-17155_06-26-2026_Certificate.pdf and https://shop.culligan.com/pages/culligan-with-zerowater-technology-support
+  - Aquasana HealthShield RO: manual limits the nitrate claim to 60 psig or more and the arsenic claim to chlorinated water (noted 2026-12-23 weekly review).
+  - Owner side (filter life varies wildly with TDS): Lowe's Culligan filter, about 6 of 18 short-life reports. https://www.lowes.com/reviews/Culligan-With-ZeroWater-Technology-Pitcher-1-Months-Replacement-Filter/5016744563
+- What we do: state the certified capacity and conditions next to the claim; cost math uses the certified schedule; flag when an indicator can run past it.
+
 ## Weaker signals
 - **Countertop RO in hard water:** early filter clogging (refilling is now #20). https://ca.trustpilot.com/review/aquatru.com?page=2
 - **Warranty and customer service:** refused claims and dealer visit fees.

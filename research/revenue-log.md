@@ -168,3 +168,6 @@ All eight /go/aquasana* links click-tested live: each carries Rakuten tracking (
 - The cost, PFAS, RO waste and well RO guides still carry Dec 11 to 13 prices on every other row; full refreshes are due (the Rhino is still $999 in the cost guide against $799.20 seen Dec 18).
 - EPA final action on the two PFAS proposals; D.C. Circuit ruling.
 - Needs Raheel (applications only he can make): Tap Score on Awin (10%, 30-day) would put a tracked link on the well-testing guide's kit table; Waterdrop US (own portal or Impact, at least 8%) and AquaTru are our RO picks with no tracked link; US Water Systems (UpPromote, 10%) for the $3,295 Matrixx.
+
+## 2026-12-26 (daily task)
+- New guide /guides/zerowater-vs-brita/ routes fluoride/nitrate buyers from a $265-a-year pitcher to certified countertop RO (AquaTru Carafe payback in about 3 years), our higher-ticket RO cluster. Added pain gap #23 (certified only under a condition) so future guides state certified capacity next to claims.

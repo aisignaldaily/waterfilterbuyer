@@ -169,7 +169,7 @@ Because the ion exchange resin strips nearly all dissolved minerals, and it fill
 | 201 to 300 ppm | 15 to 25 gal | 15 to 24 | $263 to $438 |
 | 301 to 400 ppm | 8 to 15 gal | 24 to 46 | $438 to $821 |
 
-Your water report often lists TDS. Above 200 ppm, a countertop reverse osmosis unit is likely cheaper within a couple of years; our [RO guide for renters](/guides/best-reverse-osmosis-system-for-renters/) has no-drill models. A low TDS reading isn't a safety score, either. It won't tell you about lead or PFAS.
+Our [ZeroWater vs Brita comparison](/guides/zerowater-vs-brita/) shows why the certified 20-gallon schedule matters more than the meter. Your water report often lists TDS. Above 200 ppm, a countertop reverse osmosis unit is likely cheaper within a couple of years; our [RO guide for renters](/guides/best-reverse-osmosis-system-for-renters/) has no-drill models. A low TDS reading isn't a safety score, either. It won't tell you about lead or PFAS.
 
 ## What do owners complain about?
 

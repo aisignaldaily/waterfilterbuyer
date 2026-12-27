@@ -112,7 +112,7 @@ The bigger knock on PUR right now is its newer cartridge. Owners quoted by Quali
 Skip them if any of these is true:
 
 - Your faucet is a pull-out or sprayer. Brita says its faucet filter won't fit those, and PUR's mounts need a standard threaded aerator too. A pitcher or an [under-sink filter](/guides/best-under-sink-water-filter/) is the way around it.
-- Your report shows fluoride, nitrate or arsenic you want lowered. Neither brand certifies a pitcher or faucet filter for those; you're into [reverse osmosis](/guides/best-countertop-reverse-osmosis-system/) territory.
+- Your report shows fluoride, nitrate or arsenic you want lowered. Neither brand certifies a pitcher or faucet filter for those. The Culligan ZeroWater pitcher covers fluoride and nitrate at about six times Brita's running cost ([ZeroWater vs Brita](/guides/zerowater-vs-brita/)); for arsenic you're into [reverse osmosis](/guides/best-countertop-reverse-osmosis-system/) territory.
 - You're on a well with no recent bacteria test. Both makers say their filters aren't for water of unknown microbiological quality.
 - Your PFAS numbers are well above EPA's limits. A 40- or 100-gallon cartridge is a small amount of carbon; an under-sink system certified under NSF/ANSI 53 or 58 has more margin.
 - You drink more than 2 gallons a day as a household. PUR's pitcher passes $130 a year at that rate, and an under-sink filter usually costs less per gallon.
