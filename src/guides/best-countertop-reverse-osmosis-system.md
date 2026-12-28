@@ -108,7 +108,7 @@ The C2SL is the slim one, with a listed side of only 6.1 inches. The AquaTru Cla
 
 ## Which one would we buy?
 
-**For lead, fluoride or PFAS on your water report:** the AquaTru Classic. Apart from the Carafe, nothing here lists all three as certified. For nitrate, look at the Carafe first. Its sheet shows 98.3% average reduction against 87.2% for the Classic.
+**For lead, fluoride or PFAS on your water report:** the AquaTru Classic. Apart from the Carafe, nothing here lists all three as certified. For nitrate, look at the Carafe first. Its sheet shows 98.3% average reduction against 87.2% for the Classic. If fluoride is the main reason you're shopping, our [fluoride filter guide](/guides/best-water-filter-for-fluoride/) sets the AquaTrus against certified under-sink systems.
 
 **For taste and lower TDS:** the Waterdrop M6SL. It has a separate 50-ounce waste tank and adds minerals back, which helps if plain RO water tastes flat to you. The C2SL is $89 less and fine if a certification doesn't matter to you.
 

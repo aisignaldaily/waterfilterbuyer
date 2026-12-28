@@ -46,7 +46,7 @@ Fluoride and nitrate, on paper. The Culligan ZeroWater filter has both on IAPMO 
 
 Cost per gallon is the pack price divided by its total rated gallons. The Carafe figure spreads a year of filters over the 300 gallons they're rated for.
 
-Fluoride deserves a word, because it's a choice for many people, not a problem. Many US utilities add it on purpose, at the 0.7 mg/L the [US Public Health Service recommends](https://www.cdc.gov/fluoridation/), and plenty of people want to keep it. If you do, ZeroWater's biggest selling point doesn't apply to you. Our [certification checker](/water-filter-certification-checker/) explains what NSF/ANSI 53 and 58 cover for fluoride and nitrate.
+Fluoride deserves a word, because it's a choice for many people, not a problem. Many US utilities add it on purpose, at the 0.7 mg/L the [US Public Health Service recommends](https://www.cdc.gov/fluoridation/), and plenty of people want to keep it. If you do, ZeroWater's biggest selling point doesn't apply to you. Our [certification checker](/water-filter-certification-checker/) explains what NSF/ANSI 53 and 58 cover for fluoride and nitrate, and our [best water filter for fluoride](/guides/best-water-filter-for-fluoride/) guide compares every certified option on five-year cost.
 
 ## How much does ZeroWater cost per year compared with Brita?
 

@@ -201,7 +201,7 @@ Our only direct looks at a certifier's live listing were NSF's, for Brita, PUR, 
 
 **Which water filter pitcher removes the most contaminants?** Going by certifications, the Culligan ZeroWater and PUR PLUS. Pitchers advertising hundreds of contaminants are usually quoting the maker's own lab tests.
 
-**Do water filter pitchers remove fluoride?** Most don't. The Culligan ZeroWater has fluoride on its IAPMO certificate under NSF/ANSI 53; Brita and PUR don't claim it.
+**Do water filter pitchers remove fluoride?** Most don't. The Culligan ZeroWater has fluoride on its IAPMO certificate under NSF/ANSI 53; Brita and PUR don't claim it. For heavier use, [a certified RO system](/guides/best-water-filter-for-fluoride/) usually costs less over five years.
 
 **Is PUR better than Brita?** For PFAS, yes, because PUR PLUS is certified for Total PFAS in the US. For lead and running cost, the Brita Elite wins: about $50 a year against $68, with three times the gallons per filter. Our [Brita vs PUR comparison](/guides/brita-vs-pur/) adds the faucet filters and PUR's newer PFAS paperwork.
 
