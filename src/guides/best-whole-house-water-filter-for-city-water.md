@@ -127,7 +127,7 @@ The A. O. Smith. It needs no drain and no power, and there's only a sediment car
 
 ### Chlorine, three bathrooms or more
 
-The 3M AP903 if you want the certification, and accept about $296 a cartridge. If that's too steep, the SpringWell CF1 is rated at 9 GPM and costs about $640 less over five years. You'd be trusting SpringWell's word on chlorine. The [AP904](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=AP904) is the same 3M idea with scale inhibitor added, and its cartridge costs more.
+The 3M AP903 if you want the certification, and accept about $296 a cartridge. If that's too steep, the SpringWell CF1 is rated at 9 GPM and costs about $640 less over five years. You'd be trusting SpringWell's word on chlorine. [Aquasana vs SpringWell](/guides/aquasana-vs-springwell/) puts the two brands' warranties and five-year costs side by side. The [AP904](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=AP904) is the same 3M idea with scale inhibitor added, and its cartridge costs more.
 
 ### Chloramine
 

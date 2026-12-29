@@ -118,7 +118,7 @@ PFAS and fluoride: carbon filters and pitchers generally don't carry a fluoride 
 
 ## Is a whole house water filter for PFAS worth it?
 
-For PFAS, a whole-house filter is hard to justify on the evidence we found: none of the whole-house filters we checked carried a PFAS certification. The SpringWell CF1 and Aquasana Rhino mention PFAS in their marketing, but their certifications cover tank materials or none at all. EPA's guidance and certification focus on drinking and cooking water, which a point-of-use filter at the kitchen sink covers for far less. If your utility or well test shows PFAS, ask your state environmental or health agency what it recommends; some states publish their own filter lists.
+For most homes, no. The SpringWell CF1 and Aquasana Rhino mention PFAS in their marketing, but their certifications cover tank materials or none at all. One whole house unit does carry a PFAS certification now: Aquasana's HealthShield whole house system, WQA certified to NSF/ANSI 53 for five PFAS per its data sheet. Its 165,000-gallon tank costs $3,498, which works out to about $12,800 over five years for four people ([our Aquasana vs SpringWell math](/guides/aquasana-vs-springwell/)). EPA's guidance and certification focus on drinking and cooking water, which a point-of-use filter at the kitchen sink covers for far less. If your utility or well test shows PFAS, ask your state environmental or health agency what it recommends; some states publish their own filter lists.
 
 ## How do you check if a water filter is certified for PFAS?
 

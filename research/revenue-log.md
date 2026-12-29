@@ -171,3 +171,5 @@ All eight /go/aquasana* links click-tested live: each carries Rakuten tracking (
 
 ## 2026-12-26 (daily task)
 - New guide /guides/zerowater-vs-brita/ routes fluoride/nitrate buyers from a $265-a-year pitcher to certified countertop RO (AquaTru Carafe payback in about 3 years), our higher-ticket RO cluster. Added pain gap #23 (certified only under a condition) so future guides state certified capacity next to claims.
+
+2026-12-28: New /guides/aquasana-vs-springwell/ (whole-house hub). Brand-vs-brand buying query on our approved Aquasana (Rakuten) program, tickets $799 to $4,198. Added Rakuten deep links /go/aquasana-rhino-chloramines, /go/aquasana-rhino-well-uv and /go/aquasana-healthshield-whole-house. Found a new Aquasana product, the HealthShield whole house PFAS/VOC system (WQA NSF/ANSI 53 per data sheet; $1,679.20 sale, $3,498 tank every 165,000 gal); the PFAS guide's whole house paragraph now mentions it honestly with the five-year cost. SpringWell (FlexOffers 4%) stays untracked; if Raheel applies, the CF1, WS1 rows here and in both whole-house guides get /go/ links.
