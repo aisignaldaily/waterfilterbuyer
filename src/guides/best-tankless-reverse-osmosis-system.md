@@ -174,7 +174,7 @@ Before you choose, read your utility's [Consumer Confidence Report](https://www.
 - Which contaminants the Frizzlife M800's IAPMO report and the Waterdrop G5P700A's certification cover. Neither report opened for us.
 - The HealthShield's certifications on IAPMO's own directory. We read Aquasana's data sheet. We read Waterdrop's certificate as the copy Waterdrop hosts, and NSF's listing for iSpring directly.
 - Feed pressure limits for the G5P700A, G3P800, X12 and both iSpring models, and the M800's maximum.
-- Filter prices for Express Water, APEC and the RO1200AK, so they're not in the cost table.
+- Filter prices for Express Water, APEC and the RO1200AK, so they're not in the cost table. For the tank-system side of both brands, see [iSpring vs Express Water](/guides/ispring-vs-express-water/).
 - Gallon limits on Frizzlife's M800 cartridges. If they're low, heavy use would raise its cost.
 - Whether iSpring's two-year pack includes the membrane. We assumed it covers every cartridge.
 

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "notes": "Figures from each maker's own page (or the named retailer when the maker page showed no price) on the date checked. null = not stated or not readable. certifications[].verified = true only when we opened the certifier's own listing; otherwise basis says where the claim came from (maker data sheet, certificate copy hosted by the maker, or maker states). certified_reduces lists only contaminants on a certification listing or a maker document naming the certifier and standard. Prices change often; show them as of the date checked. claims_only lists contaminants the maker claims (own or third-party lab tests, or marketing) without a certification we found. capacity_by_salt (softeners) lists [salt dose in lb, rated capacity in grains] pairs from the maker's manual or data sheet named in capacity_source, re-read on capacity_checked; max_iron_ppm and max_hardness_gpg are the maker's stated limits from the same document.",
   "products": [
     {
@@ -155,7 +155,7 @@
       "tank": "tank",
       "price": 241.99,
       "regular_price": null,
-      "price_note": "Walmart, sold by iSpring, 2026-12-17: $234.99 classic faucet, $249.99 black faucet (the -BLK and -BN models carry the longer NSF claim list). $241.99 is iSpring's own price, 2026-12-11.",
+      "price_note": "iSpring's own price 2026-12-29 (site-wide 15% code shown at checkout).",
       "flow_gpd": 75,
       "flow_gpm": null,
       "pure_to_drain": null,
@@ -171,14 +171,14 @@
       "needs_drilling": "faucet hole for the separate RO faucet",
       "uses_salt": false,
       "well_note": "Feed limits (manual): 45-70 psi, TDS 750 ppm, warranty requires no iron, manganese or H2S; hardness figure misprinted; pH 2-11 (spec) vs 4-8 (warranty). Manual: 12.6% efficiency (feed limits checked 2026-12-13)",
-      "filter_cost_per_year": 102.49,
-      "filter_cost_note": "F9K 1-year set $80.99 + MC7 membrane $42.99 every 24 mo ($21.50/yr) = $102.49/yr (maker prices)",
+      "filter_cost_per_year": 73.66,
+      "filter_cost_note": "F28K75 3-year set $220.99 incl. one MC7 membrane = $73.66/yr (maker price 2026-12-29). Buying yearly instead: F9K $80.99 + MC7 $42.99 every 2-3 yr = about $95-102/yr.",
       "certifications": [
         {
           "standard": "NSF/ANSI 58",
           "body": "NSF",
-          "covers": "Base white RCC7AK: TDS reduction only. The RCC7AK-BLK and -BN variants are also listed for lead, fluoride, barium, cadmium, chromium, copper, selenium, asbestos.",
-          "listing_url": "https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=RCC7AK",
+          "covers": "RCC7AK (base): TDS reduction only (NSF listing current to 2026-12-01). The RCC7AK-BLK and -BN are listed for lead, fluoride, asbestos, barium, cadmium, trivalent chromium, copper, selenium and TDS.",
+          "listing_url": "https://info.nsf.org/Certified/dwtu/listings.asp?CompanyName=iSpring",
           "verified": true,
           "basis": "certifier listing"
         }
@@ -186,7 +186,7 @@
       "certified_reduces": [
         "tds"
       ],
-      "maker_tested_claims": "The product page lists wider reductions (lead, fluoride and more) that NSF lists only for the BLK/BN variants. The maker says the membrane removes 97% of PCBs.",
+      "maker_tested_claims": "The product page lists asbestos, barium, cadmium, chromium, copper, fluoride, lead and selenium next to 'Certified to NSF/ANSI 58'; NSF's listing (current to Dec 1, 2026) gives the white-faucet RCC7AK TDS reduction only. Those claims are listed only for the -BLK and -BN variants (Nanjing factory).",
       "warranty": "1 year",
       "url": "https://www.ispringfilter.com/ispring-6-stage-superb-taste-75-gpd-high-capacity-under-sink-reverse-osmosis-drinking-water-filter-system-with-alkaline-remineralization-nsf-certified",
       "sources": [
@@ -197,9 +197,13 @@
         "https://espwaterproducts.com/cdn/shop/files/iSpring_RCC7_RO_System_Manual_2-21.pdf",
         "https://www.walmart.com/ip/135982849",
         "https://info.nsf.org/Certified/DWTU/Listings.asp?CompanyName=iSpring",
-        "https://waterfilterguru.com/ispring-rcc7-review/"
+        "https://waterfilterguru.com/ispring-rcc7-review/",
+        "https://www.ispringfilter.com/products/ispring-f28k75-3-year-filter-replacement-supply-set-for-6-stage-reverse-osmosis-water-filtration-systems",
+        "https://www.ispringfilter.com/for-rcc7ak-rcc7p-ak",
+        "https://www.ispringfilter.com/collections/rcc7-series",
+        "https://info.nsf.org/Certified/dwtu/listings.asp?CompanyName=iSpring"
       ],
-      "checked": "2026-12-11",
+      "checked": "2026-12-29",
       "claims_only": [
         "lead",
         "fluoride"
@@ -214,7 +218,7 @@
       "tank": "tank",
       "price": 209.99,
       "regular_price": null,
-      "price_note": "25% off advertised at checkout through 2026-12-31",
+      "price_note": "Maker price 2026-12-29 (25% off filters at checkout through Dec 31; systems not covered)",
       "flow_gpd": null,
       "flow_gpm": null,
       "pure_to_drain": "1:1 to 1:3",
@@ -234,15 +238,16 @@
       "filter_cost_note": "Not computable: the maker says only that replacement pricing starts at $89.99. Intervals: pre-filters 6 mo, alkaline 6-12 mo, membrane 12-24 mo.",
       "certifications": [],
       "certified_reduces": [],
-      "maker_tested_claims": "The maker says it removes 'up to 99.99%' of lead, chlorine, fluoride and more, with no test standard or certification cited.",
+      "maker_tested_claims": "The maker says it removes 'up to 99.99%' of lead, chlorine, fluoride and more, with no test standard or certification cited. NSF's Express Water listing (current to 2026-11-30) covers only the RO5DX and RO10DX, for TDS.",
       "warranty": "1 year",
       "url": "https://www.expresswater.com/products/ro-system-with-alkaline-roalk5d",
       "sources": [
         "https://www.expresswater.com/products/ro-system-with-alkaline-roalk5d",
         "https://www.expresswater.com/collections/ro-system-filter-sets",
-        "https://cdn.shopify.com/s/files/1/0025/0963/5637/files/RO_System_Instruction_Manual_2022.pdf"
+        "https://cdn.shopify.com/s/files/1/0025/0963/5637/files/RO_System_Instruction_Manual_2022.pdf",
+        "https://info.nsf.org/Certified/DWTU/Listings.asp?CompanyName=Express"
       ],
-      "checked": "2026-12-17",
+      "checked": "2026-12-29",
       "claims_only": [
         "lead",
         "chlorine",
@@ -4475,7 +4480,7 @@
       "tank": "tankless",
       "price": 692.99,
       "regular_price": null,
-      "price_note": "$692.99 on ispringfilter.com 2026-12-23 (site-wide 15% code shown); F3 1-year pack $132.99",
+      "price_note": "$692.99 on ispringfilter.com 2026-12-29 (site-wide 15% code shown); F7 2-year pack $339.99 (2026-12-17)",
       "flow_gpd": 500,
       "flow_gpm": 0.4,
       "pure_to_drain": "2:1",
@@ -4514,7 +4519,7 @@
         "https://info.nsf.org/Certified/DWTU/Listings.asp?CompanyName=iSpring",
         "https://www.ispringfilter.com/ispring-f7-ro500ak-2-year-replacement-filter-pack-for-ro500ak-tankless-reverse-osmosis-water-filtration-system_10192"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-29",
       "claims_only": []
     },
     {
@@ -5802,7 +5807,7 @@
       "install": "under-sink",
       "tank": "tankless",
       "regular_price": null,
-      "price_note": "$375.25 with filter subscription; 2026-12-23",
+      "price_note": "Maker collection price 2026-12-29 (was $394.99 on 2026-12-23)",
       "flow_gpd": 600,
       "flow_gpm": 0.42,
       "pure_to_drain": "2:1",
@@ -5824,7 +5829,7 @@
       "certified_reduces": [],
       "maker_tested_claims": "Claims over 1,000 impurities incl. fluoride and PFAS; no certification named.",
       "warranty": "1 year",
-      "checked": "2026-12-23",
+      "checked": "2026-12-29",
       "claims_only": [
         "fluoride",
         "pfas"
@@ -5832,7 +5837,7 @@
       "id": "express-water-model-6-tankless",
       "brand": "Express Water",
       "model": "Model 6 Tankless RO",
-      "price": 394.99,
+      "price": 432.99,
       "url": "https://www.expresswater.com/products/model-6-tankless-ro-system",
       "sources": [
         "https://www.expresswater.com/products/model-6-tankless-ro-system"
@@ -5912,7 +5917,7 @@
       "certified_reduces": [],
       "maker_tested_claims": "\"PFAS reduction\" in the name; no certification stated and not on NSF iSpring listing.",
       "warranty": "1 year",
-      "checked": "2026-12-23",
+      "checked": "2026-12-29",
       "claims_only": [
         "pfas"
       ],
@@ -6209,6 +6214,346 @@
         "chloramine"
       ],
       "affiliate": "/go/aquasana-healthshield-whole-house"
+    },
+    {
+      "id": "ispring-rcc7ak-blk",
+      "brand": "iSpring",
+      "model": "RCC7AK-BLK (black faucet)",
+      "category": "reverse-osmosis",
+      "install": "under-sink",
+      "tank": "tank",
+      "price": 269.99,
+      "regular_price": null,
+      "price_note": "iSpring collection price 2026-12-29",
+      "flow_gpd": 75,
+      "flow_gpm": null,
+      "pure_to_drain": null,
+      "drain_per_gallon": null,
+      "efficiency_note": "Manual: 12.6% efficiency (about 6.9 gal drained per gal, our conversion), 21.04 gpd. Water Filter Guru measured 2.1 to 2.5 gal drained per gal on test pours.",
+      "stages": 6,
+      "remineralization": true,
+      "capacity": "3.2 gal tank",
+      "bathrooms": null,
+      "filter_life": null,
+      "needs_drain": true,
+      "needs_power": false,
+      "needs_drilling": "faucet hole for the separate RO faucet",
+      "uses_salt": false,
+      "well_note": "Feed limits (manual): 45-70 psi, TDS 750 ppm, warranty requires no iron, manganese or H2S; hardness figure misprinted; pH 2-11 (spec) vs 4-8 (warranty). Manual: 12.6% efficiency (feed limits checked 2026-12-13)",
+      "filter_cost_per_year": 73.66,
+      "filter_cost_note": "F28K75 3-year set $220.99 incl. one MC7 membrane = $73.66/yr (maker price 2026-12-29). Buying yearly instead: F9K $80.99 + MC7 $42.99 every 2-3 yr = about $95-102/yr.",
+      "certifications": [
+        {
+          "standard": "NSF/ANSI 58",
+          "body": "NSF",
+          "covers": "lead, fluoride, asbestos, barium, cadmium, trivalent chromium, copper, selenium and TDS (listing current to 2026-12-01)",
+          "listing_url": "https://info.nsf.org/Certified/dwtu/listings.asp?CompanyName=iSpring",
+          "verified": true,
+          "basis": "certifier listing"
+        }
+      ],
+      "certified_reduces": [
+        "tds",
+        "lead",
+        "fluoride",
+        "asbestos",
+        "barium",
+        "cadmium",
+        "chromium-3",
+        "copper",
+        "selenium"
+      ],
+      "maker_tested_claims": "PFAS and chlorine claims on the store page are not on the NSF listing.",
+      "warranty": "1 year",
+      "url": "https://www.ispringfilter.com/ac/ispring-rcc7ak-blk-75-gpd-alkaline-6-stage-reverse-osmosis-system-with-stylish-black-ro-faucet-ph--remineralization-ro-water-filter-system-under-sink-superb-taste-drinking-water-filter",
+      "sources": [
+        "https://www.ispringfilter.com/ac/ispring-rcc7ak-blk-75-gpd-alkaline-6-stage-reverse-osmosis-system-with-stylish-black-ro-faucet-ph--remineralization-ro-water-filter-system-under-sink-superb-taste-drinking-water-filter",
+        "https://www.ispringfilter.com/collections/rcc7-series",
+        "https://info.nsf.org/Certified/dwtu/listings.asp?CompanyName=iSpring",
+        "https://www.ispringfilter.com/products/ispring-f28k75-3-year-filter-replacement-supply-set-for-6-stage-reverse-osmosis-water-filtration-systems"
+      ],
+      "checked": "2026-12-29",
+      "claims_only": [
+        "pfas",
+        "arsenic"
+      ]
+    },
+    {
+      "id": "ispring-rcc7ak-uv",
+      "brand": "iSpring",
+      "model": "RCC7AK-UV",
+      "category": "reverse-osmosis",
+      "install": "under-sink",
+      "tank": "tank",
+      "price": 356.99,
+      "regular_price": null,
+      "price_note": "iSpring collection price 2026-12-29",
+      "flow_gpd": 75,
+      "flow_gpm": null,
+      "pure_to_drain": null,
+      "drain_per_gallon": null,
+      "efficiency_note": "Manual: 12.6% efficiency (about 6.9 gal drained per gal, our conversion), 21.04 gpd. Water Filter Guru measured 2.1 to 2.5 gal drained per gal on test pours.",
+      "stages": 7,
+      "remineralization": true,
+      "capacity": "3.2 gal tank",
+      "bathrooms": null,
+      "filter_life": null,
+      "needs_drain": true,
+      "needs_power": true,
+      "needs_drilling": "faucet hole for the separate RO faucet",
+      "uses_salt": false,
+      "well_note": "Feed limits (manual): 45-70 psi, TDS 750 ppm, warranty requires no iron, manganese or H2S; hardness figure misprinted; pH 2-11 (spec) vs 4-8 (warranty). Manual: 12.6% efficiency (feed limits checked 2026-12-13)",
+      "filter_cost_per_year": null,
+      "filter_cost_note": "RCC7AK filters ($73.66/yr via F28K75) plus a UV lamp; lamp price not found",
+      "certifications": [
+        {
+          "standard": "NSF/ANSI 58",
+          "body": "NSF",
+          "covers": "TDS reduction only (listing current to 2026-12-01)",
+          "listing_url": "https://info.nsf.org/Certified/dwtu/listings.asp?CompanyName=iSpring",
+          "verified": true,
+          "basis": "certifier listing"
+        }
+      ],
+      "certified_reduces": [
+        "tds"
+      ],
+      "maker_tested_claims": "UV stage has no NSF/ANSI 55 listing that we found.",
+      "warranty": "1 year",
+      "url": "https://www.ispringfilter.com/ro-good-taste-alkaline-mineral-ph-uv-fresh-sterilizer/ispring-rcc7ak-uv-deluxe-under-sink-7-stage-reverse-osmosis-drinking-water-filtration-system-with-alkaline-remineralization-and-uv-sterilizer",
+      "sources": [
+        "https://www.ispringfilter.com/ro-good-taste-alkaline-mineral-ph-uv-fresh-sterilizer/ispring-rcc7ak-uv-deluxe-under-sink-7-stage-reverse-osmosis-drinking-water-filtration-system-with-alkaline-remineralization-and-uv-sterilizer",
+        "https://www.ispringfilter.com/collections/rcc7-series",
+        "https://info.nsf.org/Certified/dwtu/listings.asp?CompanyName=iSpring",
+        "https://www.ispringfilter.com/products/ispring-f28k75-3-year-filter-replacement-supply-set-for-6-stage-reverse-osmosis-water-filtration-systems"
+      ],
+      "checked": "2026-12-29",
+      "claims_only": [
+        "lead",
+        "fluoride"
+      ]
+    },
+    {
+      "id": "ispring-rcc7ak-uvblk",
+      "brand": "iSpring",
+      "model": "RCC7AK-UVBLK",
+      "category": "reverse-osmosis",
+      "install": "under-sink",
+      "tank": "tank",
+      "price": 367.99,
+      "regular_price": null,
+      "price_note": "iSpring collection price 2026-12-29",
+      "flow_gpd": 75,
+      "flow_gpm": null,
+      "pure_to_drain": null,
+      "drain_per_gallon": null,
+      "efficiency_note": "Manual: 12.6% efficiency (about 6.9 gal drained per gal, our conversion), 21.04 gpd. Water Filter Guru measured 2.1 to 2.5 gal drained per gal on test pours.",
+      "stages": 7,
+      "remineralization": true,
+      "capacity": "3.2 gal tank",
+      "bathrooms": null,
+      "filter_life": null,
+      "needs_drain": true,
+      "needs_power": true,
+      "needs_drilling": "faucet hole for the separate RO faucet",
+      "uses_salt": false,
+      "well_note": "Feed limits (manual): 45-70 psi, TDS 750 ppm, warranty requires no iron, manganese or H2S; hardness figure misprinted; pH 2-11 (spec) vs 4-8 (warranty). Manual: 12.6% efficiency (feed limits checked 2026-12-13)",
+      "filter_cost_per_year": null,
+      "filter_cost_note": "RCC7AK filters plus a UV lamp; lamp price not found",
+      "certifications": [
+        {
+          "standard": "NSF/ANSI 58",
+          "body": "NSF",
+          "covers": "lead, fluoride, asbestos, barium, cadmium, trivalent chromium, copper, selenium and TDS (listing current to 2026-12-01)",
+          "listing_url": "https://info.nsf.org/Certified/dwtu/listings.asp?CompanyName=iSpring",
+          "verified": true,
+          "basis": "certifier listing"
+        }
+      ],
+      "certified_reduces": [
+        "tds",
+        "lead",
+        "fluoride",
+        "asbestos",
+        "barium",
+        "cadmium",
+        "chromium-3",
+        "copper",
+        "selenium"
+      ],
+      "maker_tested_claims": "PFAS and chlorine claims on the store page are not on the NSF listing.",
+      "warranty": "1 year",
+      "url": "https://www.ispringfilter.com/ac/ispring-rcc7ak-uvblk-alkaline-and-uv-7-stage-reverse-osmosis-water-filter-system-clear-housing-for-easy-filter-inspection-reduces-pfas-tds-chlorine-lead-enhances-water-taste-ph-balanced",
+      "sources": [
+        "https://www.ispringfilter.com/ac/ispring-rcc7ak-uvblk-alkaline-and-uv-7-stage-reverse-osmosis-water-filter-system-clear-housing-for-easy-filter-inspection-reduces-pfas-tds-chlorine-lead-enhances-water-taste-ph-balanced",
+        "https://www.ispringfilter.com/collections/rcc7-series",
+        "https://info.nsf.org/Certified/dwtu/listings.asp?CompanyName=iSpring",
+        "https://www.ispringfilter.com/products/ispring-f28k75-3-year-filter-replacement-supply-set-for-6-stage-reverse-osmosis-water-filtration-systems"
+      ],
+      "checked": "2026-12-29",
+      "claims_only": [
+        "pfas",
+        "arsenic"
+      ]
+    },
+    {
+      "id": "ispring-rcc7",
+      "brand": "iSpring",
+      "model": "RCC7 (5-stage, no alkaline)",
+      "category": "reverse-osmosis",
+      "install": "under-sink",
+      "tank": "tank",
+      "price": 229.99,
+      "regular_price": null,
+      "price_note": "iSpring collection price 2026-12-29 (compare $230.99)",
+      "flow_gpd": 75,
+      "flow_gpm": null,
+      "pure_to_drain": null,
+      "drain_per_gallon": null,
+      "efficiency_note": "Manual: 12.6% efficiency (about 6.9 gal drained per gal, our conversion), 21.04 gpd. Water Filter Guru measured 2.1 to 2.5 gal drained per gal on test pours.",
+      "stages": 5,
+      "remineralization": false,
+      "capacity": "3.2 gal tank",
+      "bathrooms": null,
+      "filter_life": null,
+      "needs_drain": true,
+      "needs_power": false,
+      "needs_drilling": "faucet hole for the separate RO faucet",
+      "uses_salt": false,
+      "well_note": "Feed limits (manual): 45-70 psi, TDS 750 ppm, warranty requires no iron, manganese or H2S; hardness figure misprinted; pH 2-11 (spec) vs 4-8 (warranty). Manual: 12.6% efficiency (feed limits checked 2026-12-13)",
+      "filter_cost_per_year": null,
+      "filter_cost_note": "F5-75 5-piece set $74.99; interval not stated on the pack page",
+      "certifications": [
+        {
+          "standard": "NSF/ANSI 58",
+          "body": "NSF",
+          "covers": "TDS reduction only (listing current to 2026-12-01)",
+          "listing_url": "https://info.nsf.org/Certified/dwtu/listings.asp?CompanyName=iSpring",
+          "verified": true,
+          "basis": "certifier listing"
+        }
+      ],
+      "certified_reduces": [
+        "tds"
+      ],
+      "maker_tested_claims": "The product page lists asbestos, barium, cadmium, chromium, copper, fluoride, lead and selenium next to 'Certified to NSF/ANSI 58'; NSF's listing (current to Dec 1, 2026) gives the white-faucet RCC7AK TDS reduction only. Those claims are listed only for the -BLK and -BN variants (Nanjing factory).",
+      "warranty": "1 year",
+      "url": "https://www.ispringfilter.com/collections/rcc7-series",
+      "sources": [
+        "https://www.ispringfilter.com/collections/rcc7-series",
+        "https://www.ispringfilter.com/for-rcc7ak-rcc7p-ak",
+        "https://info.nsf.org/Certified/dwtu/listings.asp?CompanyName=iSpring"
+      ],
+      "checked": "2026-12-29",
+      "claims_only": [
+        "lead",
+        "fluoride"
+      ]
+    },
+    {
+      "id": "express-water-ro5dx",
+      "brand": "Express Water",
+      "model": "RO5DX (5-stage)",
+      "category": "reverse-osmosis",
+      "install": "under-sink",
+      "tank": "tank",
+      "price": 189.99,
+      "regular_price": null,
+      "price_note": "Maker price 2026-12-29, 'free filter set' included (contents not listed); 25% off at checkout through Dec 31 advertised",
+      "flow_gpd": 50,
+      "flow_gpm": null,
+      "pure_to_drain": "1:3 to 1:4",
+      "drain_per_gallon": 4,
+      "efficiency_note": "Maker page: about 3-4 gallons of wastewater per gallon; we use 4. NSF lists the FLTMEME50 module at 12.22 gpd under test conditions.",
+      "stages": 5,
+      "remineralization": false,
+      "capacity": null,
+      "bathrooms": null,
+      "filter_life": "Sediment, GAC, carbon block 6 mo; membrane and post-carbon 12 mo (3-year set page)",
+      "needs_drain": true,
+      "needs_power": false,
+      "needs_drilling": "faucet hole for the included faucet",
+      "uses_salt": false,
+      "well_note": "Feed limits (RO5DX/RO10DX manual): 45-80 psi (same manual also says 50-100), TDS 1,000 ppm (checked 2026-12-13)",
+      "filter_cost_per_year": 34.66,
+      "filter_cost_note": "3-year RO filter set (22 filters incl. a 50 GPD membrane) $103.99 = $34.66/yr (maker price 2026-12-29). The page doesn't say whether 22 filters include a membrane for each year; a membrane is $19.99-29.99.",
+      "certifications": [
+        {
+          "standard": "NSF/ANSI 58",
+          "body": "NSF",
+          "covers": "TDS reduction only (Express Water Inc., listing current to 2026-11-30)",
+          "listing_url": "https://info.nsf.org/Certified/DWTU/Listings.asp?CompanyName=Express",
+          "verified": true,
+          "basis": "certifier listing"
+        }
+      ],
+      "certified_reduces": [
+        "tds"
+      ],
+      "maker_tested_claims": "The maker page claims up to 99.99% of lead, chlorine, fluoride, nitrates, calcium and arsenic with no standard named, and doesn't mention the NSF listing.",
+      "warranty": "1 year; excludes consumables and damage from parts not supplied by Express Water",
+      "url": "https://www.expresswater.com/products/ro-system-ro5dx-with-free-filter-set",
+      "sources": [
+        "https://www.expresswater.com/products/ro-system-ro5dx-with-free-filter-set",
+        "https://info.nsf.org/Certified/DWTU/Listings.asp?CompanyName=Express",
+        "https://www.expresswater.com/products/xpress-water-3-year-reverse-osmosis-system-replacement-filter-set-22-filters-with-50-gpd-ro-membrane-carbon-gac-acb-pac-filters-sediment-sed-filters-10-inch-size-water-filters",
+        "https://www.expresswater.com/pages/warranty",
+        "https://www.tapwaterdata.com/tools/filter-certification-checker/is-express-water-nsf-certified"
+      ],
+      "checked": "2026-12-29",
+      "claims_only": [
+        "lead",
+        "fluoride",
+        "arsenic",
+        "nitrate",
+        "chlorine"
+      ]
+    },
+    {
+      "id": "express-water-roalk10mbn",
+      "brand": "Express Water",
+      "model": "ROALK10MBN (alkaline, brushed nickel faucet)",
+      "category": "reverse-osmosis",
+      "install": "under-sink",
+      "tank": "tank",
+      "price": 232.99,
+      "regular_price": null,
+      "price_note": "Maker price 2026-12-29 ($221.35 with filter subscription)",
+      "flow_gpd": null,
+      "flow_gpm": null,
+      "pure_to_drain": "1:1 to 1:3",
+      "drain_per_gallon": 3,
+      "efficiency_note": "Maker page: 1-3 gallons discharged per gallon produced, 50-100 GPD; we use 3.",
+      "stages": 10,
+      "remineralization": true,
+      "capacity": "3.2 gal (specs) or 4 gal tank (parts list)",
+      "bathrooms": null,
+      "filter_life": "Sediment, GAC, carbon block 6 mo; membrane and post-carbon 12 mo (3-year set page)",
+      "needs_drain": true,
+      "needs_power": false,
+      "needs_drilling": "faucet hole for the included faucet",
+      "uses_salt": false,
+      "well_note": "Feed limits (RO5DX/RO10DX manual): 45-80 psi (same manual also says 50-100), TDS 1,000 ppm (checked 2026-12-13)",
+      "filter_cost_per_year": null,
+      "filter_cost_note": "ALK System Filter Set from $68.99; contents and interval not itemized",
+      "certifications": [],
+      "certified_reduces": [],
+      "maker_tested_claims": "No certification language on the page; claims up to 99.99% of lead, chlorine, fluoride, nitrates, calcium, arsenic.",
+      "warranty": "1 year; excludes consumables and damage from parts not supplied by Express Water",
+      "url": "https://www.expresswater.com/products/alkaline-ro-system-modern-brushed-nickel-faucet",
+      "sources": [
+        "https://www.expresswater.com/products/alkaline-ro-system-modern-brushed-nickel-faucet",
+        "https://www.expresswater.com/collections/ro-system-filter-sets",
+        "https://info.nsf.org/Certified/DWTU/Listings.asp?CompanyName=Express"
+      ],
+      "checked": "2026-12-29",
+      "claims_only": [
+        "lead",
+        "fluoride",
+        "arsenic",
+        "nitrate",
+        "chlorine"
+      ]
     }
   ]
 }
