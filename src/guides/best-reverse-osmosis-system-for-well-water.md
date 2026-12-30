@@ -13,6 +13,8 @@ If your well test shows nitrate or arsenic, start with the **AquaTru Classic ($4
 
 *What changed, December 23, 2026: Aquasana no longer lists the SmartFlow RO, so its row is now the tankless HealthShield that replaced it. That changed the pressure chart, the five-year table and why we'd skip it on a well. The other rows weren't re-checked.*
 
+*Price update, December 30, 2026: the HealthShield's sale ended; it was $1,299.99 on Aquasana's [RO page](https://www.aquasana.com/reverse-osmosis-water-filters/), so its five-year cost is now about $3,050. Other rows weren't re-checked.*
+
 ## What should you test a well for before buying reverse osmosis?
 
 Test for at least coliform bacteria, nitrate, total dissolved solids (TDS) and pH, which is what the [CDC recommends](https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html) once a year, at a state-certified lab. For RO shopping, add hardness, iron, manganese and hydrogen sulfide, and arsenic if your area has it. Your county health department will know. Our guide to [how to test well water](/guides/how-to-test-well-water/) compares state labs and mail-in kits by price and what they cover.
@@ -32,7 +34,7 @@ The table puts the feed-water limits from each maker's manual next to the things
 | [Home Master TMAFC-ERP](https://www.theperfectwater.com/Home-Master-Artesian-Full-Contact-Reverse-Osmosis-Water-Filtration-System.html) | 35 to 95 with the permeate pump | 10 gpg | 0.2 ppm | Tank, permeate pump | No system certification named | About $420 (unit plus pump upgrade) | $79.95 plus a membrane every 3 to 5 years |
 | [APEC ROES-50](https://www.apecwater.com/products/roes-50) | 40 to 85 | Not stated | Not stated | 4 gal tank | No (WQA Gold Seal per the maker; arsenic and nitrate claims not certified) | $230.99 | $54.97 |
 | [APEC RO-PERM](https://homedepot.com/p/APEC-Water-Systems-Ultimate-Premium-Quality-Permeate-Pumped-Under-Sink-RO-Drinking-Water-System-for-Low-Water-Pressure-Home-RO-PERM/206314522) | "Designed for 30 to 50" | Not stated | Not stated | Tank, permeate pump | Not stated | $402.99 at Home Depot | Not found |
-| [Aquasana HealthShield](/go/aquasana-healthshield) | 60 to 125 (data sheet; the manual also prints 15 to 60) | 10 gpg | Not stated | Tankless, built-in pump, needs an outlet | Yes, both, IAPMO under NSF/ANSI 58 per the maker's [data sheet](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw21605fab/PDF/AQ-HSRO800_Performance_Data.pdf); nitrate only at 60 psi or more | $549.99 | $349.97 |
+| [Aquasana HealthShield](/go/aquasana-healthshield) | 60 to 125 (data sheet; the manual also prints 15 to 60) | 10 gpg | Not stated | Tankless, built-in pump, needs an outlet | Yes, both, IAPMO under NSF/ANSI 58 per the maker's [data sheet](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw21605fab/PDF/AQ-HSRO800_Performance_Data.pdf); nitrate only at 60 psi or more | $1,299.99 (Dec 30) | $349.97 |
 | [iSpring RCC7AK](https://www.ispringfilter.com/ispring-6-stage-superb-taste-75-gpd-high-capacity-under-sink-reverse-osmosis-drinking-water-filter-system-with-alkaline-remineralization-nsf-certified) | 45 to 70 | Not clear (manual misprint) | None allowed (warranty) | 3.2 gal tank | No ([NSF listing](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=RCC7AK): TDS only for the base model) | $241.99 | $102.49 |
 | [Express Water ROALK5D](https://www.expresswater.com/products/ro-system-with-alkaline-roalk5d) | 45 to 80 (sister-model manual) | Not stated | Not stated | Tank | No certification named | $209.99 | Not computable |
 | [US Water Aquapurion (nitrate or arsenic version)](https://uswatersystems.com/products/us-water-aquapurion-5-stage-reverse-osmosis-system-with-enhanced-nitrate-removal) | Not stated (rated at 60) | "Softened water preferred" | Not stated | 4.5 gal tank, pump optional | No system certification; extra media stage per the maker | $479.95 ($579.95 with pump) | Not found |
@@ -104,7 +106,7 @@ There's a catch with arsenic on wells. The Water Quality Association's [arsenic 
 
 ## How much does reverse osmosis on a well cost over 5 years?
 
-For the systems with published filter prices, five years runs from about $506 to $2,300, before any pretreatment. We added the price to five years of filters on each maker's schedule:
+For the systems with published filter prices, five years runs from about $506 to $3,050, before any pretreatment. We added the price to five years of filters on each maker's schedule:
 
 | System | Price | Filters × 5 years | 5-year cost |
 |---|---|---|---|
@@ -113,7 +115,7 @@ For the systems with published filter prices, five years runs from about $506 to
 | Home Master TMAFC-ERP | $419.90 | $399.75 | $820 plus one membrane |
 | AquaTru Classic | $475 | $649.15 | $1,124 |
 | Waterdrop G3P600 | $429 | $724.85 | $1,154 |
-| Aquasana HealthShield | $549.99 | $1,749.85 | $2,300 |
+| Aquasana HealthShield | $1,299.99 | $1,749.85 | $3,050 |
 
 The pretreatment can cost more than the RO. If your test says you need an iron filter or softener, budget for it first; the [cost calculator](/water-filter-cost-calculator/) lets you add up any combination.
 
@@ -127,7 +129,7 @@ Pick by your test results, not by stage count.
 - **Low pressure, mostly taste and TDS:** Waterdrop G3P600. It's the only under-sink unit here rated down to 14.5 psi, and its 2:1 ratio is the best stated drain figure in the table. It needs an outlet in the cabinet, and its 7 gpg warranty limit is the strictest on hardness.
 - **Tight budget, decent pressure (40/60 or above):** APEC ROES-50 at about $506 over five years. Below 40 psi, step up to the RO-PERM or add a booster.
 
-We'd skip the Aquasana HealthShield for most wells. It's certified for a lot, but at $349.97 a year in filters ($99.99 every six months plus a $149.99 membrane every year, Aquasana's prices on December 23) it costs about $1,180 more than the AquaTru over five years. Its nitrate certification needs 60 psi, and its arsenic claim depends on chlorine in the feed water that most wells don't have.
+We'd skip the Aquasana HealthShield for most wells. It's certified for a lot, but at $349.97 a year in filters ($99.99 every six months plus a $149.99 membrane every year, Aquasana's prices on December 23) it costs about $1,930 more than the AquaTru over five years at its December 30 price of $1,299.99. Its nitrate certification needs 60 psi, and its arsenic claim depends on chlorine in the feed water that most wells don't have.
 
 ## Who should skip reverse osmosis on a well?
 

@@ -13,6 +13,8 @@ If your well test shows hardness plus clear-water iron under about 7 ppm, buy a 
 
 *What changed (December 16, 2026): GE's performance table gives lower limits for the GXSH40V (8 ppm iron, 110 gpg) than its spec sheet (10 ppm, 125 gpg), so we now show both. The salt math uses GE's own salt-dose figures, and the WHES40 row uses Whirlpool's 2023 manual.*
 
+*Price update, December 30, 2026: Aquasana's sale ended. The SimplySoft 40,000 was $1,698 and the 60,000 $2,298 on [aquasana.com](https://www.aquasana.com/product_detail.php); both rows and the five-year line use those prices. Other prices weren't re-checked.*
+
 ## What should your well test show before you buy a softener?
 
 At minimum: hardness, iron, manganese, pH and hydrogen sulfide, on top of the coliform bacteria, nitrate and TDS the [CDC suggests testing](https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html) every year. Use a state-certified lab; your county health department can point you to one, and our [well testing guide](/guides/how-to-test-well-water/) compares the options.
@@ -32,8 +34,8 @@ Here's the iron limit each maker publishes, next to the other numbers that matte
 | [Whirlpool WHES40](https://www.farmandfleet.com/products/481503-whirlpool-40000-grain-water-softener.html) | 10 ppm | 125 gpg | 3 gpm / 2 gpm | [Listed](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=whirlpool) | $629.99 (Farm and Fleet, in stock Dec 16) |
 | [Morton M34 (MSD34C)](https://www.walmart.com/ip/20575095) | 9 ppm in the manual; 4 ppm on Walmart's listing | 110 gpg | 3 gpm / 2.2 gpm | [Listed](https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044) | $384.21 (Walmart; out of stock) |
 | [SpringWell SS1](https://www.springwellwater.com/product/water-softeners/salt-water-softeners/?afmc=3c) | 3 ppm, per [WaterFilterGuru](https://waterfilterguru.com/best-water-softener-for-well-water/); not on the maker page we read | Not stated | Not stated | Not listed | No base price shown |
-| [Aquasana SimplySoft 40,000](/go/aquasana-simplysoft-40k) | 1 ppm | 200 gpg | Backwash 2.4 gpm | IAPMO, per the maker's data sheet | $679.20 (Aquasana, Dec 16) |
-| [Aquasana SimplySoft 60,000](/go/aquasana-simplysoft-60k) | 1 ppm | 200 gpg | Backwash 3.5 gpm | IAPMO, per the maker's data sheet | $1,149 (Aquasana) |
+| [Aquasana SimplySoft 40,000](/go/aquasana-simplysoft-40k) | 1 ppm | 200 gpg | Backwash 2.4 gpm | IAPMO, per the maker's data sheet | $1,698 (Aquasana, Dec 30; $679.20 on sale Dec 16) |
+| [Aquasana SimplySoft 60,000](/go/aquasana-simplysoft-60k) | 1 ppm | 200 gpg | Backwash 3.5 gpm | IAPMO, per the maker's data sheet | $2,298 (Aquasana, Dec 30) |
 | [US Water Systems Matrixx MXX-100](https://www.uswatersystems.com/products/matrixx-smart-metered-water-softener) | Not stated; US Water says not to rely on a softener for iron | Not stated | Not stated | Not listed (components only) | $1,466.95 (US Water) |
 | [Waterdrop WHR01](https://waterdropfilter.com/products/waterdrop-water-softener-system-for-home) | Not stated | Not stated | Not stated | Not listed | $2,499 |
 
@@ -96,7 +98,7 @@ About $1,280 for the GE GXSH40V before installation, on our example. The math:
 - Household: 4 people at 75 gallons a day, 18 gpg hardness plus 1 ppm iron. Sizing guides add about 3 gpg per ppm of iron ([Angi](https://www.angi.com/articles/what-size-water-softener-do-i-need.htm)), so compensated hardness is 21 gpg and the softener removes 2,299,500 grains a year.
 - Salt: GE rates the GXSH40V at 31,500 grains on 8.7 lb of salt, its middle setting. That's about 635 lb a year: 16 bags at $8.99 from [Ace Hardware](https://www.acehardware.com/p/7036692?x429=true), or **$143 a year**. The lowest setting (11,700 grains on 2.3 lb) cuts it to about $102, but the softener regenerates roughly every other day.
 - 5 years: $569 + 5 × $143 = $1,284. Add a resin cleaner a few times a year if you have iron, and a plumber; we don't have a reliable install price to quote.
-- Aquasana SimplySoft 40,000: $679.20 + 5 × $117 (520 lb of salt at its 4,423 grains per pound) = $1,264, if your iron is within its 1 ppm limit.
+- Aquasana SimplySoft 40,000: $1,698 (its price on December 30; it was $679.20 on sale) + 5 × $117 (520 lb of salt at its 4,423 grains per pound) = $2,283, if your iron is within its 1 ppm limit.
 - Iron filter plus softener: add the filter's price and its power and backwash water. US Water's Matrixx-Hybrid is $2,195 before salt.
 
 On a well there's no water bill for rinsing; if you do pay for water and sewer, see [water softener cost per year](/guides/water-softener-cost-per-year/). For the sizing math behind the 21 gpg, see [what size water softener do I need](/guides/what-size-water-softener-do-i-need/). The [softener size calculator](/water-softener-size-calculator/) redoes it with your own hardness and iron and checks nine NSF-listed softeners and two Aquasana models against their makers' iron limits. The [cost calculator](/water-filter-cost-calculator/) adds up filters for the drinking-water side.

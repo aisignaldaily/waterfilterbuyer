@@ -13,6 +13,8 @@ The best water filter for PFAS is one **certified under NSF/ANSI 53 or NSF/ANSI 
 
 *What changed, December 23, 2026: Aquasana no longer lists the SmartFlow RO, so that row is now the HealthShield RO that replaced it, with PFOA/PFOS listed under NSF/ANSI 53 on its data sheet. The other rows weren't re-checked.*
 
+*Price and rule update, December 30, 2026: Aquasana's sale ended, so the Claryum 3-Stage is $349.99 and the HealthShield RO $1,299.99 on [aquasana.com](https://www.aquasana.com/product_detail.php); their rows, chart bars and five-year totals changed. We also re-read EPA's PFAS page and found no final rule. Other rows weren't re-checked.*
+
 Start with your water, not the filter. Your utility's annual [Consumer Confidence Report](https://www.epa.gov/ccr) (CCR) shows whether PFAS were measured and at what level. On a private well, use a state-certified lab test. Then choose a filter certified for what the report or test shows.
 
 ## What is the best water filter for PFAS?
@@ -28,7 +30,7 @@ The test levels come from the [Washington State Department of Health's PFAS filt
 
 What certification does not show yet. EPA's April 2024 rule set limits of 4.0 ppt each for PFOA and PFOS ([NSF's summary](https://www.nsf.org/knowledge-library/forever-chemicals-advancement-filtration-standards)). EPA says current certifications "do not yet indicate that a filter will remove PFAS down to the levels EPA has now set," and NSF says updates to the standards are in progress. So a certified filter has passed a defined test, but neither the certifier nor we can promise a number at your tap.
 
-Where the EPA rule stands, checked December 16, 2026: the 2024 limits are still in force, with water systems due to meet them by April 2029. In May 2026 EPA proposed two changes. One would let systems apply for two more years, to April 2031, for PFOA and PFOS ([EPA](https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule)). The other would drop the limits for PFHxS, PFNA, GenX chemicals and mixtures of those with PFBS, while keeping 4.0 ppt for PFOA and PFOS ([Federal Register, May 20, 2026](https://www.federalregister.gov/documents/2026/05/20/2026-10085/rescission-of-regulatory-determinations-and-removal-of-related-provisions-for-four-pfas-substances)). Comments closed July 20, 2026. Neither proposal is final: EPA's page, last updated October 8, 2026, lists no final rule. A [Water Online column](https://www.wateronline.com/doc/pfas-drinking-water-regulations-understanding-the-current-state-to-navigate-the-unknown-0001) dated December 11 still calls the 2024 rule "the only enforceable federal PFAS standard for drinking water". Nothing here changes what a filter is certified to reduce. It may change how soon your utility has to act, which is one more reason to read the PFAS lines in your CCR.
+Where the EPA rule stands, checked December 30, 2026: the 2024 limits are still in force, with water systems due to meet them by April 2029. In May 2026 EPA proposed two changes. One would let systems apply for two more years, to April 2031, for PFOA and PFOS ([EPA](https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule)). The other would drop the limits for PFHxS, PFNA, GenX chemicals and mixtures of those with PFBS, while keeping 4.0 ppt for PFOA and PFOS ([Federal Register, May 20, 2026](https://www.federalregister.gov/documents/2026/05/20/2026-10085/rescission-of-regulatory-determinations-and-removal-of-related-provisions-for-four-pfas-substances)). Comments closed July 20, 2026. Neither proposal is final: EPA's [PFAS drinking water page](https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas) listed no final rule when we read it on December 30, and Harvard's [regulatory tracker](https://eelp.law.harvard.edu/tracker/pfas-in-drinking-water/) shows no court ruling since the D.C. Circuit heard the utilities' challenge on September 18. A [Water Online column](https://www.wateronline.com/doc/pfas-drinking-water-regulations-understanding-the-current-state-to-navigate-the-unknown-0001) dated December 11 still calls the 2024 rule "the only enforceable federal PFAS standard for drinking water". Nothing here changes what a filter is certified to reduce. It may change how soon your utility has to act, which is one more reason to read the PFAS lines in your CCR.
 
 ## Best water filters for PFAS compared (12 filters)
 
@@ -37,13 +39,13 @@ Here is how each filter's PFAS claim stands, as of December 11, 2026. "Certifier
 | Filter | Type | PFAS claim | Standard and certifier | Where we saw the claim | Price checked | Filters per year | 5-year cost |
 |---|---|---|---|---|---|---|---|
 | [LARQ Advanced Under Sink](https://www.livelarq.com/home/larq-under-sink-water-filter) | Under-sink, feeds your faucet | Total PFAS | NSF/ANSI 53, NSF | [Certifier listing checked](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=LARQ) | $199 | $198 | $1,189 |
-| [Aquasana Claryum 3-Stage](/go/aquasana-claryum-3-stage) | Under-sink, own faucet | PFOA/PFOS | NSF/ANSI 53, WQA | [Maker states](https://www.aquasana.com/info/aquasana-certified-products-pd.html) | $164.99 | $167.98 | $1,005 |
+| [Aquasana Claryum 3-Stage](/go/aquasana-claryum-3-stage) | Under-sink, own faucet | PFOA/PFOS | NSF/ANSI 53, WQA | [Maker states](https://www.aquasana.com/info/aquasana-certified-products-pd.html) | $349.99 (Dec 30) | $167.98 | $1,190 |
 | [Aquasana Clean Water Machine](https://www.aquasana.com/clean-water-machine) | Countertop dispenser | PFOA/PFOS | NSF/ANSI 53, WQA | Maker states; also on [WA DOH's list](https://doh.wa.gov/sites/default/files/2025-07/331-713.pdf) | $199.99 | $73.49 | $567 |
 | [PUR PLUS pitcher (PPT111)](https://www.pur.com/shop/pitchers/11-cup-pitcher-ppt111/) | Pitcher | Total PFAS (PPF951K filter only) | NSF/ANSI 53, IAPMO | [Maker's data sheet](https://www.pur.com/wp-content/uploads/PUR_PDS_Pitcher_Filters_PPF951K.pdf) | $43.52 | $49.58 | $291 |
 | [ZeroWater 10-cup](https://zerowater.com/products/10-cup-water-filter-pitcher) | Pitcher | PFOA/PFOS | IAPMO (standard not named on the page) | [Maker states](https://zerowater.com/pages/results) | $29.99 | $191.92 | $990 |
 | [AquaTru Carafe](https://aquatru.com/products/carafe-countertop) | Countertop RO | PFOA/PFOS | NSF/ANSI 53, IAPMO | [Maker's data sheet](https://shop.aquatruwater.com/wp-content/uploads/2024/12/AQT_PerfDataSheet_Carafe_10.24_R3_WEB-1.pdf) | $375 | $129.83 | $1,024 |
 | [AquaTru Classic](https://aquatru.com/products/countertop-reverse-osmosis-water-purifier) | Countertop RO | PFOA/PFOS | NSF P473 (legacy), IAPMO | [Maker's data sheet](https://cdn.shopify.com/s/files/1/0549/6556/7706/files/AquaTru_Performance_Data.pdf) | $475 | $129.83 | $1,124 |
-| [Aquasana HealthShield RO](/go/aquasana-healthshield) | Under-sink RO, tankless | PFOA/PFOS | NSF/ANSI 53, IAPMO | [Maker's data sheet](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw21605fab/PDF/AQ-HSRO800_Performance_Data.pdf) | $549.99 (Dec 23) | $349.97 | $2,300 |
+| [Aquasana HealthShield RO](/go/aquasana-healthshield) | Under-sink RO, tankless | PFOA/PFOS | NSF/ANSI 53, IAPMO | [Maker's data sheet](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw21605fab/PDF/AQ-HSRO800_Performance_Data.pdf) | $1,299.99 (Dec 30) | $349.97 | $3,050 |
 | [Epic Smart Shield](https://epicwaterfilters.com/products/epic-smart-shield-under-sink-water-filter-system) | Under-sink, feeds your faucet | Maker-tested only | Not certified for PFAS (certified for lead and others, per the maker) | Maker says "tested to reduce" PFOA 94%, PFOS 98% | $129 | $115 | $704 |
 | [Clearly Filtered pitcher](https://clearlyfiltered.com/products/clean-water-pitcher) | Pitcher | Lab-tested only | Not certified for PFAS (NSF/ANSI 42 for chlorine, per the maker) | Maker cites independent lab tests | $110 | $156 | $890 |
 | [Waterdrop M6CG](https://www.waterdropfilter.com/products/countertop-reverse-osmosis-system) | Countertop RO | Maker-tested only | Not certified for PFAS that we found | Maker cites its own R&D lab | $429 | $69.99 | $779 |
@@ -57,12 +59,12 @@ How to read the table:
 - LARQ's product page calls its claim PFOA/PFOS; the NSF listing names it Total PFAS, the stricter of the two claims. We go by the listing.
 - Every figure is in our [products database](/water-filter-certification-checker/), so the certification checker and this table show the same numbers.
 
-Price check (December 11, 2026): the cheapest filter in the table with a PFAS certification claim was the ZeroWater 10-cup pitcher at $29.99 at Walmart, but its filters made it one of the costlier picks over 5 years. The lowest 5-year cost belonged to the PUR PLUS pitcher ($43.52 at [Walmart](https://www.walmart.com/ip/779699842), with PLUS filters). For under-sink filters, the Aquasana Claryum 3-Stage was $164.99 on [aquasana.com](/go/aquasana-claryum-3-stage) and the LARQ was $199 on [livelarq.com](https://www.livelarq.com/home/larq-under-sink-water-filter). These are the makers' or retailers' own prices; no discount codes.
+Price check (December 11, 2026): the cheapest filter in the table with a PFAS certification claim was the ZeroWater 10-cup pitcher at $29.99 at Walmart, but its filters made it one of the costlier picks over 5 years. The lowest 5-year cost belonged to the PUR PLUS pitcher ($43.52 at [Walmart](https://www.walmart.com/ip/779699842), with PLUS filters). For under-sink filters, the Aquasana Claryum 3-Stage was $164.99 on [aquasana.com](/go/aquasana-claryum-3-stage) (a sale price; $349.99 on December 30) and the LARQ was $199 on [livelarq.com](https://www.livelarq.com/home/larq-under-sink-water-filter). These are the makers' or retailers' own prices; no discount codes.
 
 <figure style="margin:24px 0">
 <svg role="img" aria-labelledby="pfas-chart-t pfas-chart-d" viewBox="0 0 720 324" width="100%" style="max-width:720px;background:#fff;border-radius:12px" xmlns="http://www.w3.org/2000/svg">
 <title id="pfas-chart-t">5-year cost of filters with a PFAS certification claim</title>
-<desc id="pfas-chart-d">Bar chart of purchase price plus 5 years of replacement filters. PUR PLUS pitcher $291; Aquasana Clean Water Machine $567; ZeroWater 10-cup $990; Aquasana Claryum 3-Stage $1,005; AquaTru Carafe $1,024; AquaTru Classic $1,124; LARQ Advanced Under Sink $1,189; Aquasana HealthShield RO $2,300.</desc>
+<desc id="pfas-chart-d">Bar chart of purchase price plus 5 years of replacement filters. PUR PLUS pitcher $291; Aquasana Clean Water Machine $567; ZeroWater 10-cup $990; Aquasana Claryum 3-Stage $1,190; AquaTru Carafe $1,024; AquaTru Classic $1,124; LARQ Advanced Under Sink $1,189; Aquasana HealthShield RO $3,050 (bar cut to fit).</desc>
 <text x="16" y="24" font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#14202B">5-year cost to own: price + 5 years of filters</text>
 <text x="250" y="59" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">PUR PLUS pitcher</text>
 <rect x="260" y="45" width="49" height="20" rx="4" fill="#1F6FA8"/>
@@ -74,8 +76,8 @@ Price check (December 11, 2026): the cheapest filter in the table with a PFAS ce
 <rect x="260" y="113" width="166" height="20" rx="4" fill="#1F6FA8"/>
 <text x="434" y="127" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$990</text>
 <text x="250" y="161" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Aquasana Claryum 3-Stage</text>
-<rect x="260" y="147" width="169" height="20" rx="4" fill="#1F6FA8"/>
-<text x="437" y="161" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,005</text>
+<rect x="260" y="147" width="200" height="20" rx="4" fill="#1F6FA8"/>
+<text x="468" y="161" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,190</text>
 <text x="250" y="195" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">AquaTru Carafe (RO)</text>
 <rect x="260" y="181" width="172" height="20" rx="4" fill="#1F6FA8"/>
 <text x="440" y="195" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,024</text>
@@ -87,14 +89,15 @@ Price check (December 11, 2026): the cheapest filter in the table with a PFAS ce
 <text x="468" y="263" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,189</text>
 <text x="250" y="297" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Aquasana HealthShield RO</text>
 <rect x="260" y="283" width="387" height="20" rx="4" fill="#B5562B"/>
-<text x="655" y="297" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$2,300</text>
+<path d="M590 279 L598 307 M602 279 L610 307" stroke="#fff" stroke-width="4"/>
+<text x="655" y="297" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$3,050</text>
 </svg>
-<figcaption style="font-size:13px;color:var(--muted-2);margin-top:8px">Our chart: price + 5 × yearly filter cost for the 8 filters in the table with a PFAS certification claim, from makers' and retailers' prices checked December 11, 2026 (Aquasana HealthShield December 23). Pitchers assume 20 gallons a month; installation not included.</figcaption>
+<figcaption style="font-size:13px;color:var(--muted-2);margin-top:8px">Our chart: price + 5 × yearly filter cost for the 8 filters in the table with a PFAS certification claim, from makers' and retailers' prices checked December 11, 2026 (Aquasana HealthShield December 23). Pitchers assume 20 gallons a month; installation not included. The Claryum 3-Stage and HealthShield bars use December 30 prices; the HealthShield bar is cut to fit.</figcaption>
 </figure>
 
 ## What is the best under sink water filter for PFAS?
 
-For most kitchens, a certified under-sink carbon filter is the simplest fit: it needs no drain, no power and wastes no water. In our table, the **LARQ Advanced Under Sink** ($199) is the one whose Total PFAS claim we confirmed on NSF's listing; it connects to the cold line and feeds your existing faucet, so no drilling. The Aquasana Claryum 3-Stage ($164.99) lists PFOA/PFOS plus lead, VOCs and microplastics (NSF/ANSI 53 and 401, WQA, per Aquasana) but uses its own faucet.
+For most kitchens, a certified under-sink carbon filter is the simplest fit: it needs no drain, no power and wastes no water. In our table, the **LARQ Advanced Under Sink** ($199) is the one whose Total PFAS claim we confirmed on NSF's listing; it connects to the cold line and feeds your existing faucet, so no drilling. The Aquasana Claryum 3-Stage ($349.99 on December 30) lists PFOA/PFOS plus lead, VOCs and microplastics (NSF/ANSI 53 and 401, WQA, per Aquasana) but uses its own faucet.
 
 Choose under-sink reverse osmosis instead if your report also shows something carbon filters generally aren't certified for, such as nitrate, arsenic or fluoride. The Aquasana HealthShield's data sheet lists PFOA/PFOS under NSF/ANSI 53, and fluoride, nitrate/nitrite and arsenic V under NSF/ANSI 58. RO costs more, needs a drain connection and sends some water down the drain; see [how much water reverse osmosis wastes](/guides/how-much-water-does-reverse-osmosis-waste/). Browse more options in our [under-sink](/under-sink/) and [reverse osmosis](/reverse-osmosis/) sections.
 
@@ -118,7 +121,7 @@ PFAS and fluoride: carbon filters and pitchers generally don't carry a fluoride 
 
 ## Is a whole house water filter for PFAS worth it?
 
-For most homes, no. The SpringWell CF1 and Aquasana Rhino mention PFAS in their marketing, but their certifications cover tank materials or none at all. One whole house unit does carry a PFAS certification now: Aquasana's HealthShield whole house system, WQA certified to NSF/ANSI 53 for five PFAS per its data sheet. Its 165,000-gallon tank costs $3,498, which works out to about $12,800 over five years for four people ([our Aquasana vs SpringWell math](/guides/aquasana-vs-springwell/)). EPA's guidance and certification focus on drinking and cooking water, which a point-of-use filter at the kitchen sink covers for far less. If your utility or well test shows PFAS, ask your state environmental or health agency what it recommends; some states publish their own filter lists.
+For most homes, no. The SpringWell CF1 and Aquasana Rhino mention PFAS in their marketing, but their certifications cover tank materials or none at all. One whole house unit does carry a PFAS certification now: Aquasana's HealthShield whole house system, WQA certified to NSF/ANSI 53 for five PFAS per its data sheet. Its 165,000-gallon tank costs $3,498, which works out to about $15,400 over five years for four people at the $4,198 the system cost on December 30 ([our Aquasana vs SpringWell math](/guides/aquasana-vs-springwell/)). EPA's guidance and certification focus on drinking and cooking water, which a point-of-use filter at the kitchen sink covers for far less. If your utility or well test shows PFAS, ask your state environmental or health agency what it recommends; some states publish their own filter lists.
 
 ## How do you check if a water filter is certified for PFAS?
 
@@ -157,7 +160,7 @@ Not sure what fits? The [water filter finder](/water-filter-finder/) starts from
 
 **What is the best water filter for PFAS?** One certified under NSF/ANSI 53 or 58 to reduce PFOA/PFOS or Total PFAS, with a certifier listing for your exact model and cartridge. In our comparison, the LARQ Advanced Under Sink's Total PFAS claim appeared on NSF's listing; Aquasana, AquaTru, PUR PLUS and ZeroWater list PFAS certifications through WQA or IAPMO, per the makers.
 
-**Did the EPA roll back its PFAS limits for drinking water?** Not as of December 16, 2026. EPA proposed in May 2026 to rescind the limits for four PFAS and to let utilities apply for two more years, to 2031, on PFOA and PFOS, but it hasn't issued a final rule, so the 2024 rule still applies.
+**Did the EPA roll back its PFAS limits for drinking water?** Not as of December 30, 2026. EPA proposed in May 2026 to rescind the limits for four PFAS and to let utilities apply for two more years, to 2031, on PFOA and PFOS, but it hasn't issued a final rule, so the 2024 rule still applies.
 
 **Do any water filters remove PFAS completely?** No certification promises that. Certified filters must reduce test water from 1,500 ppt of PFOA/PFOS to 70 ppt or less, or a 2,160 ppt PFAS mix to 20 ppt or less. EPA says current certifications don't yet show reduction to its 2024 limits of 4 ppt for PFOA and PFOS.
 

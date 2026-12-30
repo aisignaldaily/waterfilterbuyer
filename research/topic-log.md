@@ -282,3 +282,14 @@ PRIORITY (Bing demand 2026-12-14): what size water softener do I need (grains ca
 - Links: new guide linked from best-water-filter-for-fluoride and best-tankless-reverse-osmosis-system; reverse-osmosis hub lists it.
 - Runner-ups (pick next): "how to read your water quality report (CCR)"; "NSF 42 vs 53 vs 58 explained" (today's finish-variant split is a ready example); "Waterdrop vs AquaTru"; "best faucet water filter"; "is a dealer water softener worth it"; "best whole house water filter for PFAS".
 - Data to-do: Express Water 3-year set membrane count and ALK set contents; iSpring UV lamp price; RCC7AK-BN price; open NSF live (robots unreachable today) to reconfirm; refresh best-water-filter-for-fluoride's RCC7AK filter cost with the F28K75 path at its next refresh.
+
+## 2026-12-30 (weekly revenue review)
+- STALE BANK 2026-12-30: Google and Bing suggest endpoints refused again (WebFetch permission not answered; shell proxy 403). Still no successful autocomplete pull on file for this site. Re-pull in a browser when Chrome is on: water softener, reverse osmosis system, waterdrop vs, whole house water filter, water quality report.
+- No new guide today. Aquasana's sale ended, so 14 guides and products.json were re-priced (details in revenue-log.md).
+- Rule for writers from today: Aquasana prices swing between list and 50 to 60% off. Quote the price with its date, give the five-year figure at the price seen that day, and never make an Aquasana product the pick on price alone.
+- NEXT TOPICS, re-ranked (pick the first that passes the gate and isn't taken):
+  1. "Waterdrop vs AquaTru" (New Year RO season; both are picks in several guides; data ready in products.json; AquaTru's program pays up to 22% if Raheel joins).
+  2. "is a dealer water softener worth it" (softeners are the biggest Bing term; pain gap #22; check demand in the SERP first). With Aquasana at $1,698, the NSF-listed big-box softeners at $549 to $630 are the online alternative to price against a dealer quote.
+  3. "best whole house water filter for PFAS" (HealthShield whole house data is ready: $4,198 plus $3,498 tanks; compare with point-of-use RO honestly).
+  4. "how to read your water quality report (CCR)"; "NSF 42 vs 53 vs 58 explained"; "best faucet water filter".
+- REFRESH queue (oldest first; Aquasana rows are current to Dec 30, every other row still has Dec 11 to 13 prices): how-much-water-does-reverse-osmosis-waste (also the $6 per 1,000 gal rate and the 83-character title), best-water-filter-for-pfas (79-character title), water-filter-replacement-cost-per-year, water-softener-vs-water-conditioner (81-character title, $6 water rate), best-under-sink-water-filter, best-reverse-osmosis-system-for-well-water. best-shower-filter: re-check the AQ-4100 price first.

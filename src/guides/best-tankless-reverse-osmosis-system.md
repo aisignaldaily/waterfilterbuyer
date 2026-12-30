@@ -9,9 +9,11 @@ minutes: 11
 ---
 The Waterdrop G3P600 is the tankless reverse osmosis system we'd buy for most kitchens. It's $439, comes to about **$1,070 over five years** at a gallon a day, and it's the only one under $500 whose certification we could read on an actual certificate: IAPMO, NSF/ANSI 58, for TDS, fluoride, cadmium, hexavalent chromium and selenium.
 
-No outlet under the sink? The non-electric Frizzlife M800 costs the least to own, about $720, as long as your house pressure is at least 50 psi. If you need lead and PFAS reduction certified, only the Aquasana HealthShield lists both, and you'll pay roughly twice as much over five years for it.
+No outlet under the sink? The non-electric Frizzlife M800 costs the least to own, about $720, as long as your house pressure is at least 50 psi. If you need lead and PFAS reduction certified, only the Aquasana HealthShield lists both, and you'll pay more than twice as much over five years for it.
 
 *Researched from maker specs, manuals, certificates, prices and owner feedback. We haven't tested these systems ourselves. Checked December 23, 2026, unless a line gives another date.*
+
+*What changed, December 30, 2026: the HealthShield's sale is over. Aquasana's [RO page](https://www.aquasana.com/reverse-osmosis-water-filters/) showed it at $1,299.99 ($1,039.99 with membership), not $549.99, so its row, chart bar and five-year totals went up by $750. The other rows keep their December 23 prices.*
 
 ## Which tankless RO systems are certified, and for what?
 
@@ -26,7 +28,7 @@ Fewer than the boxes suggest. Of the 12 tankless systems we looked at, we could 
 | [Waterdrop G3P600](https://www.waterdropfilter.com/products/waterdrop-reverse-osmosis-water-filtration-system) | $439 | Outlet | 14.5 to 87 psi | TDS, fluoride, cadmium, chromium VI, selenium, NSF/ANSI 58, IAPMO ([certificate WC-13976](https://cdn.shopify.com/s/files/1/0078/6156/7570/files/WC-13976_58_20230318.pdf)) | Lead and others, marked as lab-tested | 1 year |
 | [Frizzlife PD800-TAM4](/go/frizzlife-pd800) | $509.99 | Outlet, 120 W | 20 to 80 psi | None shown. "Tested according to NSF/ANSI 42&53&58" | TDS, PFAS, lead | 1 year |
 | [APEC ROTL-AIO800](https://www.apecwater.com/products/rotl-aio800) | $529.99 | Outlet | 15 to 80 psi | None for reduction. NSF/ANSI 372 is a lead-free materials standard | 800 GPD, no ratio stated | 1 year |
-| [Aquasana HealthShield](/go/aquasana-healthshield) | $549.99 sale, $1,299.99 list | Outlet | 15 to 60 psi and "60 psi or more", both in the manual | Lead, PFOA/PFOS, chloramine (42/53), fluoride, arsenic V, nitrate (58), IAPMO per its [data sheet](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw21605fab/PDF/AQ-HSRO800_Performance_Data.pdf) | Microplastics (401) | 2 years |
+| [Aquasana HealthShield](/go/aquasana-healthshield) | $1,299.99 (Dec 30); $549.99 on sale to Dec 23 | Outlet | 15 to 60 psi and "60 psi or more", both in the manual | Lead, PFOA/PFOS, chloramine (42/53), fluoride, arsenic V, nitrate (58), IAPMO per its [data sheet](https://aquasana.com/on/demandware.static/-/Sites-aquasana-Library/default/dw21605fab/PDF/AQ-HSRO800_Performance_Data.pdf) | Microplastics (401) | 2 years |
 | [iSpring RO1200AK](https://www.ispringfilter.com/products/ispring-ro1200ak-dual-flow-reverse-osmosis-water-filter-1200-gpd-under-sink-tankless-ro-system-ph-alkaline-remineralization-31-pure-to-drain-auto-flush-tds-pfas-reduction-filter-reminder) | $650.99 | Outlet | Not stated | None stated, and not on NSF's iSpring list | PFAS reduction (in the product name) | 1 year |
 | [iSpring RO500AK-BN](https://www.ispringfilter.com/products/ispring-ro500ak-bn-tankless-ro-reverse-osmosis-water-filtration-system-500-gpd-fast-flow-with-natural-ph-alkaline-remineralization-brushed-nickel-faucet-21-pure-to-drain-ratio-white-nsf-certified) | $692.99 | Outlet | Not stated | TDS only, NSF/ANSI 58 ([NSF listing](https://info.nsf.org/Certified/DWTU/Listings.asp?CompanyName=iSpring)) | PFAS, lead, fluoride | 1 year |
 | [Waterdrop G3P800](https://www.waterdropfilter.com/products/tankless-reverse-osmosis-system-wd-g3p800-w-fc-1) | $849 event, $999 list | Outlet | Not stated | As the G3P600, plus barium and radium 226/228 (same certificate) | Lead, heavy metals, "tested by a third-party laboratory" | 1 year |
@@ -38,12 +40,12 @@ The Waterdrop certificate is worth a closer look. One IAPMO document covers the 
 
 ## What does a tankless RO cost over five years?
 
-Between about $720 and $1,850 for most of them, and about $2,070 for the HealthShield even at its sale price. Filters are the bulk of it. Drain water barely shows up, because these units only send a third to a half gallon down the drain for each gallon you drink.
+Between about $720 and $1,850 for most of them, and about $2,820 for the HealthShield at the $1,299.99 it cost on December 30. Filters are the bulk of it. Drain water barely shows up, because these units only send a third to a half gallon down the drain for each gallon you drink.
 
 <figure style="margin:24px 0">
-<svg role="img" aria-labelledby="tl-t tl-d" viewBox="0 0 720 450" width="100%" style="max-width:720px;background:#fff;border-radius:12px" xmlns="http://www.w3.org/2000/svg">
+<svg role="img" aria-labelledby="tl-t tl-d" viewBox="0 0 770 450" width="100%" style="max-width:720px;background:#fff;border-radius:12px" xmlns="http://www.w3.org/2000/svg">
 <title id="tl-t">Five-year cost of nine tankless reverse osmosis systems at one gallon a day</title>
-<desc id="tl-d">Stacked bars, purchase plus replacement filters plus drain water over five years at 1 gallon a day on city water: Frizzlife M800: $290 to buy, $420 filters, $9 drain water, $718 total; Frizzlife PD600-TAM3: $400 to buy, $428 filters, $17 drain water, $845 total; Waterdrop G5P700A: $320 to buy, $560 filters, $17 drain water, $897 total; Waterdrop G3P600: $439 to buy, $610 filters, $17 drain water, $1,066 total; Frizzlife PD800-TAM4: $510 to buy, $596 filters, $17 drain water, $1,123 total; iSpring RO500AK-BN: $693 to buy, $680 filters, $17 drain water, $1,390 total; Waterdrop G3P800: $849 to buy, $670 filters, $11 drain water, $1,530 total; Waterdrop X12: $1,099 to buy, $731 filters, $11 drain water, $1,841 total; Aquasana HealthShield: $550 to buy, $1,500 filters, $19 drain water, $2,069 total.</desc>
+<desc id="tl-d">Stacked bars, purchase plus replacement filters plus drain water over five years at 1 gallon a day on city water: Frizzlife M800: $290 to buy, $420 filters, $9 drain water, $718 total; Frizzlife PD600-TAM3: $400 to buy, $428 filters, $17 drain water, $845 total; Waterdrop G5P700A: $320 to buy, $560 filters, $17 drain water, $897 total; Waterdrop G3P600: $439 to buy, $610 filters, $17 drain water, $1,066 total; Frizzlife PD800-TAM4: $510 to buy, $596 filters, $17 drain water, $1,123 total; iSpring RO500AK-BN: $693 to buy, $680 filters, $17 drain water, $1,390 total; Waterdrop G3P800: $849 to buy, $670 filters, $11 drain water, $1,530 total; Waterdrop X12: $1,099 to buy, $731 filters, $11 drain water, $1,841 total; Aquasana HealthShield: $1,300 to buy, $1,500 filters, $19 drain water, $2,819 total.</desc>
 <style>.l{font:13px system-ui,sans-serif;fill:#1f2933}.s{font:11px system-ui,sans-serif;fill:#52606d}</style>
 <text x="20" y="26" class="l" font-weight="700">Five-year cost at 1 gallon a day, city water and sewer</text>
 <rect x="236" y="42" width="12" height="12" fill="#1d6fa5"/><text x="253" y="52" class="s">Purchase</text><rect x="320" y="42" width="12" height="12" fill="#9fb3c8"/><text x="337" y="52" class="s">Filters</text><rect x="390" y="42" width="12" height="12" fill="#c8702a"/><text x="407" y="52" class="s">Drain water</text>
@@ -87,13 +89,13 @@ Between about $720 and $1,850 for most of them, and about $2,070 for the HealthS
 <rect x="409" y="350" width="115" height="24" fill="#9fb3c8"/>
 <rect x="524" y="350" width="3" height="24" fill="#c8702a"/>
 <text x="534" y="367" class="l">$1,841</text>
-<text x="226" y="400" class="l" text-anchor="end">Aquasana HealthShield</text><text x="226" y="414" class="s" text-anchor="end">outlet, sale price</text>
-<rect x="236" y="390" width="86" height="24" fill="#1d6fa5"/>
-<rect x="322" y="390" width="236" height="24" fill="#9fb3c8"/>
-<rect x="558" y="390" width="3" height="24" fill="#c8702a"/>
-<text x="568" y="407" class="l">$2,069</text>
+<text x="226" y="400" class="l" text-anchor="end">Aquasana HealthShield</text><text x="226" y="414" class="s" text-anchor="end">outlet, Dec 30 price</text>
+<rect x="236" y="390" width="203" height="24" fill="#1d6fa5"/>
+<rect x="439" y="390" width="236" height="24" fill="#9fb3c8"/>
+<rect x="675" y="390" width="3" height="24" fill="#c8702a"/>
+<text x="685" y="407" class="l">$2,819</text>
 </svg>
-<figcaption style="font-size:13px;color:var(--muted-2);margin-top:8px">Our chart from the makers' prices and filter schedules checked December 23, 2026, counting the replacements you'd actually buy in five years, with drain water at EPA's $18.72 per 1,000 gallons. The HealthShield bar uses its $549.99 sale price; at its $1,299.99 list price it would be about $2,820. Express Water, APEC and the iSpring RO1200AK are left out because their filter prices aren't published.</figcaption>
+<figcaption style="font-size:13px;color:var(--muted-2);margin-top:8px">Our chart from the makers' prices and filter schedules checked December 23, 2026, counting the replacements you'd actually buy in five years, with drain water at EPA's $18.72 per 1,000 gallons. The HealthShield bar uses the $1,299.99 on its page December 30; at the $549.99 sale price that ended December 23 it was $2,069. Express Water, APEC and the iSpring RO1200AK are left out because their filter prices aren't published.</figcaption>
 </figure>
 
 | System | Buy | Filters in 5 years | Drain water | 5 years, 1 gal/day | 5 years, 2 gal/day | Well and septic, 1 gal/day |
@@ -106,7 +108,7 @@ Between about $720 and $1,850 for most of them, and about $2,070 for the HealthS
 | iSpring RO500AK-BN | $692.99 | $680 | $17 | $1,390 | $1,407 | $1,373 |
 | Waterdrop G3P800 | $849 | $670 | $11 | $1,530 | $1,541 | $1,519 |
 | Waterdrop X12 | $1,099 | $731 | $11 | $1,841 | $1,852 | $1,830 |
-| Aquasana HealthShield | $549.99 | $1,500 | $19 | $2,069 | $2,288 | $2,050 |
+| Aquasana HealthShield | $1,299.99 | $1,500 | $19 | $2,819 | $3,038 | $2,800 |
 
 Here's how we got there:
 
@@ -117,7 +119,7 @@ Here's how we got there:
 - Electricity is left out. Frizzlife's PD800 manual rates it at 120 W, and a gallon a day is a few minutes of pumping, so it's a dollar or two a year.
 - For the RO500AK we used two of iSpring's [$339.99 two-year packs](https://www.ispringfilter.com/ispring-f7-ro500ak-2-year-replacement-filter-pack-for-ro500ak-tankless-reverse-osmosis-water-filtration-system_10192) (price from December 17).
 
-The HealthShield's list price is $1,299.99. Aquasana's sale ran through December 23, and at full price its five-year total would be about $2,820. Check the price on the day you buy.
+The HealthShield was $549.99 on a sale that ran through December 23, which made it $2,069 over five years. Aquasana discounts often, so check the price on the day you buy.
 
 Plug your own water rate and usage into the [water filter cost calculator](/water-filter-cost-calculator/) to see your number.
 
@@ -167,7 +169,7 @@ Check cabinet height. The Frizzlife M800 is 19.7 inches tall, and most others ru
 
 Before you choose, read your utility's [Consumer Confidence Report](https://www.epa.gov/ccr), or get a certified lab test if you're on a well. Then match the contaminants to a certification with our [certification checker](/water-filter-certification-checker/), or let the [water filter finder](/water-filter-finder/) narrow it down.
 
-**Price check (December 23, 2026):** the lowest prices we found were all on the makers' own sites: Frizzlife M800 $289.99 (list $329.99), Waterdrop G3P600 $439 (event price; regular $539), Aquasana HealthShield $549.99 on a sale Aquasana said ended December 23. Frizzlife and Waterdrop also showed checkout codes on their pages; we haven't tested whether they stack with the sale prices.
+**Price check (December 23, 2026):** the lowest prices we found were all on the makers' own sites: Frizzlife M800 $289.99 (list $329.99), Waterdrop G3P600 $439 (event price; regular $539), Aquasana HealthShield $549.99 on a sale Aquasana said ended December 23. Frizzlife and Waterdrop also showed checkout codes on their pages; we haven't tested whether they stack with the sale prices. Update, December 30: the HealthShield was $1,299.99 on Aquasana's site, $1,039.99 with its Water for Life membership.
 
 ## What we couldn't verify
 
@@ -180,7 +182,7 @@ Before you choose, read your utility's [Consumer Confidence Report](https://www.
 
 ## FAQ
 
-**What is the best tankless reverse osmosis system?** For most homes, the Waterdrop G3P600: it's $439, about $1,070 over five years, and certified through IAPMO for TDS and fluoride. The HealthShield has the widest certified list but costs about twice as much to own.
+**What is the best tankless reverse osmosis system?** For most homes, the Waterdrop G3P600: it's $439, about $1,070 over five years, and certified through IAPMO for TDS and fluoride. The HealthShield has the widest certified list but costs more than twice as much to own.
 
 **Are tankless RO systems worth it?** Yes, if you're short on cabinet space or pour big batches. If not, a tank system usually costs less over five years.
 

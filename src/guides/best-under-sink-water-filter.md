@@ -7,9 +7,11 @@ date: 2026-12-13
 updated: 2026-12-13
 minutes: 10
 ---
-For most homes on city water, get the **Aquasana Claryum Direct Connect ($124.99 on sale)**. It connects to your existing faucet line with no drilling, flows 1.5 gallons a minute, and its IAPMO listings cover lead and PFOA/PFOS under NSF/ANSI 53 plus chloramine and microplastics. The catch is the filter: $183.98 a year. If you only want chlorine taste gone, the Waterdrop 15UA costs about $150 over five years, but it's certified for chlorine taste and odor and nothing else, so don't buy it for lead.
+For most homes on city water, get the **Aquasana Claryum Direct Connect ($249.99)**. It connects to your existing faucet line with no drilling, flows 1.5 gallons a minute, and its IAPMO listings cover lead and PFOA/PFOS under NSF/ANSI 53 plus chloramine and microplastics. The catch is the filter: $183.98 a year. If you only want chlorine taste gone, the Waterdrop 15UA costs about $150 over five years, but it's certified for chlorine taste and odor and nothing else, so don't buy it for lead.
 
 *Researched from maker specs, certification listings, prices and owner feedback. We haven't tested these filters ourselves. Prices were checked December 11 to 13, 2026.*
+
+*What changed, December 30, 2026: Aquasana's sale ended. The Claryum Direct Connect was $249.99 on [its page](https://aquasana.com/drinking-water-filter-systems/claryum-flash) (it was $124.99 on December 13) and the Claryum 3-Stage $349.99 on [aquasana.com](https://www.aquasana.com/product_detail.php). Their rows, the chart and the five-year totals now use those prices; the Direct Connect is still our pick because of its listing, not its price. Other rows weren't re-checked.*
 
 ## What is the best under sink water filter without reverse osmosis?
 
@@ -23,11 +25,11 @@ Here's what each filter's certification covers, kept apart from what the maker s
 
 | Filter | Install | Flow | Certified to reduce | Status | Price | Filters per year | 5-year cost |
 |---|---|---|---|---|---|---|---|
-| [Aquasana Claryum Direct Connect](https://aquasana.com/drinking-water-filter-systems/claryum-flash) | Existing faucet, no drilling | 1.5 GPM | Lead, PFOA/PFOS, VOCs, cysts (NSF/ANSI 53); chlorine, chloramine (42); microplastics (401). IAPMO | Listing seen ([files via TapWaterData](https://www.tapwaterdata.com/filters/brand/aquasana/claryum-direct-connect)) | $124.99 sale, $249.99 regular | $183.98 | $1,045 |
+| [Aquasana Claryum Direct Connect](https://aquasana.com/drinking-water-filter-systems/claryum-flash) | Existing faucet, no drilling | 1.5 GPM | Lead, PFOA/PFOS, VOCs, cysts (NSF/ANSI 53); chlorine, chloramine (42); microplastics (401). IAPMO | Listing seen ([files via TapWaterData](https://www.tapwaterdata.com/filters/brand/aquasana/claryum-direct-connect)) | $249.99 (Dec 30); $124.99 on sale Dec 13 | $183.98 | $1,170 |
 | [LARQ Under Sink](https://www.livelarq.com/home/larq-under-sink-water-filter) | Existing faucet, no drilling | 1.06 GPM | Total PFAS (53); chlorine, taste and odor (42). NSF. Not lead | Listing seen ([NSF](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=LARQ), Dec 11) | $199 | $198 | $1,189 |
 | [Multipure Aquaversa](https://www.multipure.com/under-sink-water-filter/) | Own faucet, needs a hole | 0.75 GPM | Lead, VOCs, cysts, mercury (53); chlorine, chloramine (42); microplastics (401). NSF. Not PFAS | Listing seen ([NSF](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=Aquaversa), Dec 13) | From $550 | $95 (one CB6 a year) | $1,025 |
 | [3M Aqua-Pure AP-DWS1000](https://homedepot.com/p/3M-Aqua-Pure-Under-Sink-Dedicated-Faucet-Water-Filtration-System-AP-DWS1000-1-Per-Case-AP-DWS1000/100027578) | Own faucet, needs a hole | 0.6 GPM | Lead, VOCs, cysts (53); chlorine taste and odor (42); microplastics (401). NSF. Not chloramine or PFAS | Listing seen ([NSF](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=AP-DWS1000), Dec 13) | $470.29 at Home Depot | Not found | Not computable |
-| [Aquasana Claryum 3-Stage](/go/aquasana-claryum-3-stage) | Own faucet, needs a hole | 0.5 to 0.72 GPM | Lead, PFOA/PFOS, VOCs (53); chloramine (42); microplastics (401). WQA | Maker states | $164.99 sale ($199.99 at [Home Depot](https://www.homedepot.com/p/338986390)) | $167.98 | $1,005 |
+| [Aquasana Claryum 3-Stage](/go/aquasana-claryum-3-stage) | Own faucet, needs a hole | 0.5 to 0.72 GPM | Lead, PFOA/PFOS, VOCs (53); chloramine (42); microplastics (401). WQA | Maker states | $349.99 (Dec 30); $199.99 at [Home Depot](https://www.homedepot.com/p/338986390) on Dec 13 | $167.98 | $1,190 |
 | [A.O. Smith AO-US-200](https://www.aosmith.com/diy-water-treatment/drinking-water/ao-us-200-two-stage-water-filter/AO-US-200.html) | Own faucet, needs a hole | Not stated | Lead, microplastics (53, 401). WQA | Maker states | $139.99 list | $167.98 | $980 |
 | [Epic Smart Shield](https://epicwaterfilters.com/products/epic-smart-shield-under-sink-water-filter-system) | Existing faucet, no drilling | 1.25 GPM | Lead, cysts, VOCs (53); chloramine (42); 401. IAPMO. PFOA/PFOS by the maker's own tests | Maker states | $129 | $115 | $704 |
 | [Frizzlife SK99-NEW](/go/frizzlife-sk99) | Existing faucet, no drilling | Up to 2.0 GPM (maker) | Lead, chloramine, VOCs (42, 53). IAPMO. No PFAS claim | Maker states | $106.99 sale | $49.99 | $357 |
@@ -37,12 +39,12 @@ Here's what each filter's certification covers, kept apart from what the maker s
 
 The 5-year cost is the price plus five years of filters on each maker's time schedule; the cartridge prices behind each figure are in our [replacement cost guide](/guides/water-filter-replacement-cost-per-year/). Heavy users may hit a gallon limit sooner: the Claryum Direct Connect is rated 784 gallons and the Aquaversa CB6 750.
 
-**Price check (December 13, 2026):** the Claryum Direct Connect was $124.99, half its $249.99 list price, on [Aquasana's site](https://aquasana.com/drinking-water-filter-systems/claryum-flash) and the same at [Walmart](https://www.walmart.com/ip/926319183) sold by Aquasana. The cheapest system overall was the Waterdrop 10UA at $39.99 on Waterdrop's site (checked December 11), and the 15UA was $69.99 today.
+**Price check (December 13, 2026):** the Claryum Direct Connect was $124.99, half its $249.99 list price, on [Aquasana's site](https://aquasana.com/drinking-water-filter-systems/claryum-flash) and the same at [Walmart](https://www.walmart.com/ip/926319183) sold by Aquasana. The cheapest system overall was the Waterdrop 10UA at $39.99 on Waterdrop's site (checked December 11), and the 15UA was $69.99 today. Update, December 30: Aquasana's own price for the Direct Connect was back to $249.99, or $199.99 with its Water for Life membership.
 
 <figure style="margin:24px 0">
 <svg role="img" aria-labelledby="us-t us-d" viewBox="0 0 720 372" width="100%" style="max-width:720px;background:#fff;border-radius:12px" xmlns="http://www.w3.org/2000/svg">
 <title id="us-t">Five-year cost of 9 under sink water filters, by what their certification covers</title>
-<desc id="us-d">Bar chart of purchase price plus five years of replacement filters. Waterdrop 15UA $150, chlorine taste only, listing seen. Waterdrop 10UA $195, chlorine taste only, listing seen. Frizzlife SK99-NEW $357, maker states. Epic Smart Shield $704, maker states. A.O. Smith AO-US-200 $980, maker states. Aquasana Claryum 3-Stage $1,005, maker states. Multipure Aquaversa $1,025, lead but not PFAS, listing seen. Aquasana Claryum Direct Connect $1,045, lead and PFOA/PFOS, listing seen. LARQ Under Sink $1,189, PFAS but not lead, listing seen.</desc>
+<desc id="us-d">Bar chart of purchase price plus five years of replacement filters. Waterdrop 15UA $150, chlorine taste only, listing seen. Waterdrop 10UA $195, chlorine taste only, listing seen. Frizzlife SK99-NEW $357, maker states. Epic Smart Shield $704, maker states. A.O. Smith AO-US-200 $980, maker states. Aquasana Claryum 3-Stage $1,190, maker states. Multipure Aquaversa $1,025, lead but not PFAS, listing seen. Aquasana Claryum Direct Connect $1,170, lead and PFOA/PFOS, listing seen. LARQ Under Sink $1,189, PFAS but not lead, listing seen.</desc>
 <text x="16" y="24" font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#14202B">5-year cost: purchase + 5 years of filters</text>
 <rect x="300" y="36" width="12" height="12" fill="#1F6FA8"/><text x="318" y="47" font-family="Inter,sans-serif" font-size="12" fill="#1F2E3B">certifier's listing seen</text>
 <rect x="470" y="36" width="12" height="12" fill="#B5562B"/><text x="488" y="47" font-family="Inter,sans-serif" font-size="12" fill="#1F2E3B">maker states only</text>
@@ -62,14 +64,14 @@ The 5-year cost is the price plus five years of filters on each maker's time sch
 <rect x="300" y="191" width="247" height="19" rx="4" fill="#B5562B"/>
 <text x="555" y="204" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$980</text>
 <text x="290" y="236" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Aquasana Claryum 3-Stage</text>
-<rect x="300" y="223" width="254" height="19" rx="4" fill="#B5562B"/>
-<text x="562" y="236" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,005</text>
+<rect x="300" y="223" width="300" height="19" rx="4" fill="#B5562B"/>
+<text x="608" y="236" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,190</text>
 <text x="290" y="268" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Multipure Aquaversa</text>
 <rect x="300" y="255" width="259" height="19" rx="4" fill="#1F6FA8"/>
 <text x="567" y="268" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,025 · lead, not PFAS</text>
 <text x="290" y="300" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Claryum Direct Connect</text>
-<rect x="300" y="287" width="264" height="19" rx="4" fill="#1F6FA8"/>
-<text x="572" y="300" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,045 · lead + PFAS</text>
+<rect x="300" y="287" width="295" height="19" rx="4" fill="#1F6FA8"/>
+<text x="603" y="300" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,170 · lead + PFAS</text>
 <text x="290" y="332" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">LARQ Under Sink</text>
 <rect x="300" y="319" width="300" height="19" rx="4" fill="#1F6FA8"/>
 <text x="608" y="332" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,189 · PFAS, not lead</text>
@@ -119,7 +121,7 @@ Match it to your water report and your sink.
 
 **Just chlorine taste:** Waterdrop 15UA. About $150 for five years, and it's honestly certified for exactly that.
 
-We'd skip the in-between filters whose broad claims we couldn't match to a listing, unless the maker shows you one. The Epic Smart Shield, for example, comes out about $340 cheaper than the Claryum Direct Connect over five years, but its PFOA/PFOS figures come from Epic's own tests.
+We'd skip the in-between filters whose broad claims we couldn't match to a listing, unless the maker shows you one. The Epic Smart Shield, for example, comes out about $470 cheaper than the Claryum Direct Connect over five years, but its PFOA/PFOS figures come from Epic's own tests.
 
 ## Who should skip an under sink filter?
 

@@ -111,7 +111,7 @@ The Rheem RHS42 at $549 is the one we'd start with: it's on NSF's NSF/ANSI 44 li
 | [WaterBoss 900](https://www.homedepot.com/p/320467051) | $540.54 (Home Depot, Dec 16 copy) | [Listed](https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044) | 90 gpg / 10 ppm | 7.5 gpm | $1,176 |
 | [Rheem RHS42](https://www.homedepot.com/p/Rheem-Preferred-Plus-42-000-Grain-Water-Softener-RHS42/314448288) | $549 (Home Depot, Dec 16 copy) | [Listed](https://info.nsf.org/Certified/dwtu/listings.asp?Standard=044) | 140 gpg / 11 ppm | 9.9 gpm | $1,294 |
 | [Whirlpool WHES40](https://www.farmandfleet.com/products/481503-whirlpool-40000-grain-water-softener.html) | $629.99 (Farm and Fleet) | [Listed](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=whirlpool) | 125 gpg / 10 ppm | 7.6 gpm | $1,445 |
-| [Aquasana SimplySoft 40,000](/go/aquasana-simplysoft-40k) | $679.20, MSRP $1,698 (Aquasana) | Maker says IAPMO; listing not opened | 200 gpg / 1 ppm | 11 gpm | $1,084 plus water (water use not published) |
+| [Aquasana SimplySoft 40,000](/go/aquasana-simplysoft-40k) | $1,698 (Aquasana, Dec 30; $679.20 on sale Dec 22) | Maker says IAPMO; listing not opened | 200 gpg / 1 ppm | 11 gpm | $2,103 plus water (water use not published) |
 | [Fleck 5600SXT 35,000](https://uswatersystems.com/products/fleck-5600-sxt-metered-water-softener-5600sxt) | $876 (US Water Systems) | None stated | Not stated | 10 gpm | Not enough data |
 | [US Water Matrixx MXX-100](https://www.uswatersystems.com/products/matrixx-smart-metered-water-softener) | $1,466.95 (US Water Systems) | Components only, per the maker | Not stated | 10 gpm | Not enough data |
 
@@ -119,7 +119,7 @@ Running costs come from each maker's salt and water figures at its lowest rated 
 
 Pick the Aquasana only if your water is very hard (its 200 gpg limit is the highest here) and iron-free, since it allows just 1 ppm. On a well, read our [well water softener guide](/guides/best-water-softener-for-well-water/) first; iron changes the pick. And size it before you buy: the [sizing guide](/guides/what-size-water-softener-do-i-need/) explains why a "40,000-grain" unit gives about 17,000 grains at its efficient setting.
 
-**Price check (December 22, 2026):** the cheapest in-stock NSF-listed softener we found was the Rheem RHS42 at $549 at Home Depot (Dec 16 copy of the page; stock not shown), then the Whirlpool WHES40 at $629.99 at Farm and Fleet, listed in stock. The Morton units were cheaper but out of stock at Walmart. Aquasana's $679.20 is its own sale price. No codes.
+**Price check (December 22, 2026):** the cheapest in-stock NSF-listed softener we found was the Rheem RHS42 at $549 at Home Depot (Dec 16 copy of the page; stock not shown), then the Whirlpool WHES40 at $629.99 at Farm and Fleet, listed in stock. The Morton units were cheaper but out of stock at Walmart. Aquasana's $679.20 was its own sale price; on December 30 the SimplySoft 40,000 was back at $1,698 on [aquasana.com](/go/aquasana-simplysoft-40k). No codes.
 
 ## Is a dealer softener worth $3,000 to $10,000?
 

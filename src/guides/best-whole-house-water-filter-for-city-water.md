@@ -15,6 +15,8 @@ And don't buy any of these for lead or PFAS. That's a job for a certified filter
 
 *Researched from certification listings, manuals, prices and owner feedback. We haven't tested these filters ourselves. Checked December 18, 2026, unless a line gives another date.*
 
+*Price update, December 30, 2026: Aquasana's sale ended, so the Rhino rows now show both the December 18 sale price and the December 30 list price. Nothing else was re-checked.*
+
 ## Does your city use chlorine or chloramine?
 
 Look in your utility's annual water quality report, called a [Consumer Confidence Report](https://www.epa.gov/ccr), or call and ask. [CDC says](https://cdc.gov/drinking-water/about/about-water-disinfection-with-chlorine-and-chloramine.html) the report shows which disinfectant is used and at what level. More than [one in five Americans](https://www.epa.gov/node/121941) gets water treated with chloramine, so it's not a rare case.
@@ -33,8 +35,8 @@ Three of the 10 below are on NSF's list for chlorine reduction: the A. O. Smith,
 | [3M Aqua-Pure AP903](https://freshwatersystems.com/collections/whole-house-water-filter-systems/products/3m-aqua-pure-ap903-high-flow-sqc-cto-sediment-carbon-filter-system) | Certified, [NSF list](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=AP903) | No claim found | 10 GPM certified, 20 advertised | $295.61 cartridge at 100,000 gal | $446.07 |
 | [Whirlpool WHELJ1](https://www.lowes.com/pd/Whirlpool-Whole-House-Complete-Filtration-System/1082883) | Certified, [NSF list](https://info.nsf.org/Certified/DWTU/Listings.asp?TradeName=whirlpool) | Not in the manual | 6 GPM certified, 9.6 advertised | No cartridges; 570,000 gal at 2 ppm chlorine | Not found |
 | [Kind E-1000](/go/kindwater-e1000) | Claimed. WQA Gold Seal covers materials | Claimed | 15 GPM advertised | $144.99 to $170.57 set, 6 to 12 months | $999.98 |
-| [Aquasana Rhino](https://www.aquasana.com/whole-house-water-filters/300k-gallon-rhino) | Tested to 97%, not certified | Not designed for it | 7 GPM rated | $73.49 of filters every 6 months, tank at 1,000,000 gal | $799.20 sale |
-| [Aquasana Rhino Chloramines](https://aquasana.com/whole-house-water-filters/rhino-chloramines-WH_1011_M.html) | Tested to 97%, not certified | Tested to 83%, not certified | 7 GPM rated | $73.49 of filters every 6 months, tank at 1,000,000 gal | $1,119.20 sale |
+| [Aquasana Rhino](https://www.aquasana.com/whole-house-water-filters/300k-gallon-rhino) | Tested to 97%, not certified | Not designed for it | 7 GPM rated | $73.49 of filters every 6 months, tank at 1,000,000 gal | $1,998 (Dec 30); $799.20 on sale Dec 18 |
+| [Aquasana Rhino Chloramines](https://aquasana.com/whole-house-water-filters/rhino-chloramines-WH_1011_M.html) | Tested to 97%, not certified | Tested to 83%, not certified | 7 GPM rated | $73.49 of filters every 6 months, tank at 1,000,000 gal | $2,798 (Dec 30); $1,119.20 on sale Dec 18 |
 | [SpringWell CF1](https://springwellwater.com/product/water-filters/whole-house-water-filters) | Claimed; [no listing found](https://www.tapwaterdata.com/filters/brand/springwell/cf1) | Claimed | 9 GPM advertised | About $20 sediment filter every 8 to 9 months, media at 1,000,000 gal | About [$1,144](https://qualitywaterlab.com/faq/whole-house-cartridge-filter-vs-media-tank-five-year-cost/) |
 | [iSpring WGB32B](https://zoro.com/ispring-3stage-whole-house-water-filtration-system-wgb32b/i/G807019271) | Claimed up to 99% | Not on this version; the KSNC's carbon was [SGS-tested](https://www.lowes.com/pd/-/5018810299) | 15 GPM advertised | $128.99 set at 100,000 gal | $454.99 |
 | [Express Water WH300SCKS](https://www.expresswater.com/products/heavy-metal-whole-house) | Claimed, no test cited | Claimed, no test cited | 15 GPM advertised | $142.15 set at 100,000 gal | $547.99 |
@@ -46,7 +48,7 @@ You'll also still see the Pentair (Pelican) PC600 recommended in roundups. It di
 
 ## What does a whole house water filter cost over five years?
 
-From about $627 to $2,015 for a family of four, before any plumber. The surprise is which ones land at the top: it's the cartridges, not the big tanks.
+From about $627 to $2,015 for a family of four, before any plumber, if you catch the Aquasana tanks on sale. At their December 30 list prices the two Rhinos run $2,659 and $3,459. The surprise is which ones land at the top: it's the cartridges, not the big tanks.
 
 | Filter | Price | 5 years, four people | 5 years, two people |
 |---|---|---|---|
@@ -55,10 +57,12 @@ From about $627 to $2,015 for a family of four, before any plumber. The surprise
 | iSpring WGB32B | $454.99 | $1,100 | $971 |
 | Express Water WH300SCKS | $547.99 | $1,259 | $1,117 |
 | SpringWell CF1 | $1,144 | $1,284 | $1,284 |
-| Aquasana Rhino | $799.20 | $1,461 | $1,461 |
-| Aquasana Rhino Chloramines | $1,119.20 | $1,781 | $1,781 |
+| Aquasana Rhino, Dec 18 sale price | $799.20 | $1,461 | $1,461 |
+| Aquasana Rhino Chloramines, Dec 18 sale price | $1,119.20 | $1,781 | $1,781 |
 | 3M Aqua-Pure AP903 | $446.07 | $1,924 | $1,629 |
 | Kind E-1000 | $999.98 | $2,015 | $1,580 |
+| Aquasana Rhino, Dec 30 list price | $1,998 | $2,659 | $2,659 |
+| Aquasana Rhino Chloramines, Dec 30 list price | $2,798 | $3,459 | $3,459 |
 
 A "one-year" cartridge often isn't one. [EPA puts home use](https://www.epa.gov/watersense/statistics-and-facts) at 82 gallons per person a day, so four people run about 120,000 gallons through the main in a year. A 100,000-gallon cartridge is done in 10 months. The Kind set, which [Quality Water Lab](https://qualitywaterlab.com/whole-house/evo-e-1000-review) lists at about 80,000 gallons, lasts eight.
 
@@ -131,7 +135,7 @@ The 3M AP903 if you want the certification, and accept about $296 a cartridge. I
 
 ### Chloramine
 
-The Aquasana Rhino Chloramines is where we'd look first, because Aquasana at least gives a number, 83%, and the standard it tested to. That's a test, not a certification. Or skip the whole house idea and put a filter certified for chloramine under the sink, for about a tenth of the money: our pick there, the [Claryum Direct Connect](/guides/best-under-sink-water-filter/), is $124.99.
+The Aquasana Rhino Chloramines is where we'd look first, because Aquasana at least gives a number, 83%, and the standard it tested to. That's a test, not a certification. Or skip the whole house idea and put a filter certified for chloramine under the sink, for about a tenth of the money: our pick there, the [Claryum Direct Connect](/guides/best-under-sink-water-filter/), is $249.99 at list and was $124.99 on sale in mid-December.
 
 ### You hate cartridges and have a drain and an outlet nearby
 
@@ -141,7 +145,7 @@ The Whirlpool WHELJ1. It rinses itself every 14 days. Its manual gives 82.8% ave
 
 The Kind E-1000 at $999.98, unless you need its size. It's a plain two-cartridge setup, its chlorine claim isn't certified, and it ends up the most expensive here. Check the price first, though: [Quality Water Lab](https://qualitywaterlab.com/whole-house/evo-e-1000-review) listed it at about $770 this month.
 
-**Price check (December 18, 2026):** the lowest price we found on the A. O. Smith was $349.99 at [Home Depot](https://www.homedepot.com/p/A-O-Smith-Whole-House-Water-Filtration-System-Reduces-96-9-of-Chlorine-Test-and-Odor-AO-WH-FILTER/333686683), on a page copy from December 14. [Walmart](https://www.walmart.com/ip/5329705686) has it at $399.99. Aquasana's prices are holiday sale prices. Express Water takes 25% off at checkout through December 31.
+**Price check (December 18, 2026):** the lowest price we found on the A. O. Smith was $349.99 at [Home Depot](https://www.homedepot.com/p/A-O-Smith-Whole-House-Water-Filtration-System-Reduces-96-9-of-Chlorine-Test-and-Odor-AO-WH-FILTER/333686683), on a page copy from December 14. [Walmart](https://www.walmart.com/ip/5329705686) has it at $399.99. Aquasana's December 18 prices were holiday sale prices; by December 30 its [whole house page](https://aquasana.com/whole-house-water-filters) showed the Rhino at $1,998 and the Rhino Chloramines at $2,798 with no sale banner. Express Water takes 25% off at checkout through December 31.
 
 ## Do you need a whole house filter at all?
 
@@ -149,7 +153,7 @@ Not if your only complaint is how the tap water tastes. A whole house filter mak
 
 Skip it if:
 
-- You want lead or PFAS reduced. None of these is certified for either. Get an [under-sink filter certified for both](/guides/best-under-sink-water-filter/), like the Claryum Direct Connect at $124.99.
+- You want lead or PFAS reduced. None of these is certified for either. Get an [under-sink filter certified for both](/guides/best-under-sink-water-filter/), like the Claryum Direct Connect ($249.99 on December 30).
 - You have hard water. Spots and scale need a softener. We explain the difference in [softener vs conditioner](/guides/water-softener-vs-water-conditioner/).
 - It's only the shower. A [certified shower filter](/guides/best-shower-filter/) costs $75 to $100 and takes minutes to fit.
 - You rent. It goes on the main line, so it isn't your call.

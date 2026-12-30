@@ -11,6 +11,8 @@ A **water softener removes hardness**: it swaps the calcium and magnesium in you
 
 *Researched from maker specs, certification claims, prices and owner feedback. We have not tested these systems ourselves. Prices and specs were checked on December 11, 2026.*
 
+*What changed, December 30, 2026: Aquasana's sale ended. On [aquasana.com](https://www.aquasana.com/product_detail.php) the SimplySoft 40,000 was $1,698 (it was $849 on December 11) and the salt-free conditioner $1,758 (was $879). Those two rows, the chart and the price check now use the new prices. The other rows weren't re-checked.*
+
 Test first. Your utility's annual [Consumer Confidence Report](https://www.epa.gov/ccr) (CCR) or a home or lab test gives your hardness, usually in mg/L or grains per gallon (gpg; 1 gpg = 17.1 mg/L). USGS classes water above 120 mg/L (about 7 gpg) as hard and above 180 mg/L (about 10.5 gpg) as very hard ([USGS](https://www.usgs.gov/water-science-school/science/hardness-water)). USGS also notes hardness is "not a health concern, but it can be a nuisance."
 
 ## Water softener vs water conditioner: what's the difference?
@@ -33,11 +35,11 @@ What each maker states, as of December 11, 2026. None of these listings were con
 
 | System | Type | Removes hardness? | Capacity or range (maker) | Service flow | Salt and drain | Certification (maker states) | Price checked | Warranty |
 |---|---|---|---|---|---|---|---|---|
-| [Aquasana SimplySoft 40,000](/go/aquasana-simplysoft-40k) | Salt-based softener, metered | Yes | 40,000 grains; up to 4 bathrooms | 11 GPM | Salt, drain, 12V power; maker says 50% less salt than timer units | NSF/ANSI 44 hardness reduction, IAPMO | $849 | 5/10-year limited |
+| [Aquasana SimplySoft 40,000](/go/aquasana-simplysoft-40k) | Salt-based softener, metered | Yes | 40,000 grains; up to 4 bathrooms | 11 GPM | Salt, drain, 12V power; maker says 50% less salt than timer units | NSF/ANSI 44 hardness reduction, IAPMO | $1,698 (Dec 30) | 5/10-year limited |
 | [US Water Systems Matrixx MXX-100](https://www.uswatersystems.com/products/matrixx-smart-metered-water-softener) | Salt-based softener, metered | Yes | 35,000 grains | 10 GPM | 3 lb salt and 33 gal per regeneration in high-efficiency mode | WQA Gold Seal valve, NSF resin (components, not the system) | $1,194 | Lifetime tank and resin; 10 years valve |
 | [SpringWell SS1](https://www.springwellwater.com/product/water-softeners/salt-water-softeners/) | Salt-based softener | Yes | 32,000 grains; 1-3 bathrooms | 11 GPM | Salt, drain, power; figures not stated | None named | No price shown | Lifetime on covered parts; 5 years electronic head |
 | [Waterdrop WHR01](https://waterdropfilter.com/products/waterdrop-water-softener-system-for-home) | Salt-based softener | Yes | 32,000 / 48,000 / 64,000 grains | Not stated | Salt, drain, power; figures not stated | "NSF-approved materials" (no standard named) | $2,499 | 10 years resin tank; 5 years valve |
-| [Aquasana salt-free conditioner (WH-SFWC-S)](https://aquasana.com/salt-free-water-softeners/whole-house-simplysoft) | Salt-free conditioner | No | 1,000,000 gal or 10 years | 7 GPM | No salt, no drain; pre- and post-filters $146.98/yr | None for scale ("independently tested", no standard named) | $879 | 10-year limited |
+| [Aquasana salt-free conditioner (WH-SFWC-S)](https://aquasana.com/salt-free-water-softeners/whole-house-simplysoft) | Salt-free conditioner | No | 1,000,000 gal or 10 years | 7 GPM | No salt, no drain; pre- and post-filters $146.98/yr | None for scale ("independently tested", no standard named) | $1,758 (Dec 30) | 10-year limited |
 | [SpringWell FutureSoft FS1](https://www.springwellwater.com/product/water-softeners/salt-free-water-softeners/) | Salt-free conditioner | No | Up to 75 gpg; media 5+ years; 1-3 bathrooms | 12 GPM | No salt, no drain; sediment pre-filter | None named ("up to 95%" scale prevention claim) | No price shown | Lifetime against defects |
 | [iSpring ED2000](https://www.supplyhouse.com/iSpring-ED2000-Whole-House-Salt-Free-Electronic-Hard-Water-Descaler) | Electronic descaler | No | Designed for 10-19 gpg; softener advised above 25 gpg | Any pipe | No salt, no drain; plugs in | None named | $181.99 (SupplyHouse) | 1-year money-back |
 
@@ -47,7 +49,7 @@ How to read the table:
 - Scale-reduction percentages for conditioners are the makers' own claims. None of the conditioners here names a DVGW W512 or IAPMO Z601 certification on its page.
 - SpringWell's pages did not show system prices when we checked, so we leave them blank rather than guess.
 
-**Price check (December 11, 2026):** the lowest-priced salt-based softener in the table was the Aquasana SimplySoft 40,000 at $849 on [aquasana.com](/go/aquasana-simplysoft-40k), the only one whose page claims a system-level NSF/ANSI 44 certification. The lowest-priced salt-free option was the iSpring ED2000 descaler at $181.99 at [SupplyHouse](https://www.supplyhouse.com/iSpring-ED2000-Whole-House-Salt-Free-Electronic-Hard-Water-Descaler). Makers' and retailers' own prices; no discount codes.
+**Price check (December 30, 2026):** with Aquasana back at list price ($1,698 for the SimplySoft 40,000 on [aquasana.com](/go/aquasana-simplysoft-40k), against $849 on December 11), the lowest-priced salt-based softener in the table is the US Water Systems Matrixx at $1,194, its December 11 price. The SimplySoft is still the only one whose page claims a system-level NSF/ANSI 44 certification, so it's worth waiting for a sale. The lowest-priced salt-free option was the iSpring ED2000 descaler at $181.99 at [SupplyHouse](https://www.supplyhouse.com/iSpring-ED2000-Whole-House-Salt-Free-Electronic-Hard-Water-Descaler) (December 11). Makers' and retailers' own prices; no discount codes.
 
 ## Do salt-free water conditioners actually work?
 
@@ -84,25 +86,25 @@ Salt prices vary a lot by store and delivery (one online listing we saw was over
 <figure style="margin:24px 0">
 <svg role="img" aria-labelledby="soft-chart-t soft-chart-d" viewBox="0 0 720 222" width="100%" style="max-width:720px;background:#fff;border-radius:12px" xmlns="http://www.w3.org/2000/svg">
 <title id="soft-chart-t">Estimated 5-year cost: price plus running costs</title>
-<desc id="soft-chart-d">Bar chart. iSpring ED2000 descaler $182 plus electricity; Aquasana SimplySoft softener $1,484; Aquasana salt-free conditioner $1,614; US Water Systems Matrixx softener $1,829; Waterdrop WHR01 softener $3,134.</desc>
+<desc id="soft-chart-d">Bar chart. iSpring ED2000 descaler $182 plus electricity; US Water Systems Matrixx softener $1,829; Aquasana SimplySoft softener $2,333; Aquasana salt-free conditioner $2,493; Waterdrop WHR01 softener $3,134.</desc>
 <text x="16" y="24" font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#14202B">Estimated 5-year cost: price + salt, drain water or filters</text>
 <text x="270" y="59" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">iSpring ED2000 descaler</text>
 <rect x="280" y="45" width="21" height="20" rx="4" fill="#8A96A0"/>
 <text x="309" y="59" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$182 + power</text>
-<text x="270" y="93" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Aquasana SimplySoft (softener)</text>
-<rect x="280" y="79" width="166" height="20" rx="4" fill="#1F6FA8"/>
-<text x="454" y="93" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,484</text>
-<text x="270" y="127" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Aquasana salt-free (conditioner)</text>
-<rect x="280" y="113" width="180" height="20" rx="4" fill="#8A96A0"/>
-<text x="468" y="127" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,614</text>
-<text x="270" y="161" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">US Water Matrixx (softener)</text>
-<rect x="280" y="147" width="204" height="20" rx="4" fill="#1F6FA8"/>
-<text x="492" y="161" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,829</text>
+<text x="270" y="93" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">US Water Matrixx (softener)</text>
+<rect x="280" y="79" width="204" height="20" rx="4" fill="#1F6FA8"/>
+<text x="492" y="93" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,829</text>
+<text x="270" y="127" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Aquasana SimplySoft (softener)</text>
+<rect x="280" y="113" width="261" height="20" rx="4" fill="#1F6FA8"/>
+<text x="549" y="127" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$2,333</text>
+<text x="270" y="161" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Aquasana salt-free (conditioner)</text>
+<rect x="280" y="147" width="278" height="20" rx="4" fill="#8A96A0"/>
+<text x="566" y="161" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$2,493</text>
 <text x="270" y="195" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Waterdrop WHR01 (softener)</text>
 <rect x="280" y="181" width="350" height="20" rx="4" fill="#1F6FA8"/>
 <text x="638" y="195" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$3,134</text>
 </svg>
-<figcaption style="font-size:13px;color:var(--muted-2);margin-top:8px">Our chart: price (makers' and retailers' pages, December 11, 2026) + 5 years of running cost. Softeners use our example of $127 a year (15 gpg, 240 gal/day, NSF/ANSI 44 efficiency threshold, $8.99 salt bags, $6 per 1,000 gal); the conditioner uses Aquasana's $146.98 a year in filters. Blue = removes hardness; grey = does not. Installation not included.</figcaption>
+<figcaption style="font-size:13px;color:var(--muted-2);margin-top:8px">Our chart: price (makers' and retailers' pages, December 11, 2026; Aquasana's two from December 30) + 5 years of running cost. Softeners use our example of $127 a year (15 gpg, 240 gal/day, NSF/ANSI 44 efficiency threshold, $8.99 salt bags, $6 per 1,000 gal); the conditioner uses Aquasana's $146.98 a year in filters. Blue = removes hardness; grey = does not. Installation not included.</figcaption>
 </figure>
 
 For your own model and numbers, the [water filter cost calculator](/water-filter-cost-calculator/) adds purchase price and yearly costs over any number of years. If you land on a salt-based softener, the [softener size calculator](/water-softener-size-calculator/) turns your hardness into a grain capacity and salt per year.

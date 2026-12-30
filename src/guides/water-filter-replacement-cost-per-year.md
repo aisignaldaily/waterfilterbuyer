@@ -15,6 +15,8 @@ If you want the lowest running cost and only need chlorine taste handled, a long
 
 *What changed, December 23, 2026: Aquasana no longer lists the SmartFlow RO, so that row is now the HealthShield that replaced it on [Aquasana's RO page](https://www.aquasana.com/reverse-osmosis-water-filters/). The top of the range moved from $310 to $350 a year. The other rows still carry their December 11 and 12 prices.*
 
+*Price update, December 30, 2026: Aquasana's sale ended. The HealthShield RO was $1,299.99 (not $549.99), the Claryum 3-Stage $349.99 and the Rhino $1,998 on [aquasana.com](https://www.aquasana.com/product_detail.php). Yearly filter costs didn't change; the purchase prices and five-year totals for those rows did.*
+
 ## How much do water filter replacements cost per year?
 
 For a pitcher, under-sink or countertop system, plan on $50 to $170 a year for most models, with outliers at both ends. Two things set the number: the cartridge price and how fast you use it up. Filters are rated by months or by gallons, whichever comes first, so a busy kitchen burns through gallon-rated filters well before the calendar says so.
@@ -34,11 +36,11 @@ We used one assumption for every row: **1 gallon a day, 365 gallons a year**, ab
 | [Epic Smart Shield](https://epicwaterfilters.com/products/epic-smart-shield-under-sink-water-filter-system) | Under-sink carbon | $129 | $115 a year / 651 gal | $115.00 | $0.32 | $704 |
 | [AquaTru Classic](https://aquatru.com/products/countertop-reverse-osmosis-water-purifier) | Countertop RO | $475 | 1-year combo $99.85 + RO filter $59.95 every 2 years | $129.83 | $0.36 | $1,124 |
 | [Waterdrop G3P600](https://www.waterdropfilter.com/products/waterdrop-reverse-osmosis-water-filtration-system) | Under-sink RO, tankless | $429 | 1-year set $89.97 + RO $109.99 every 2 years | $144.97 | $0.40 | $1,154 |
-| [Aquasana Claryum 3-Stage](/go/aquasana-claryum-3-stage) | Under-sink carbon | $164.99 | Replacement set $83.99 every 6 months / 600 gal | $167.98 | $0.46 | $1,005 |
+| [Aquasana Claryum 3-Stage](/go/aquasana-claryum-3-stage) | Under-sink carbon | $349.99 (Dec 30) | Replacement set $83.99 every 6 months / 600 gal | $167.98 | $0.46 | $1,190 |
 | [LARQ Under Sink](https://www.livelarq.com/home/larq-under-sink-water-filter) | Under-sink carbon | $199 | $99 every 6 months | $198.00 | $0.54 | $1,189 |
 | [Clearly Filtered pitcher](https://clearlyfiltered.com/products/clean-water-pitcher) | Pitcher | $110 | $65 filter, 100 gal; about 3.7 filters | $237.25 | $0.65 | $1,296 |
 | [ZeroWater 10-cup](https://zerowater.com/products/10-cup-water-filter-pitcher) | Pitcher | $29.99 | 4-pack $59.99 at Target; about 20 gal each; about 18 filters | $273.70 | $0.75 | $1,398 |
-| [Aquasana HealthShield RO](/go/aquasana-healthshield) | Under-sink RO, tankless | $549.99 | [Claryum filter](https://www.aquasana.com/water-filter-replacements/reverse-osmosis-water-filter-replacements/healthshield-reverse-osmosis-claryum-replacement-100401120.html) $99.99 every 6 months / 320 gal + [membrane](https://www.aquasana.com/water-filter-replacements/reverse-osmosis-water-filter-replacements/healthshield-reverse-osmosis-membrane-replacement-100401119.html) $149.99 yearly (Dec 23) | $349.97 | $0.96 | $2,300 |
+| [Aquasana HealthShield RO](/go/aquasana-healthshield) | Under-sink RO, tankless | $1,299.99 (Dec 30) | [Claryum filter](https://www.aquasana.com/water-filter-replacements/reverse-osmosis-water-filter-replacements/healthshield-reverse-osmosis-claryum-replacement-100401120.html) $99.99 every 6 months / 320 gal + [membrane](https://www.aquasana.com/water-filter-replacements/reverse-osmosis-water-filter-replacements/healthshield-reverse-osmosis-membrane-replacement-100401119.html) $149.99 yearly (Dec 23) | $349.97 | $0.96 | $3,050 |
 
 Notes on the table:
 
@@ -51,14 +53,14 @@ Notes on the table:
 
 ## Which water filter is cheapest to own over 5 years?
 
-The Waterdrop 10UA, at about $195 for 5 years, then the Brita Elite pitcher at about $308. Among reverse osmosis systems, the Waterdrop C1S ($504) and APEC ROES-50 ($506) came out cheapest, less than a quarter of the Aquasana HealthShield's $2,300.
+The Waterdrop 10UA, at about $195 for 5 years, then the Brita Elite pitcher at about $308. Among reverse osmosis systems, the Waterdrop C1S ($504) and APEC ROES-50 ($506) came out cheapest, about a sixth of the Aquasana HealthShield's $3,050.
 
 The chart shows why the sticker price misleads. The ZeroWater pitcher costs $29.99 to buy and about $1,368 in filters over 5 years. The APEC costs eight times more up front and still ends up costing a third as much.
 
 <figure style="margin:24px 0">
 <svg role="img" aria-labelledby="fc-t fc-d" viewBox="0 0 720 578" width="100%" style="max-width:720px;background:#fff;border-radius:12px" xmlns="http://www.w3.org/2000/svg">
 <title id="fc-t">5-year cost to own 16 drinking water filters at 1 gallon a day</title>
-<desc id="fc-d">Stacked bar chart of purchase price plus 5 years of replacement filters. Waterdrop 10UA (under-sink): $195 ($40 to buy, $155 in filters); Brita Tahoe Elite (pitcher): $308 ($42 to buy, $266 in filters); PUR PLUS 11-cup (pitcher): $421 ($44 to buy, $377 in filters); Waterdrop C1S (countertop RO): $504 ($209 to buy, $295 in filters); APEC ROES-50 (RO): $506 ($231 to buy, $275 in filters); Aquasana Clean Water Machine: $567 ($200 to buy, $367 in filters); Epic Smart Shield (under-sink): $704 ($129 to buy, $575 in filters); iSpring RCC7AK (RO): $754 ($242 to buy, $512 in filters); Waterdrop M6CG (countertop RO): $779 ($429 to buy, $350 in filters); Aquasana Claryum 3-Stage: $1,005 ($165 to buy, $840 in filters); AquaTru Classic (countertop RO): $1,124 ($475 to buy, $649 in filters); Waterdrop G3P600 (RO): $1,154 ($429 to buy, $725 in filters); LARQ Under Sink: $1,189 ($199 to buy, $990 in filters); Clearly Filtered (pitcher): $1,296 ($110 to buy, $1,186 in filters); ZeroWater 10-cup (pitcher): $1,398 ($30 to buy, $1,368 in filters); Aquasana HealthShield RO: $2,300 ($550 to buy, $1,750 in filters).</desc>
+<desc id="fc-d">Stacked bar chart of purchase price plus 5 years of replacement filters. Waterdrop 10UA (under-sink): $195 ($40 to buy, $155 in filters); Brita Tahoe Elite (pitcher): $308 ($42 to buy, $266 in filters); PUR PLUS 11-cup (pitcher): $421 ($44 to buy, $377 in filters); Waterdrop C1S (countertop RO): $504 ($209 to buy, $295 in filters); APEC ROES-50 (RO): $506 ($231 to buy, $275 in filters); Aquasana Clean Water Machine: $567 ($200 to buy, $367 in filters); Epic Smart Shield (under-sink): $704 ($129 to buy, $575 in filters); iSpring RCC7AK (RO): $754 ($242 to buy, $512 in filters); Waterdrop M6CG (countertop RO): $779 ($429 to buy, $350 in filters); Aquasana Claryum 3-Stage: $1,190 ($350 to buy, $840 in filters); AquaTru Classic (countertop RO): $1,124 ($475 to buy, $649 in filters); Waterdrop G3P600 (RO): $1,154 ($429 to buy, $725 in filters); LARQ Under Sink: $1,189 ($199 to buy, $990 in filters); Clearly Filtered (pitcher): $1,296 ($110 to buy, $1,186 in filters); ZeroWater 10-cup (pitcher): $1,398 ($30 to buy, $1,368 in filters); Aquasana HealthShield RO: $3,050 ($1,300 to buy, $1,750 in filters; bar cut to fit).</desc>
 <text x="16" y="24" font-family="Inter,sans-serif" font-size="14" font-weight="600" fill="#14202B">5-year cost to own at 1 gallon a day: purchase + filters</text>
 <rect x="300" y="34" width="12" height="12" fill="#8A96A0"/><text x="318" y="45" font-family="Inter,sans-serif" font-size="12" fill="#1F2E3B">purchase</text>
 <rect x="390" y="34" width="12" height="12" fill="#1F6FA8"/><text x="408" y="45" font-family="Inter,sans-serif" font-size="12" fill="#1F2E3B">5 years of filters</text>
@@ -99,9 +101,9 @@ The chart shows why the sticker price misleads. The ZeroWater pitcher costs $29.
 <rect x="364" y="300" width="52" height="18" fill="#1F6FA8"/>
 <text x="424" y="313" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$779</text>
 <text x="290" y="343" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Aquasana Claryum 3-Stage</text>
-<rect x="300" y="330" width="25" height="18" fill="#8A96A0"/>
-<rect x="325" y="330" width="126" height="18" fill="#1F6FA8"/>
-<text x="459" y="343" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,005</text>
+<rect x="300" y="330" width="53" height="18" fill="#8A96A0"/>
+<rect x="353" y="330" width="126" height="18" fill="#1F6FA8"/>
+<text x="487" y="343" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,190</text>
 <text x="290" y="373" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">AquaTru Classic (countertop RO)</text>
 <rect x="300" y="360" width="71" height="18" fill="#8A96A0"/>
 <rect x="371" y="360" width="97" height="18" fill="#1F6FA8"/>
@@ -123,11 +125,12 @@ The chart shows why the sticker price misleads. The ZeroWater pitcher costs $29.
 <rect x="304" y="480" width="205" height="18" fill="#1F6FA8"/>
 <text x="517" y="493" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$1,398</text>
 <text x="290" y="523" text-anchor="end" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">Aquasana HealthShield RO</text>
-<rect x="300" y="510" width="82" height="18" fill="#8A96A0"/>
-<rect x="382" y="510" width="262" height="18" fill="#1F6FA8"/>
-<text x="652" y="523" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$2,300</text>
+<rect x="300" y="510" width="147" height="18" fill="#8A96A0"/>
+<rect x="447" y="510" width="197" height="18" fill="#1F6FA8"/>
+<path d="M590 506 L598 532 M602 506 L610 532" stroke="#fff" stroke-width="4"/>
+<text x="652" y="523" font-family="Inter,sans-serif" font-size="12.5" fill="#1F2E3B">$3,050</text>
 </svg>
-<figcaption style="font-size:13px;color:var(--muted-2);margin-top:8px">Our chart: purchase price + 5 × yearly filter cost at 365 gallons a year, using the prices and schedules in the table above (makers' and retailers' pages, checked December 11 and 12, 2026; Aquasana HealthShield on December 23). Water bills, power and RO drain water are not included.</figcaption>
+<figcaption style="font-size:13px;color:var(--muted-2);margin-top:8px">Our chart: purchase price + 5 × yearly filter cost at 365 gallons a year, using the prices and schedules in the table above (makers' and retailers' pages, checked December 11 and 12, 2026; Aquasana HealthShield on December 23). Water bills, power and RO drain water are not included. The HealthShield bar is cut to fit: at $3,050 it would run off the chart.</figcaption>
 </figure>
 
 ## Why do some pitcher filters cost so much per year?
@@ -148,7 +151,7 @@ The five whole-house systems we priced ran **$48 to $242 a year** in cartridges 
 | [Waterdrop WD-WHF3T-PG](https://www.waterdropfilter.com/es/products/whole-house-water-filter-for-tap-water-wd-whf3t-pg) | $269.99 | WF20PG replacement $119.04 yearly | $119.04 |
 | [iSpring WGB32B](https://www.tractorsupply.com/tsc/product/ispring-3-stage-whole-house-water-filtration-system-wgb32b-2469254) | $517.99 | 3-pack $128.99 yearly | $128.99 |
 | [Express Water WH300SCKS](https://www.expresswater.com/products/heavy-metal-whole-house) | $547.99 | Replacement set $142.15 yearly ($284.30 if changed every 6 months) | $142.15 |
-| [Aquasana Rhino 1,000,000](/go/aquasana-rhino) | $999 | Pre- and post-filters $73.49 every 6 months + $949 tank every 10 years, spread out | $241.88 |
+| [Aquasana Rhino 1,000,000](/go/aquasana-rhino) | $1,998 (Dec 30) | Pre- and post-filters $73.49 every 6 months + $949 tank every 10 years, spread out | $241.88 |
 
 SpringWell publishes no replacement prices on its CF1 and WS1 pages, so we left it out rather than guess. If pressure drop is your worry, we compare certified flow and five-year cost in [the best whole house filters for city water](/guides/best-whole-house-water-filter-for-city-water/).
 
