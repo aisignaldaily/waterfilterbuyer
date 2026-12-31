@@ -17,7 +17,7 @@ One warning before you shop: "NSF certified" on these machines often means a sin
 
 ## Which countertop RO systems are actually certified?
 
-Only the two AquaTrus list certified reductions for lead, fluoride and PFOA/PFOS. Bluevua's units are on NSF's public list, but for TDS and nothing else.
+Only the two AquaTrus list certified reductions for lead, fluoride and PFOA/PFOS. Bluevua's units are on NSF's public list, but for TDS and nothing else. If you're torn between the AquaTru Classic and an under-sink Waterdrop, [Waterdrop vs AquaTru](/guides/waterdrop-vs-aquatru/) runs the five-year numbers for both.
 
 | System | Certified to reduce | Who says so | Tap tank / pitcher | Filters | Price |
 |---|---|---|---|---|---|

@@ -17,7 +17,7 @@ No outlet under the sink? The non-electric Frizzlife M800 costs the least to own
 
 ## Which tankless RO systems are certified, and for what?
 
-Fewer than the boxes suggest. Of the 12 tankless systems we looked at, we could read the certificate or listing for only four: three Waterdrop models on one IAPMO certificate, and the iSpring RO500AK on NSF's own list, which covers TDS and nothing else.
+Fewer than the boxes suggest. Of the 12 tankless systems we looked at, we could read the certificate or listing for only four: three Waterdrop models on one IAPMO certificate, and the iSpring RO500AK on NSF's own list, which covers TDS and nothing else. We set the G3P600 against AquaTru's certified list in [Waterdrop vs AquaTru](/guides/waterdrop-vs-aquatru/).
 
 | System | Price | Power | Inlet pressure (maker) | Certified to reduce | What it only claims | Warranty |
 |---|---|---|---|---|---|---|

@@ -11,7 +11,7 @@
       "tank": "tankless",
       "price": 439,
       "regular_price": 539,
-      "price_note": "Event price $439 (regular $539) in Waterdrop's comparison table 2026-12-27; remineralization version $466.99 (regular $566.99); collection page showed G3 models sold out the same day",
+      "price_note": "Event price $439 (regular $539), in stock on Waterdrop's G3 collection page 2026-12-30; remineralization version $466.99",
       "flow_gpd": 600,
       "flow_gpm": 0.42,
       "pure_to_drain": "2:1",
@@ -28,7 +28,7 @@
       "uses_salt": false,
       "well_note": "Feed limits (manual/warranty): 14.5-87 psi (built-in pump), TDS 750 ppm, hardness 7 gpg, pH 6.5-8.5, 41-100 F; well water must be pre-filtered (feed limits checked 2026-12-13)",
       "filter_cost_per_year": 144.97,
-      "filter_cost_note": "1-year set (2x G3-N1CF + G3-N3CB) $89.97 + G3P600-RO $109.99 every 24 mo ($55.00/yr) = $144.97/yr (set price checked 2026-12-12; membrane price from 2026-12-11)",
+      "filter_cost_note": "1-year set (2x G3-N1CF + G3-N3CB) $89.97 (2026-12-30) + G3P600-RO $109.99 every 24 mo ($55.00/yr, price from 2026-12-11) = $144.97/yr. Gallon limits: CF 550, CB 1,100, RO 2,200.",
       "certifications": [
         {
           "standard": "NSF/ANSI 58",
@@ -59,7 +59,7 @@
         "tds",
         "fluoride"
       ],
-      "maker_tested_claims": "The maker cites a separate specification sheet for more reduction claims. Lead and PFAS were not on the certificate we saw. No G3P600 listing in NSF's directory (certified through IAPMO, per the maker).",
+      "maker_tested_claims": "The maker cites a separate specification sheet for more reduction claims. Lead and PFAS were not on the certificate we saw. No G3P600 listing in NSF's directory (certified through IAPMO, per the maker). Sources disagree on PFOA/PFOS and lead (2026-12-30): product page spec table says NSF/ANSI 42, 58, 372 while a heading says 42, 53, 58, 372; TapWaterData's G3P600 page lists NSF/ANSI 53 PFOA/PFOS (IAPMO cert 19838) but its brand page says PFAS is not certified. Treated as claims until a certificate is readable.",
       "warranty": "1 year",
       "url": "https://www.waterdropfilter.com/products/waterdrop-reverse-osmosis-water-filtration-system",
       "sources": [
@@ -70,9 +70,11 @@
         "https://www.waterdropfilter.com/products/ro-system-replacement-filters-g3p600",
         "https://manuals.plus/m/f54dbc3f862582ef4ba2bc24618f3a34672ea48a151c2c31c820a9399ac62f0d",
         "https://www.waterdropfilter.com/pages/reverse-osmosis-system-g3p600",
-        "https://waterdropfilter.com/products/tankless-reverse-osmosis-system-wd-g3p800-w-fc-1"
+        "https://waterdropfilter.com/products/tankless-reverse-osmosis-system-wd-g3p800-w-fc-1",
+        "https://www.waterdropfilter.com/collections/waterdrop-g3-series-ro-systems",
+        "https://www.tapwaterdata.com/filters/brand/waterdrop/g3p600"
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-30",
       "claims_only": []
     },
     {
@@ -84,7 +86,7 @@
       "tank": "tankless",
       "price": 849,
       "regular_price": 999,
-      "price_note": "Event price $849 (regular $999) 2026-12-23; filter prices re-checked same day ($29.99, $29.99, $139.99)",
+      "price_note": "Event price $849 (regular $999), in stock 2026-12-30",
       "flow_gpd": 800,
       "flow_gpm": null,
       "pure_to_drain": "3:1",
@@ -140,7 +142,7 @@
         "https://cdn.shopify.com/s/files/1/0078/6156/7570/files/WC-13976_58_20230318.pdf",
         "https://waterfilterguru.com/waterdrop-ro-reverse-osmosis-system-review"
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-30",
       "claims_only": [
         "lead",
         "bacteria"
@@ -457,7 +459,7 @@
       "tank": "tank",
       "price": 475,
       "regular_price": null,
-      "price_note": null,
+      "price_note": "Maker price 2026-12-30 (no sale shown); filter prices unchanged",
       "flow_gpd": 54,
       "flow_gpm": null,
       "pure_to_drain": "about 3:1 (our conversion)",
@@ -533,9 +535,10 @@
         "https://aquatru.com/products/countertop-reverse-osmosis-water-purifier",
         "https://aquatru.com/products/reverse-osmosis-filter",
         "https://cdn.shopify.com/s/files/1/0549/6556/7706/files/AquaTru_Performance_Data.pdf",
-        "https://aquatruwater.com/wp-content/uploads/2022/11/AQT_CLASSIC_Manual_07.22_R2_WEB.pdf"
+        "https://aquatruwater.com/wp-content/uploads/2022/11/AQT_CLASSIC_Manual_07.22_R2_WEB.pdf",
+        "https://aquatru.com/collections/water-purifiers"
       ],
-      "checked": "2026-12-19",
+      "checked": "2026-12-30",
       "claims_only": [
         "chloramine",
         "arsenic",
@@ -552,7 +555,7 @@
       "tank": "tank",
       "price": 375,
       "regular_price": null,
-      "price_note": null,
+      "price_note": "Maker price 2026-12-30 (no sale shown); filter prices unchanged",
       "flow_gpd": 35,
       "flow_gpm": null,
       "pure_to_drain": "about 1.7:1 (our conversion)",
@@ -623,9 +626,10 @@
       "sources": [
         "https://aquatru.com/products/carafe-countertop",
         "https://aquatru.com/products/carafe-reverse-osmosis-filter",
-        "https://shop.aquatruwater.com/wp-content/uploads/2024/12/AQT_PerfDataSheet_Carafe_10.24_R3_WEB-1.pdf"
+        "https://shop.aquatruwater.com/wp-content/uploads/2024/12/AQT_PerfDataSheet_Carafe_10.24_R3_WEB-1.pdf",
+        "https://aquatru.com/collections/water-purifiers"
       ],
-      "checked": "2026-12-19",
+      "checked": "2026-12-30",
       "claims_only": []
     },
     {
@@ -635,9 +639,9 @@
       "category": "countertop-ro",
       "install": "countertop",
       "tank": "tank",
-      "price": 429,
+      "price": 459,
       "regular_price": 539,
-      "price_note": "Event price $429 (regular $539) on 2026-12-12",
+      "price_note": "Event price $459 (regular $539) on Waterdrop's countertop collection 2026-12-30",
       "flow_gpd": 75,
       "flow_gpm": null,
       "pure_to_drain": "3:1",
@@ -681,7 +685,7 @@
         "https://www.waterdropfilter.com/products/reverse-osmosis-system-m6cg",
         "https://www.waterdropfilter.com/products/countertop-reverse-osmosis-system"
       ],
-      "checked": "2026-12-12",
+      "checked": "2026-12-30",
       "claims_only": [
         "tds",
         "pfas",
@@ -2092,7 +2096,7 @@
       "tank": "tank",
       "price": 209,
       "regular_price": 259,
-      "price_note": "$209 with code WDC1S, $259 regular, maker 2026-12-19",
+      "price_note": "$209 with code (regular $259), maker 2026-12-30; C1RF filter $59 (sold out), C1RFG $69.99",
       "flow_gpd": 75,
       "flow_gpm": null,
       "pure_to_drain": "3:1",
@@ -2109,8 +2113,17 @@
       "uses_salt": false,
       "well_note": null,
       "filter_cost_per_year": 59.0,
-      "filter_cost_note": "C1RF filter every 12 months; maker lists average annual cost $59.00 (filter price not shown on the page)",
-      "certifications": [],
+      "filter_cost_note": "C1RF $59.00 every 12 months or 528 gal (maker, 2026-12-30)",
+      "certifications": [
+        {
+          "standard": "NSF/ANSI 372",
+          "body": null,
+          "covers": "lead-free materials only; no reduction certification named",
+          "listing_url": null,
+          "verified": false,
+          "basis": "maker states"
+        }
+      ],
       "certified_reduces": [],
       "maker_tested_claims": "No certification standard or certifier named on the product page (checked 2026-12-12).",
       "warranty": "1 year",
@@ -2118,7 +2131,7 @@
       "sources": [
         "https://www.waterdropfilter.com/products/waterdrop-c1s-countertop-core-ro-system"
       ],
-      "checked": "2026-12-19",
+      "checked": "2026-12-30",
       "claims_only": []
     },
     {
@@ -4891,9 +4904,9 @@
       "category": "countertop-ro",
       "install": "countertop",
       "tank": "tank",
-      "price": 309,
+      "price": 339,
       "regular_price": 419,
-      "price_note": "$309 with code WDM6H, maker",
+      "price_note": "Event price $339 (regular $419) on Waterdrop's countertop collection 2026-12-30",
       "flow_gpd": null,
       "flow_gpm": null,
       "pure_to_drain": "3:1",
@@ -4940,7 +4953,7 @@
         "https://www.waterdropfilter.com/products/m6rf-replacement-filter-for-m6-countertop-ro-dispenser",
         "https://waterfilterguru.com/waterdrop-m6h-review/"
       ],
-      "checked": "2026-12-19",
+      "checked": "2026-12-30",
       "claims_only": []
     },
     {
@@ -4950,9 +4963,9 @@
       "category": "countertop-ro",
       "install": "countertop",
       "tank": "tank",
-      "price": 249,
+      "price": 269,
       "regular_price": 329,
-      "price_note": "$249 with code WDM6SL, maker",
+      "price_note": "Event price $269 (regular $329) on Waterdrop's countertop collection 2026-12-30",
       "flow_gpd": 75,
       "flow_gpm": null,
       "pure_to_drain": "3:1",
@@ -4996,7 +5009,7 @@
         "https://www.waterdropfilter.com/products/reverse-osmosis-system-m6sl",
         "https://www.waterdropfilter.com/products/replacement-filter-m6rfl-for-m6sl"
       ],
-      "checked": "2026-12-19",
+      "checked": "2026-12-30",
       "claims_only": []
     },
     {
@@ -5764,7 +5777,7 @@
       "install": "under-sink",
       "tank": "tankless",
       "regular_price": 1299,
-      "price_note": "Event price, code WDX12, 2026-12-23",
+      "price_note": "$1,099 (regular $1,299; member $999) 2026-12-30",
       "flow_gpd": 1200,
       "flow_gpm": null,
       "pure_to_drain": "3:1",
@@ -5797,7 +5810,7 @@
       ],
       "maker_tested_claims": "FAQ says \"certified by SGS\".",
       "warranty": "2 years",
-      "checked": "2026-12-23",
+      "checked": "2026-12-30",
       "claims_only": [],
       "id": "waterdrop-x12",
       "brand": "Waterdrop",
@@ -6562,6 +6575,102 @@
         "nitrate",
         "chlorine"
       ]
+    },
+    {
+      "id": "aquatru-under-sink",
+      "brand": "AquaTru",
+      "model": "Under Sink (Gen 2, VOC filter version)",
+      "category": "reverse-osmosis",
+      "install": "under-sink",
+      "tank": "tank",
+      "price": 395,
+      "regular_price": null,
+      "price_note": "Maker price 2026-12-30 (stainless, chrome or matte black); alkaline VOC version $420",
+      "flow_gpd": 54,
+      "flow_gpm": 0.06,
+      "pure_to_drain": "about 1:3 by the 25% efficiency rating; 1:1 by the 50% recovery rating (our conversion)",
+      "drain_per_gallon": 3.0,
+      "efficiency_note": "Data sheet: 25% efficiency (NSF/ANSI 58 test), 50% recovery with the tank bypassed. Drain water 1 to 3 gal per gallon made.",
+      "stages": 4,
+      "remineralization": false,
+      "capacity": "1.7 gal holding tank (10 x 14 in)",
+      "bathrooms": null,
+      "filter_life": "Pre/carbon 6 mo or 360 gal; VOC 12 mo or 360 gal; RO 24 mo or 1,200 gal (data sheet)",
+      "needs_drain": true,
+      "needs_power": true,
+      "needs_drilling": "faucet hole; maker recommends a certified plumber",
+      "uses_salt": false,
+      "well_note": "Feed limits (data sheet): 40-85 psi, 39-100 F, TDS 1,500 mg/L, hardness 10 gpg, iron/manganese/sulfide <0.1 mg/L, chlorine <2 ppm, pH 3-11",
+      "filter_cost_per_year": 129.83,
+      "filter_cost_note": "At up to about 1 gal/day: One-Year Combo $99.85 (2 pre/carbon + 1 VOC; AquaTru says it fits the Under Sink) + RO $59.95 every 24 mo = $129.83/yr. At 2 gal/day the 360-gal limits mean 2 VOC filters a year (about $175.75/yr). RO part number on the data sheet differs from the Classic's; fit of the $59.95 Classic RO not confirmed.",
+      "certifications": [
+        {
+          "standard": "NSF/ANSI 42",
+          "body": "IAPMO",
+          "covers": "chlorine, chloramine, particulate (file W-10188)",
+          "listing_url": "https://www.tapwaterdata.com/filters/brand/aquatru/under-sink",
+          "verified": true,
+          "basis": "IAPMO file via TapWaterData (verified 2026-09-03) and maker data sheet"
+        },
+        {
+          "standard": "NSF/ANSI 53",
+          "body": "IAPMO",
+          "covers": "VOCs, PFOA/PFOS (file W-10193)",
+          "listing_url": "https://www.tapwaterdata.com/filters/brand/aquatru/under-sink",
+          "verified": true,
+          "basis": "IAPMO file via TapWaterData and data sheet"
+        },
+        {
+          "standard": "NSF/ANSI 58",
+          "body": "IAPMO",
+          "covers": "TDS, lead, fluoride, arsenic V, nitrate/nitrite, barium, chromium, copper, radium, selenium, cysts, uranium (file W-10194)",
+          "listing_url": "https://www.tapwaterdata.com/filters/brand/aquatru/under-sink",
+          "verified": true,
+          "basis": "IAPMO file via TapWaterData and data sheet"
+        },
+        {
+          "standard": "NSF/ANSI 401",
+          "body": "IAPMO",
+          "covers": "16 emerging compounds incl. microplastics, BPA (file W-10195)",
+          "listing_url": "https://www.tapwaterdata.com/filters/brand/aquatru/under-sink",
+          "verified": true,
+          "basis": "IAPMO file via TapWaterData"
+        },
+        {
+          "standard": "NSF/ANSI/CAN 372",
+          "body": "IAPMO",
+          "covers": "lead-free materials (file W-14617)",
+          "listing_url": "https://www.tapwaterdata.com/filters/brand/aquatru/under-sink",
+          "verified": true,
+          "basis": "IAPMO file via TapWaterData"
+        }
+      ],
+      "certified_reduces": [
+        "chlorine",
+        "chloramine",
+        "lead",
+        "pfas",
+        "fluoride",
+        "arsenic",
+        "nitrate",
+        "tds",
+        "cysts",
+        "vocs",
+        "microplastics"
+      ],
+      "maker_tested_claims": "Product page says 84 contaminants; the data sheet lists fewer certified lines. Trivalent arsenic is not reduced.",
+      "warranty": "1 year (30-day money-back)",
+      "url": "https://aquatru.com/products/under-sink-reverse-osmosis-water-purifier-gen-2",
+      "sources": [
+        "https://aquatru.com/products/under-sink-reverse-osmosis-water-purifier-gen-2",
+        "https://aquatru.com/collections/water-purifiers",
+        "https://aquatru.com/collections/under-sink-filters",
+        "https://aquatru.com/products/classic-one-year-filter-combo-pack-1",
+        "https://aquatruwater.com/wp-content/uploads/2024/10/Under-Sink-Updated-PDS.pdf",
+        "https://www.tapwaterdata.com/filters/brand/aquatru/under-sink"
+      ],
+      "checked": "2026-12-30",
+      "claims_only": []
     }
   ]
 }
