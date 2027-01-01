@@ -131,7 +131,7 @@ The pattern across brands, in owners' own accounts:
 - On the Straight Dope boards, an in-home RainSoft demo [opened at $7,000 and dropped to $2,500](https://boards.straightdope.com/t/rainsoft-water-conditoners-softners/417083) with an end-of-week deadline.
 - On one page of [RainSoft's ConsumerAffairs reviews](https://www.consumeraffairs.com/homeowners/rainsoft.html?page=4), about a dozen owners complain about price, with figures of nearly $6,000, over $9,000 and a $10,000 plan, plus one about financing interest.
 
-A dealer can still make sense if you want someone else to handle everything, or your water has iron, manganese and hardness together and needs a combined system. Get two written quotes, ask for the NSF/ANSI 44 or WQA listing of the exact model, and ask what filters and service visits cost per year. Don't sign on the night of the demo.
+A dealer can still make sense if you want someone else to handle everything, or your water has iron, manganese and hardness together and needs a combined system. Get two written quotes, ask for the NSF/ANSI 44 or WQA listing of the exact model, and ask what filters and service visits cost per year. Don't sign on the night of the demo. Our [Culligan vs Kinetico comparison](/guides/culligan-vs-kinetico-water-softener/) lays out dealer quotes, warranty fine print and 10-year cost against store-bought units.
 
 ## How much sodium does a water softener add?
 

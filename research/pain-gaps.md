@@ -282,6 +282,9 @@ In-home demos and "free water tests" lead to softener quotes several times the p
   - Straight Dope: RainSoft in-home demo $7,000, dropped to $2,500 with an end-of-week deadline. https://boards.straightdope.com/t/rainsoft-water-conditoners-softners/417083
   - ConsumerAffairs RainSoft page 4: about 12 price complaints ($6,000, $9,000+, a $10,000 plan), one on financing interest. https://www.consumeraffairs.com/homeowners/rainsoft.html?page=4
   - Penn State Extension warns against sellers' free tests and claims. https://extension.psu.edu/water-softening
+  - ConsumerAffairs Kinetico page 3 (2024-2025): $8,000 and $14,000 systems, $450 technician visit, $500 filter change, covered repair still billed a service call, dealer no-shows. https://www.consumeraffairs.com/homeowners/kinetico.html?page=3
+  - TapWaterData owner-quote medians (2024-2026): Kinetico $5,500 (n=11), Culligan $5,750 (n=10), EcoWater $6,700 (n=9), RainSoft $9,250 (n=8). https://www.tapwaterdata.com/water-softener-cost/brands
+  - Note 2026-12-31: the Houzz threads are 17-19 years old; prefer the TapWaterData medians for current prices. Used in /guides/culligan-vs-kinetico-water-softener/.
 - Why underserved: "do I need a water softener" pages are written by sellers or send readers to "free estimate" forms.
 - What we do: H2 in "do I need a water softener"; possible guide "Culligan vs box-store softener" or "is RainSoft worth it" if Search Console shows dealer-name impressions; ask for the exact model's NSF/ANSI 44 listing.
 
