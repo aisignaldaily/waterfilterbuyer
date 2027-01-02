@@ -15,6 +15,8 @@ One thing neither brand will tell you up front: neither the Rhino nor the CF1 is
 
 *Researched from maker pages, data sheets, warranty documents, certifier records and owner feedback. We haven't tested these systems ourselves. Checked December 28, 2026, unless a line gives another date.*
 
+*Price note, January 1, 2027: Aquasana's whole house sale is back ("50% off" on its [whole house page](https://aquasana.com/whole-house-water-filters)): Rhino $999, HealthShield $2,099. At $999 the Rhino comes to about $1,660 over five years on the math below, so it's the better buy again while the sale lasts. The table wasn't re-priced.*
+
 *What changed, December 30, 2026: Aquasana's holiday sale prices were gone when we re-read its [whole house](https://aquasana.com/whole-house-water-filters) and [aquasana.com](https://www.aquasana.com/product_detail.php) pages. The Rhino is $1,998 (was $799.20), the Rhino Chloramines $2,798, the Rhino Well Water with UV $3,498, the HealthShield whole house $4,198 (was $1,679.20) and the SimplySoft 40,000 $1,698 (was $679.20). The opening pick, the table, the HealthShield totals and the price check now use those prices. SpringWell's figures weren't re-checked.*
 
 Start with your utility's [Consumer Confidence Report](https://www.epa.gov/ccr) before you spend $1,000 on either. It tells you whether your city uses chlorine or chloramine, and whether PFAS shows up at all. On a private well, get a certified lab test first ([our well testing guide](/guides/how-to-test-well-water/) has prices).
@@ -134,7 +136,7 @@ The Aquasana Rhino Well Water with UV isn't an iron filter. Its UV stage needs i
 
 Only the HealthShield has the certification, and its tanks make it the most expensive thing on this page by far: about $15,353 over five years for four people at the December 30 system and tank prices. SpringWell's page lists PFAS, PFOA and PFOS in its headline, with no certification behind them.
 
-For drinking and cooking, a certified under-sink reverse osmosis system does the PFAS job for a fraction of that; [our PFAS guide](/guides/best-water-filter-for-pfas/) has the listings. The HealthShield makes sense if your report shows PFAS well above EPA's 4 parts per trillion limits for PFOA and PFOS and you want every tap covered, and you've priced the tanks.
+For drinking and cooking, a certified under-sink reverse osmosis system does the PFAS job for a fraction of that; [our PFAS guide](/guides/best-water-filter-for-pfas/) has the listings. The HealthShield makes sense if your report shows PFAS well above EPA's 4 parts per trillion limits for PFOA and PFOS and you want every tap covered, and you've priced the tanks. Our [whole house PFAS filter guide](/guides/best-whole-house-water-filter-for-pfas/) compares it with A. O. Smith's dealer-sold HomeShield, the only other certified whole house unit we found.
 
 ## Who should skip both?
 

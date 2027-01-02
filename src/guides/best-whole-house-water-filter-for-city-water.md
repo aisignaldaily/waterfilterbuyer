@@ -11,7 +11,7 @@ Get the **A. O. Smith AO-WH-FILTER ($349.99)** if your city uses chlorine and yo
 
 Before you buy anything, find out whether your utility uses chlorine or chloramine. If it's chloramine, we found no whole house filter certified to reduce it, only maker claims and test results.
 
-And don't buy any of these for lead or PFAS. That's a job for a certified filter at the kitchen sink.
+And don't buy any of these for lead or PFAS. That's a job for a certified filter at the kitchen sink. (Only two whole house systems carry a PFAS certification; [our whole house PFAS guide](/guides/best-whole-house-water-filter-for-pfas/) prices them.)
 
 *Researched from certification listings, manuals, prices and owner feedback. We haven't tested these filters ourselves. Checked December 18, 2026, unless a line gives another date.*
 

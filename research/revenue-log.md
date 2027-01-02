@@ -207,3 +207,7 @@ All eight /go/aquasana* links click-tested live: each carries Rakuten tracking (
 - EPA final action on the two PFAS proposals; D.C. Circuit ruling.
 - Frizzlife M800 and CES (Jan 6-9): new models only once a maker page shows price and specs.
 - Needs Raheel (applications only he can make): AquaTru (Everflow, up to 22%, https://aquatruwater.com/?p=832) is now the most valuable one; then Tap Score on Awin (10%, 30-day, merchant 92253), Waterdrop US (own portal or Impact, at least 8%), Express Water (Impact, terms not public), US Water Systems (UpPromote, 10%).
+
+## 2027-01-01 (daily task)
+- New guide /guides/best-whole-house-water-filter-for-pfas/ routes whole-house PFAS searchers to the only certified online option, /go/aquasana-healthshield-whole-house ($2,099 sale, $4,198 list; Rakuten), while saying plainly that most homes are better served by a certified under-sink filter. Why: 6+ templated roundups rank for the phrase with no certified products or costs; the HealthShield is a high-ticket commissionable item.
+- Aquasana's whole house "50% off" sale returned on Jan 1 (Rhino $999, HealthShield $2,099, tank $1,749, out of stock). Added a dated price note to aquasana-vs-springwell (Rhino is the better buy again on sale). The weekly review should re-price the other Aquasana rows.
